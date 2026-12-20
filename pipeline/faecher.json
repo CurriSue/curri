@@ -29,7 +29,8 @@
     "id": "physik",
     "titel": "Physik",
     "schulart": "Oberschule Sachsen",
-    "icon": "atom"
+    "icon": "atom",
+    "aktiv": true
   },
   {
     "id": "biologie",

@@ -38,7 +38,7 @@ def test_register_json_is_valid():
 
 def copy_pipeline(tmp_path: Path) -> Path:
     target = tmp_path / "pipeline"
-    shutil.copytree(PIPELINE, target)
+    shutil.copytree(PIPELINE, target, ignore=shutil.ignore_patterns("dist"))
     return target
 
 
