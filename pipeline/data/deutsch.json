@@ -1,0 +1,4765 @@
+{
+  "stufen": [
+    {
+      "id": "5",
+      "titel": "Klasse 5",
+      "klassen": [
+        5
+      ]
+    },
+    {
+      "id": "6",
+      "titel": "Klasse 6",
+      "klassen": [
+        6
+      ]
+    },
+    {
+      "id": "hs-7",
+      "titel": "Klasse 7 (HS)",
+      "klassen": [
+        7
+      ]
+    },
+    {
+      "id": "hs-8",
+      "titel": "Klasse 8 (HS)",
+      "klassen": [
+        8
+      ]
+    },
+    {
+      "id": "hs-9",
+      "titel": "Klasse 9 (HS)",
+      "klassen": [
+        9
+      ]
+    },
+    {
+      "id": "rs-7",
+      "titel": "Klasse 7 (RS)",
+      "klassen": [
+        7
+      ]
+    },
+    {
+      "id": "rs-8",
+      "titel": "Klasse 8 (RS)",
+      "klassen": [
+        8
+      ]
+    },
+    {
+      "id": "rs-9",
+      "titel": "Klasse 9 (RS)",
+      "klassen": [
+        9
+      ]
+    },
+    {
+      "id": "rs-10",
+      "titel": "Klasse 10 (RS)",
+      "klassen": [
+        10
+      ]
+    }
+  ],
+  "kompetenzen": [
+    {
+      "id": "de-5-entwickeln-des-leseverstehens",
+      "stufe": "5",
+      "position": 1,
+      "titel": "Entwickeln des Leseverstehens",
+      "text": "Die Schüler lesen fließend, sinnerfassend und sinngestaltend epische Texte, Gedichte und Sachtexte. Sie verfügen über elementare Lesetechniken und setzen sie zur Steigerung ihres Lesetempos und ihrer Lesegenauigkeit ein. Sie eignen sich Strategien an, um Texte zu verstehen und sich Inhalte einzuprägen. Die Schüler können Einzelinformationen aus Texten beurteilen und weiterverwenden. Persönliche Erfahrungen, Einstellungen und Wissen aus anderen Bereichen werden bewusst in die Auseinandersetzung mit Texten einbezogen. Die Schüler gestalten Texte um, z. B. durch Wechsel der Erzählperspektive oder im szenischen Spiel, und beurteilen die daraus entstehende Wirkung. Dabei differenzieren sie ihr Urteilsvermögen und entwickeln Empathiefähigkeit. Die Schüler vertiefen ihr Wissen über Methoden der Informationsbeschaffung aus traditionellen und digitalen Medien.\n\nDie Schüler erweitern ihre Erfahrungen, ihr Wissen und ihre Wertvorstellungen, indem sie sich mit aktueller Kinderliteratur und mit Texten aus vergangenen Zeiten und verschiedenen Ländern auseinander setzen. Sie erwerben Wissen über weitere charakteristische Merkmale und Motive epischer und lyrischer Texte. Durch produktiven Umgang mit dem Text erhalten und entwickeln sie ihre Freude am Lesen. Dabei erleben die Schüler Literatur als erfundene Wirklichkeit mit verschiedenen Deutungsmöglichkeiten.\n\nDie Schüler lernen im Schuljahr zwei Texte auswendig.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-5-entwickeln-der-muendlichen-sprachfaehigkeit",
+      "stufe": "5",
+      "position": 2,
+      "titel": "Entwickeln der mündlichen Sprachfähigkeit",
+      "text": "Die Schüler erweitern kriterienorientiert in Partner- und Gruppengesprächen ihr Wissen über nicht standardisierte und einfache standardisierte Gesprächssituationen. Sie beachten die Wirkung von Stimmführung und Körpersprache. Äußerungen von Gesprächspartnern werden gezielt aufgegriffen. Sie lernen appellierend und argumentierend Meinungen und Haltungen zu vertreten und im Spiel Rollen zu gestalten. In kurzen Vorträgen setzen sie einfache Präsentationstechniken ein.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-5-entwickeln-der-schriftlichen-sprachfaehigkeit",
+      "stufe": "5",
+      "position": 3,
+      "titel": "Entwickeln der schriftlichen Sprachfähigkeit",
+      "text": "Die Schüler berücksichtigen, dass sich Schreiben an einen räumlich bzw. zeitlich entfernten Leser richtet auch dann, wenn es dazu dient, eigene Fantasien oder eigene Erkenntnisse zu entwickeln und festzuhalten. Sie beachten, dass situations- und partnergerechtes Schreiben eine – zumindest gedankliche – Konzeption verlangt und setzen ihre sprachlichen Mittel dementsprechend differenziert und variabel ein. Beim sachorientierten und gestaltenden Schreiben auf der Basis ihres Erfahrungsbereiches vertiefen sie ihr Wissen über die Produktion von Texten.\n\nSie erweitern ihr Wissen über Laut-Buchstaben-Beziehungen und über die Worttrennung und gewinnen Sicherheit im richtigen Schreiben. Sie unterscheiden regelgeleitete Wörter und Lernwörter. Die Schüler erkennen eigene Fehlerschwerpunkte und korrigieren Fehler mittels geeigneter Nachschlagewerke.\n\nDie Schüler prägen eine gut lesbare Handschrift aus. Sie entwickeln selbst Medienprodukte und nutzen Mittel der Textgestaltung.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-5-entwickeln-der-reflexionsfaehigkeit-ueber-sprache",
+      "stufe": "5",
+      "position": 4,
+      "titel": "Entwickeln der Reflexionsfähigkeit über Sprache",
+      "text": "Die Schüler erfassen grundlegende Strukturen und Leistungen von einfachen und zusammengesetzten Sätzen. Sie beherrschen die Interpunktion am Satzende, bei einfachen Aufzählungen und bei zweiteiligen Satzgefügen. Sie kennen Formen und Funktionen von Verben, Substantiven, Adjektiven und Pronomen. Beim Sprechen, Schreiben und bei Textuntersuchungen greifen sie auf ihr Wissen über Leistungen der Wortarten zurück. Die Schüler erweitern ihren Wortschatz durch Bildung von Zusammensetzungen und Ableitungen. Am Gegenstand von Wortfamilien und Wortfeldern reflektieren sie Beziehungen innerhalb des Wortschatzes. Anhand von Namen gewinnen sie Einsichten in Prozesse der Sprachentwicklung.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-6-entwickeln-des-leseverstehens",
+      "stufe": "6",
+      "position": 1,
+      "titel": "Entwickeln des Leseverstehens",
+      "text": "Die Schüler vervollkommnen ihre Fähigkeit, fließend und sinngestaltend zu lesen. Sie steigern ihr Lesetempo und ihre Lesegenauigkeit im sinnerfassenden Lesen, indem sie gelernte Lesetechniken einsetzen. Sie erweitern ihr Wissen über Verarbeitungs- und Merkstrategien. Sie erschließen differenziertere Textstrukturen in ihren vielfältigen Beziehungen, vor allem in Verbindung mit der Autorenintention. Die Schüler kennen verschiedene Verfahren der Erschließung von literarischen Texten und Sachtexten. Sie können vielfältige Einzelinformationen für konkrete Zwecke aus Texten gewinnen und diese bewerten. Sie lernen, bei der Informationsbeschaffung unter verschiedenen digitalen und traditionellen Medienangeboten auszuwählen.\n\nMit Blick auf die weitere Entwicklung ihrer Leseinteressen nutzen die Schüler epische und lyrische Texte aus vergangenen Zeiten und verschiedenen Ländern, um Einblick in Formen und Stoffe der Weltliteratur zu gewinnen. Sie vergleichen Texte bezüglich charakteristischer Merkmale und Motive. Unter Anleitung setzen sie elementare Kriterien zur Beurteilung von Texten ein. Zunehmend selbstständig diskutieren sie unter thematischen Gesichtspunkten aktuelle Kinder- und Jugendliteratur. Die Schüler sind in der Lage, selbst gewählte Bücher vorzustellen. Sie erproben und beurteilen eigene Gestaltungen von Texten.\n\nDie Schüler lernen im Schuljahr zwei Texte auswendig.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-6-entwickeln-der-muendlichen-sprachfaehigkeit",
+      "stufe": "6",
+      "position": 2,
+      "titel": "Entwickeln der mündlichen Sprachfähigkeit",
+      "text": "In der Reflexion über Gespräche und gelenkte Diskussionen erweitern die Schüler ihr Wissen über mündliche Kommunikationsprozesse. Indem sie unterschiedliche Formen und Strategien des monologischen und dialogischen Sprechens situationsgerecht einsetzen, erwerben sie sprachliche Varianz. In standardisierten und nicht standardisierten Gesprächssituationen achten sie auf sprachliche Varietäten und orientieren sich am Gebrauch der Hochsprache.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-6-entwickeln-der-schriftlichen-sprachfaehigkeit",
+      "stufe": "6",
+      "position": 3,
+      "titel": "Entwickeln der schriftlichen Sprachfähigkeit",
+      "text": "Einzeln und mit Partnern gewinnen die Schüler Sicherheit beim sachorientierten und gestaltenden Schreiben. Sie planen ihre Textproduktion und kennen verschiedene Schreibanlässe. Beim Formulieren und Überarbeiten ihrer Texte setzen sie ihren Wortschatz und ihre grammatischen Kenntnisse differenziert und verantwortungsbewusst ein. Sie erweitern ihr Problembewusstsein für individuelle Fehlerschwerpunkte und ihre Techniken zur Fehlerberichtigung.\n\nDie Schüler erleben orthographische Sicherheit und eine automatisierte, gut lesbare Handschrift als Wert. Bei der formalen Gestaltung von Texten – auch am Computer – orientieren sie sich an funktionalen und ästhetischen Kriterien. Sie entwickeln und veröffentlichen Medienprodukte.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-6-entwickeln-der-reflexionsfaehigkeit-ueber-sprache",
+      "stufe": "6",
+      "position": 4,
+      "titel": "Entwickeln der Reflexionsfähigkeit über Sprache",
+      "text": "Die Schüler erweitern ihr Wissen über Strukturen und Leistungen von einfachen und zusammengesetzten Sätzen und nutzen es für Sprechen, Schreiben und Textuntersuchungen. Sie beherrschen die Interpunktion bei Aufzählungen, direkter Rede und bei zweiteiligen Satzgefügen. Die Schüler erfassen grundlegende Leistungen, Formen und Funktionen von Wortarten und nutzen sie für Sprechen, Schreiben und Textuntersuchungen. Schwerpunkt der Wortschatzentwicklung ist das Verständnis für die Über- und Unterordnung von Begriffen als Voraussetzung für die Gestaltung von Texten, aber auch für das Definieren.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-7-entwickeln-des-leseverstehens",
+      "stufe": "hs-7",
+      "position": 1,
+      "titel": "Entwickeln des Leseverstehens",
+      "text": "Die Schüler nutzen verschiedene Lesetechniken und -strategien, um umfangreichere kontinuierliche und nichtkontinuierliche Texte zu verstehen und zu bearbeiten. Sie geben die Quellen an. Ausgehend von literarischen Texten, vor allem mit Gegenwartsbezug, erschließen sich die Schüler argumentierend in gelenkten Diskussionen und in eigenen Gestaltungsversuchen Konflikte und Charaktere. Sie vergleichen persönliche Erfahrungen und Wertvorstellungen mit literarisch gestalteten. Durch Perspektivwechsel erwerben die Schüler Einsichten in den Verlauf der Handlung und die Entwicklung von Figuren.\n\nDie Schüler lernen im Schuljahr zwei Texte auswendig.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-7-entwickeln-der-muendlichen-sprachfaehigkeit",
+      "stufe": "hs-7",
+      "position": 2,
+      "titel": "Entwickeln der mündlichen Sprachfähigkeit",
+      "text": "In Gesprächssituationen und Diskussionen erweitern sie ihr Wissen über die Voraussetzungen und die Wirkungsweise gelingender Kommunikation. Sie halten Diskussionsregeln ein und setzen sich argumentierend mit Gegenpositionen auseinander. Sie achten unter Anleitung auf die Wirkung von sprachlichen und außersprachlichen Mitteln und wenden ihr Wissen auf Kurzvorträge und Präsentationen an.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-7-entwickeln-der-schriftlichen-sprachfaehigkeit",
+      "stufe": "hs-7",
+      "position": 3,
+      "titel": "Entwickeln der schriftlichen Sprachfähigkeit",
+      "text": "Unter Anleitung übertragen die Schüler ihr Wissen über Phasen der Textproduktion auf die Schreibaufgaben. Anhand des erörternden Erschließens gewinnen sie Einsichten in das problemorientierte Schreiben. Sie beginnen Inhalte literarischer Texte gestaltend zu erschließen. Außerdem üben sie sich im gestaltenden Schreiben eigener Texte. Sie beurteilen zunehmend selbstständig die Qualität eigener und fremder schriftlicher Äußerungen anhand konkreter Kriterien.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-7-entwickeln-der-reflexionsfaehigkeit-ueber-sprache",
+      "stufe": "hs-7",
+      "position": 4,
+      "titel": "Entwickeln der Reflexionsfähigkeit über Sprache",
+      "text": "Die Schüler festigen ihr Wissen über Strukturen von einfachen und zusammengesetzten Sätzen und nutzen es für Sprechen, Schreiben und Textuntersuchungen. Sie beherrschen die Interpunktion bei Aufzählungen. Bei zweigliedrigen Satzgefügen und Satzverbindungen erfassen und verwenden sie die Regeln der Zeichensetzung. Die Schüler festigen und erweitern ihr Wissen über Leistungen, Formen und Funktionen von Wortarten und nutzen sie für Sprechen, Schreiben und Textuntersuchungen.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-8-entwickeln-des-leseverstehens",
+      "stufe": "hs-8",
+      "position": 1,
+      "titel": "Entwickeln des Leseverstehens",
+      "text": "Die Schüler können auch unbekannte Texte sinnerfassend und gestaltend vorlesen. Mit Hilfe der gelernten Lesetechniken und Strategien sind sie zunehmend selbstständig in der Lage, Inhalte aus umfangreicheren, übersichtlich strukturierten Texten zu verstehen und zur Lösung gestellter Aufgaben sachgerecht weiterzuverwenden. In Auseinandersetzung mit digitalen und traditionellen Angeboten von Printmedien erfassen die Schüler unterschiedliche Funktionen von Presseerzeugnissen. Im Umgang mit verschiedenen journalistischen Texten untersuchen und erproben sie Möglichkeiten der Meinungsbeeinflussung. Sie wählen Quellen zielgerichtet sowie kriteriengeleitet aus und überprüfen Textaussagen.\n\nSie setzen sich erstmalig mit der Literatur einer ausgewählten Epoche auseinander und gewinnen Einblick in das Zusammenwirken von Geschichte, Literatur, Musik und bildender Kunst.\n\nDie Schüler lernen im Schuljahr zwei Texte auswendig.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-8-entwickeln-der-muendlichen-sprachfaehigkeit",
+      "stufe": "hs-8",
+      "position": 2,
+      "titel": "Entwickeln der mündlichen Sprachfähigkeit",
+      "text": "Die Schüler entwickeln zunehmend eine situations- und partnerangemessene Gesprächskultur, die von aktivem Zuhören und respektvollem Gesprächsverhalten gekennzeichnet ist. Sie können unter Anleitung wesentliche Informationen aus gesprochenen Texten und Medien entnehmen, aufschreiben und wiedergeben.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-8-entwickeln-der-schriftlichen-sprachfaehigkeit",
+      "stufe": "hs-8",
+      "position": 3,
+      "titel": "Entwickeln der schriftlichen Sprachfähigkeit",
+      "text": "Die Schüler unterscheiden informierende, argumentierende, appellierende Sachtexte und künstlerische Texte. Im Zusammenhang mit der bevorstehenden Berufswahl erarbeiten sie eine Bewerbungsmappe. Zunehmend komplexere Probleme können sie erörternd und epische sowie lyrische Texte gestaltend erschließen. Dabei nutzen die Schüler gezielt Informationsquellen und weisen diese korrekt aus. Sie gewinnen erste Einsichten in die Textbeschreibung von Lyrik und erproben ihre Möglichkeiten beim gestaltenden Schreiben von Lyrik.\n\nDie Schüler schreiben Texte unter ständiger Erweiterung ihres Wortschatzes, wobei sie individuelle Fehlerschwerpunkte mithilfe von Rechtschreibstrategien und Nachschlagewerken bearbeiten und grundlegendes Regelwissen festigen.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-8-entwickeln-der-reflexionsfaehigkeit-ueber-sprache",
+      "stufe": "hs-8",
+      "position": 4,
+      "titel": "Entwickeln der Reflexionsfähigkeit über Sprache",
+      "text": "Die Schüler wenden ihr Wissen über Strukturen und Leistungen von einfachen und zusammengesetzten Sätzen beim Sprechen, Schreiben und bei Textuntersuchungen zunehmend selbstständig an. Sie beachten grundlegende Regeln der Interpunktion. Die Schüler nutzen ihr Wissen über Leistungen, Formen und Funktionen von Wortarten im Interesse einer wirkungsvollen Textgestaltung.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-9-entwickeln-des-leseverstehens",
+      "stufe": "hs-9",
+      "position": 1,
+      "titel": "Entwickeln des Leseverstehens",
+      "text": "Die Schüler sind in der Lage, weitgehend selbstständig Informationen aus digitalen und traditionellen Medien und komplexer strukturierten Texten zu entnehmen und weiterzuverwenden. Sie beherrschen Strategien der Texterschließung, die ihnen helfen, auch konkurrierende Informationen aus Texten auszuwerten und sinnvoll in eigene Darstellungen einzubeziehen. Sie überprüfen kritisch Informationen und Textaussagen. In Auseinandersetzung mit vor allem epischer Literatur stellen sie Zusammenhänge zwischen literarischen Konflikten, den in diesem Spannungsfeld handelnden Figuren und ihrer Lebenswirklichkeit her. Die Schüler erfahren, dass das Lesen von künstlerischen Texten und Sachtexten Freude bereiten und in vielfältiger Weise ihre Lebensqualität bereichern kann.\n\nDie Schüler lernen im Schuljahr einen Text auswendig.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-9-entwickeln-der-muendlichen-sprachfaehigkeit",
+      "stufe": "hs-9",
+      "position": 2,
+      "titel": "Entwickeln der mündlichen Sprachfähigkeit",
+      "text": "Die Schüler festigen grundlegende Arbeitstechniken zur Vorbereitung sowie Methoden zur Durchführung von Gesprächen und Diskussionen. Ihr Wissen über die Funktion und Wirkung von Sprache befähigt sie, unter Anleitung reale und medial vermittelte Kommunikationssituationen zu untersuchen, zu gestalten und dabei Inhalts- und Beziehungsaspekte zu erkennen und zu berücksichtigen. Hilfen zur Visualisierung und Stichpunkte setzen sie sachgerecht ein. Sie äußern sich artikuliert, verständlich und situationsangemessen. Sie können mit Gegenpositionen sachgerecht umgehen.\n\nDie Schüler lernen in der Abschlussklassenstufe Vorstellungs- und Prüfungsgespräche zu gestalten.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-9-entwickeln-der-schriftlichen-sprachfaehigkeit",
+      "stufe": "hs-9",
+      "position": 3,
+      "titel": "Entwickeln der schriftlichen Sprachfähigkeit",
+      "text": "Die Schüler eignen sich Grundlagen für gelingende schriftliche Kommunikation an. Sie erfassen wesentliche Unterschiede zwischen schriftlicher und mündlicher Kommunikation. Die Schüler sind in der Lage, ihre Schreibprozesse in Abhängigkeit von der Aufgabenstellung, dem zur Verfügung stehenden Material und der Arbeitszeit zu planen. Sie können Texte handschriftlich oder mit Hilfe von Textverarbeitungsprogrammen zweckentsprechend strukturieren, gestalten und ihre Arbeitsergebnisse wirkungsvoll präsentieren. Dabei nutzen sie gezielt Informationsquellen und weisen diese aus. Sie bemühen sich, ihre Texte situations- und adressatengerecht zu konzipieren und an der Hochsprache zu orientieren.\n\nDie Schüler beherrschen Strategien, um Texte unterschiedlichen Schwierigkeitsgrades erörternd und gestaltend zu erschließen und in ihren wesentlichen Merkmalen zu beschreiben. Sie kennen die Wirkung ausgewählter sprachlicher Mittel und setzen diese ein – auch bei Versuchen, eigene künstlerische Texte gestaltend zu schreiben. Die Schüler sind gewohnt, ihre eigenen Texte kritisch zu prüfen und zu überarbeiten. In Kenntnis ihrer eigenen Stärken und Schwächen in Bezug auf richtiges Schreiben wenden die Schüler zielgerichtet Techniken zur Fehlerkorrektur an.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-hs-9-entwickeln-der-reflexionsfaehigkeit-ueber-sprache",
+      "stufe": "hs-9",
+      "position": 4,
+      "titel": "Entwickeln der Reflexionsfähigkeit über Sprache",
+      "text": "Die Schüler verstehen, dass Kommunikation Nachdenken und Wissen über Sprache und Sprachgebrauch voraussetzt. Sie kennen Varietäten von Sprache, ihre Funktion und ihre Wirkung. Sie erkennen unterschiedliche Erscheinungsformen der Mehrsprachigkeit und akzeptieren Mehrsprachigkeit als gesellschaftliches Faktum. Sprachliche Äußerungen werden in ihren Verwendungszusammenhängen überdacht und hinsichtlich Absicht und Wirkung untersucht. Die Schüler erweitern ihren Wortschatz alltagsund fachbezogen. Zunehmende Sicherheit gewinnen sie in der Verwendung syntaktischer Strukturen.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-7-entwickeln-des-leseverstehens",
+      "stufe": "rs-7",
+      "position": 1,
+      "titel": "Entwickeln des Leseverstehens",
+      "text": "Die Schüler nutzen verschiedene Lesetechniken und -strategien, um umfangreichere kontinuierliche und nichtkontinuierliche Texte zu verstehen, zu bearbeiten und Inhalte sachgerecht weiterzuverwenden. Die Schüler vergleichen Informationsquellen und wählen Informationen kriteriengeleitet aus. Sie geben die Quellen an. Ausgehend von literarischen Texten aus Vergangenheit und Gegenwart erschließen sich die Schüler in eigenen Gestaltungsversuchen Konflikte und Charaktere. Sie vergleichen persönliche mit literarisch gestalteten Erfahrungen und Wertvorstellungen. Dabei erleben sie die Vielfalt künstlerischer Ausdrucksmöglichkeiten. In Auseinandersetzung mit Balladen vertiefen sie ihre Einsichten in Unterschiede und Gemeinsamkeiten von Epik, Dramatik und Lyrik in Inhalt, Form und Funktion.\n\nDie Schüler lernen im Schuljahr zwei Texte auswendig.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-7-entwickeln-der-muendlichen-sprachfaehigkeit",
+      "stufe": "rs-7",
+      "position": 2,
+      "titel": "Entwickeln der mündlichen Sprachfähigkeit",
+      "text": "In der Reflexion über Gespräche und Diskussionen erweitern die Schüler ihr Wissen über mündliche Kommunikationsprozesse. Indem sie sich argumentierend mit Gegenpositionen auseinander setzen und Passagen der Diskussion selbstständig leiten, vertiefen sie ihr Wissen über die Voraussetzungen und die Wirkungsweise gelingender Kommunikation. Sie achten auf die Wirkung von sprachlichen und außersprachlichen Mitteln und wenden ihr Wissen auf Kurzvorträge und Präsentationen an.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-7-entwickeln-der-schriftlichen-sprachfaehigkeit",
+      "stufe": "rs-7",
+      "position": 3,
+      "titel": "Entwickeln der schriftlichen Sprachfähigkeit",
+      "text": "Die Schüler beherrschen die Phasen der Textproduktion und wenden sie auf die Schreibaufgaben selbstständig an. Anhand des erörternden Erschließens gewinnen sie erste Einsichten in das problemorientierte Schreiben. Unter Anleitung nutzen sie Verfahren für das gestaltende Erschließen von literarischen Texten und Sachtexten und üben sich im gestaltenden Schreiben eigener Texte. Sie beurteilen die Qualität eigener und fremder Texte anhand konkreter Kriterien.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-7-entwickeln-der-reflexionsfaehigkeit-ueber-sprache",
+      "stufe": "rs-7",
+      "position": 4,
+      "titel": "Entwickeln der Reflexionsfähigkeit über Sprache",
+      "text": "Die Schüler erweitern ihr differenziertes Wissen über Strukturen von einfachen und zusammengesetzten Sätzen sowie Möglichkeiten der Textverflechtung und nutzen es für Sprechen, Schreiben und Textuntersuchungen. Sie beherrschen die Interpunktion bei Aufzählungen, direkter Rede sowie bei mehrteiligen Satzgefügen und Satzverbindungen. Die Schüler erfassen Leistungen, Formen und Funktionen von Wortarten in ihrer Vielfalt und nutzen sie für Sprechen, Schreiben und Textuntersuchungen.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-8-entwickeln-des-leseverstehens",
+      "stufe": "rs-8",
+      "position": 1,
+      "titel": "Entwickeln des Leseverstehens",
+      "text": "Die Schüler können auch unbekannte Texte sinnerfassend und klanggestaltend vorlesen. Sie sind in der Lage, differenzierte Textstrukturen und Einzelinformationen zu erkennen und mit ihrem Vorwissen kritisch in Beziehung zu setzen. In Auseinandersetzung mit digitalen und traditionellen Angeboten von Printmedien erfassen die Schüler unterschiedliche Formen und Funktionen von Presseerzeugnissen. Im Umgang mit verschiedenen journalistischen Texten untersuchen und erkennen sie Möglichkeiten der Meinungsbeeinflussung. Sie wählen Quellen zielgerichtet sowie kriteriengeleitet aus und überprüfen Textaussagen.\n\nIm Zusammenwirken mit dem Unterricht in Geschichte, Musik und Kunst setzen sie sich erstmalig mit der Literatur einer ausgewählten Epoche auseinander und gewinnen Einblick in die spezifische künstlerische Gestaltung wesentlicher Themen der Zeit.\n\nDie Schüler lernen im Schuljahr zwei Texte auswendig.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-8-entwickeln-der-muendlichen-sprachfaehigkeit",
+      "stufe": "rs-8",
+      "position": 2,
+      "titel": "Entwickeln der mündlichen Sprachfähigkeit",
+      "text": "Die Schüler gestalten mündliche Kommunikationsprozesse in Alltagssituationen. Sie entwickeln zunehmend eine situations- und partnerangemessene Gesprächskultur, die von aktivem Zuhören und respektvollem Verhalten gekennzeichnet ist. Die Schüler können wesentliche Informationen aus gesprochenen Texten verschiedener Medien entnehmen, aufschreiben und wiedergeben.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-8-entwickeln-der-schriftlichen-sprachfaehigkeit",
+      "stufe": "rs-8",
+      "position": 3,
+      "titel": "Entwickeln der schriftlichen Sprachfähigkeit",
+      "text": "Die Schüler unterscheiden und gestalten informierende, argumentierende, appellierende und künstlerische Texte. Zunehmend komplexere Probleme können sie erörternd und epische sowie lyrische Texte gestaltend erschließen. Dabei nutzen und vergleichen die Schüler gezielt Informationsquellen und weisen diese korrekt aus. Sie gewinnen Einsichten in das untersuchende Erschließen lyrischer und kürzerer epischer Texte. Im gestaltenden Schreiben eigener Texte qualifizieren sie ihre Ausdrucksfähigkeit.\n\nGebräuchliche Stilmittel bezeichnen sie in der Fachsprache. Die Schüler schreiben Texte unter ständiger Erweiterung ihres Wortschatzes, wobei sie individuelle Fehlerschwerpunkte mithilfe von Rechtschreibstrategien und Nachschlagewerken bearbeiten und grundlegendes Regelwissen festigen.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-8-entwickeln-der-reflexionsfaehigkeit-ueber-sprache",
+      "stufe": "rs-8",
+      "position": 4,
+      "titel": "Entwickeln der Reflexionsfähigkeit über Sprache",
+      "text": "Die Schüler wenden ihr Wissen über Strukturen und Leistungen von einfachen und zusammengesetzten Sätzen beim Sprechen, Schreiben und bei Textuntersuchungen weitgehend selbstständig an. Sie beherrschen die Grundregeln der Interpunktion. Die Schüler nutzen ihr Wissen über Leistungen, Formen und Funktionen von Wortarten im Interesse einer wirkungsvollen Textgestaltung.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-9-entwickeln-des-leseverstehens",
+      "stufe": "rs-9",
+      "position": 1,
+      "titel": "Entwickeln des Leseverstehens",
+      "text": "Die Schüler sind in der Lage, weitgehend selbstständig Informationen aus digitalen sowie traditionellen Medien und komplex strukturierten Texten zu entnehmen und weiterzuverwenden. Sie beherrschen Strategien der Texterschließung, die ihnen helfen, Informationen aus kontinuierlichen und nichtkontinuierlichen Texten zu beurteilen, insbesondere unter Einbeziehung und kriteriengeleiteter Auswahl verschiedener Quellen. Sie beziehen diese Informationen sinnvoll in eigene Darstellungen ein.\n\nIn Auseinandersetzung mit Literatur aller Gattungen vertiefen die Schüler ihre Einsichten in Zusammenhänge zwischen Epoche, Autor und Werk. Rezeptiv und produktiv erweitern sie ihr Wissen über die Wirkungsmöglichkeiten ausgewählter Genres. Im Umgang mit Literatur aus unterschiedlichen Epochen erwerben die Schüler Wissen über die Entwicklung der Literatur. Sie verwenden Sekundärliteratur und beherrschen wesentliche Begriffe der Fachsprache.\n\nDie Schüler lernen im Schuljahr zwei Texte auswendig.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-9-entwickeln-der-muendlichen-sprachfaehigkeit",
+      "stufe": "rs-9",
+      "position": 2,
+      "titel": "Entwickeln der mündlichen Sprachfähigkeit",
+      "text": "Die Schüler festigen Arbeitstechniken zur Vorbereitung sowie Methoden zur Durchführung von Gesprächen und Diskussionen. Ihr Wissen über Funktion und Wirkung von Sprache befähigt sie, unter Anleitung reale und medial vermittelte Kommunikationssituationen zu untersuchen, zu gestalten und dabei Inhaltsund Beziehungsaspekte zu erkennen und zu berücksichtigen. Selbsterarbeitete Hilfen wie Visualisierungen oder Stichwortzettel setzen sie sachgerecht ein. Sie äußern sich verständlich und situationsangemessen.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-9-entwickeln-der-schriftlichen-sprachfaehigkeit",
+      "stufe": "rs-9",
+      "position": 3,
+      "titel": "Entwickeln der schriftlichen Sprachfähigkeit",
+      "text": "Die Schüler kennen Arbeitstechniken, um Prozesse und Ergebnisse ihrer Arbeit festzuhalten, zusammenzufassen, zu korrigieren und ggf. zu veröffentlichen. Sie sind vertraut mit Aufbau und Gestaltungsmöglichkeiten einer Facharbeit und beherrschen grundlegende Verfahren im Umgang mit Informationsquellen. Im Zusammenhang mit der bevorstehenden Berufswahl erarbeiten sie eine Bewerbungsmappe. Die Schüler können zunehmend selbstständig Probleme und Darstellungen mit Bezug zu ihrer Lebenswirklichkeit in literarischen und Sachtexten erörternd, untersuchend und gestaltend erschließen. Sie setzen verschiedene sprachliche Mittel beim gestaltenden Schreiben ein.\n\nSie festigen ihr orthographisches Wissen und sichern ihre Techniken zur Fehlerkorrektur.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-9-entwickeln-der-reflexionsfaehigkeit-ueber-sprache",
+      "stufe": "rs-9",
+      "position": 4,
+      "titel": "Entwickeln der Reflexionsfähigkeit über Sprache",
+      "text": "Die Schüler kennen Varietäten von Sprache, ihre Funktion und ihre Wirkung. Sie erkennen unterschiedliche Erscheinungsformen der Mehrsprachigkeit und akzeptieren Mehrsprachigkeit als gesellschaftliches Faktum. Schriftliche und mündliche Äußerungen werden in ihren Verwendungszusammenhängen reflektiert und kritisch beurteilt, Textfunktionen werden untersucht. Die Schüler erfassen angeleitet Unterschiede zwischen Gesagtem und Gemeintem, Manipulationsversuche oder gezielte Desinformation. Sie verbessern ihre Ausdrucksfähigkeit, indem sie ihren Wortschatz alltags- sowie fachbezogen erweitern und sich mit sprachlichen Mitteln auseinander setzen. Zunehmende Sicherheit gewinnen sie in der Verwendung syntaktischer Strukturen.\n\nOberschule",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-10-entwickeln-des-leseverstehens",
+      "stufe": "rs-10",
+      "position": 1,
+      "titel": "Entwickeln des Leseverstehens",
+      "text": "Ausgehend von der Erfahrung der Schüler, dass Lesen in besonderem Maße ihre Persönlichkeit bereichert, entwickeln sie ihre Leseinteressen weiter. Sie entnehmen eigenständig Informationen aus komplex strukturierten Texten und verbinden sie mit ihrem Vorwissen. Die Schüler eignen sich Strategien und Arbeitstechniken an, die sie befähigen, Informationen, Textaussagen und Medienangebote zu analysieren, zu reflektieren und kritisch zu beurteilen.\n\nIm Umgang mit deutschsprachiger Literatur aus unterschiedlichen Epochen und mit ausgewählten Werken der Weltliteratur vertiefen die Schüler grundlegende Einsichten in die Entwicklung der Literatur. Um literarische Texte selbstständig zu erschließen, können sie Zusammenhänge zwischen Texten, Entstehungszeiten und Autorenbiografien herstellen. Sie beherrschen wichtige Fachbegriffe, erkennen sprachliche Gestaltungsmittel in ihren Wirkungszusammenhängen und setzen ihr Wissen über gattungsspezifische Merkmale ein.\n\nDie Schüler lernen im Schuljahr einen Text auswendig.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-10-entwickeln-der-muendlichen-sprachfaehigkeit",
+      "stufe": "rs-10",
+      "position": 2,
+      "titel": "Entwickeln der mündlichen Sprachfähigkeit",
+      "text": "Die Schüler sind in der Lage, gelingende mündliche Kommunikation, die von Aufmerksamkeit und Respekt geprägt ist, zu gestalten. Sie können wesentliche Informationen aus umfangreichen, gesprochenen Texten und Medien verstehen und wiedergeben. Sie sind zunehmend in der Lage, Gespräche zielorientiert zu führen und zu reflektieren. Sie setzen rhetorische Mittel bewusst ein. Die Schüler trainieren Vorstellungs- und Prüfungsgespräche.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-10-entwickeln-der-schriftlichen-sprachfaehigkeit",
+      "stufe": "rs-10",
+      "position": 3,
+      "titel": "Entwickeln der schriftlichen Sprachfähigkeit",
+      "text": "Die Schüler gehen bewusst mit den Unterschieden zwischen schriftlicher und mündlicher Kommunikation um. Sie verfügen über die erforderlichen Schreibfertigkeiten, um Texte handschriftlich oder mit Hilfe von Textverarbeitungsprogrammen zweckentsprechend zu strukturieren und zu gestalten. Sie präsentieren ihre Arbeitsergebnisse wirkungsvoll. Die Schüler haben gelernt, ihre Schreibprozesse eigenständig in Abhängigkeit von der Aufgabenstellung, dem zur Verfügung stehenden Material und der Arbeitszeit zu planen. Sie konzipieren ihre Texte sprachlich differenziert, situations- und adressatengerecht und an der Hochsprache orientiert. Die Schüler beherrschen Verfahren, um Texte erörternd, gestaltend oder untersuchend zu erschließen. Die Schüler kennen Wirkungen sprachlicher Mittel und verwenden diese gezielt auch bei Versuchen, eigene künstlerische Texte gestaltend zu schreiben.\n\nSie sind gewohnt, ihre eigenen Texte kritisch zu prüfen, zu überarbeiten sowie zielgerichtet Strategien zur Fehlerkorrektur anzuwenden.",
+      "nachweis": {}
+    },
+    {
+      "id": "de-rs-10-entwickeln-der-reflexionsfaehigkeit-ueber-sprache",
+      "stufe": "rs-10",
+      "position": 4,
+      "titel": "Entwickeln der Reflexionsfähigkeit über Sprache",
+      "text": "Die Schüler verstehen, dass gelingende Kommunikation Nachdenken und Wissen über Sprache und Sprachgebrauch voraussetzt. Sie kennen und nutzen grammatische Kategorien und ihre Leistungen in situativen und funktionalen Zusammenhängen. Die Schüler wenden gelernte Strategien und Arbeitstechniken, wie grammatische Proben und Möglichkeiten der Wortschatzerweiterung, an. Sie kennen verschiedene sprachliche Varietäten wie Hochsprache, Dialekt oder Fachsprachen. Unterschiedliche stilistische Ebenen gebrauchen sie situationsgerecht.",
+      "nachweis": {}
+    }
+  ],
+  "lernbereiche": [
+    {
+      "id": "de-5-lb1",
+      "nummer": 1,
+      "stufe": "5",
+      "titel": "Gewusst wie",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-5-lb1-kennen-von-verschiedenen-lesetechniken",
+          "operator": "Kennen",
+          "titel": "Kennen von verschiedenen Lesetechniken",
+          "unterziele": [
+            {
+              "id": "de-5-lb1-kennen-von-verschiedenen-lesetechniken-u1",
+              "titel": "orientierendes, verweilendes Lesen"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb1-orientierendes-verweilendes-lesen",
+          "operator": "Kennen",
+          "titel": "orientierendes, verweilendes Lesen",
+          "unterziele": []
+        },
+        {
+          "id": "de-5-lb1-kennen-von-strategien-der-texterschliessung",
+          "operator": "Kennen",
+          "titel": "Kennen von Strategien der Texterschließung",
+          "unterziele": [
+            {
+              "id": "de-5-lb1-kennen-von-strategien-der-texterschliessung-u1",
+              "titel": "mit Überschriften arbeiten"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-strategien-der-texterschliessung-u2",
+              "titel": "Markierungstechniken"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-strategien-der-texterschliessung-u3",
+              "titel": "Einzelinformationen aus kontinuierlichen und nichtkontinuierlichen Texten erfassen, ordnen und veranschaulichen"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-strategien-der-texterschliessung-u4",
+              "titel": "Sinnabschnitte erfassen"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-strategien-der-texterschliessung-u5",
+              "titel": "Hauptgedanken erkennen"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-strategien-der-texterschliessung-u6",
+              "titel": "Informationen des Textes mit dem Alltagswissen verbinden"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb1-kennen-von-moeglichkeiten-der-informationsbeschaffu",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Informationsbeschaffung",
+          "unterziele": [
+            {
+              "id": "de-5-lb1-kennen-von-moeglichkeiten-der-informationsbeschaffu-u1",
+              "titel": "nachfragen"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-moeglichkeiten-der-informationsbeschaffu-u2",
+              "titel": "nachschlagen"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-moeglichkeiten-der-informationsbeschaffu-u3",
+              "titel": "Internetrecherche"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb1-kennen-der-phasen-der-textproduktion",
+          "operator": "Kennen",
+          "titel": "Kennen der Phasen der Textproduktion",
+          "unterziele": [
+            {
+              "id": "de-5-lb1-kennen-der-phasen-der-textproduktion-u1",
+              "titel": "Analyse der Aufgabenstellung"
+            },
+            {
+              "id": "de-5-lb1-kennen-der-phasen-der-textproduktion-u2",
+              "titel": "Methoden der Ideenfindung"
+            },
+            {
+              "id": "de-5-lb1-kennen-der-phasen-der-textproduktion-u3",
+              "titel": "Planung und Konzeption"
+            },
+            {
+              "id": "de-5-lb1-kennen-der-phasen-der-textproduktion-u4",
+              "titel": "Entwurf"
+            },
+            {
+              "id": "de-5-lb1-kennen-der-phasen-der-textproduktion-u5",
+              "titel": "Methoden der Textüberarbeitung"
+            },
+            {
+              "id": "de-5-lb1-kennen-der-phasen-der-textproduktion-u6",
+              "titel": "Textgestaltung unter Beachtung formal-ästhetischer Kriterien"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb1-anwenden-von-wissen-ueber-gespraeche",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen über Gespräche",
+          "unterziele": [
+            {
+              "id": "de-5-lb1-anwenden-von-wissen-ueber-gespraeche-u1",
+              "titel": "Gesprächsregeln"
+            },
+            {
+              "id": "de-5-lb1-anwenden-von-wissen-ueber-gespraeche-u2",
+              "titel": "deutlich und zusammenhängend sprechen"
+            },
+            {
+              "id": "de-5-lb1-anwenden-von-wissen-ueber-gespraeche-u3",
+              "titel": "zuhören und ausreden lassen"
+            },
+            {
+              "id": "de-5-lb1-anwenden-von-wissen-ueber-gespraeche-u4",
+              "titel": "an Gesagtes anknüpfen"
+            },
+            {
+              "id": "de-5-lb1-anwenden-von-wissen-ueber-gespraeche-u5",
+              "titel": "eigene Meinung äußern und begründen"
+            },
+            {
+              "id": "de-5-lb1-anwenden-von-wissen-ueber-gespraeche-u6",
+              "titel": "appellieren, argumentieren"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb1-kennen-von-arbeitstechniken-zur-gestaltung-kurzer-v",
+          "operator": "Kennen",
+          "titel": "Kennen von Arbeitstechniken zur Gestaltung kurzer Vorträge und einfacher Präsentationen",
+          "unterziele": [
+            {
+              "id": "de-5-lb1-kennen-von-arbeitstechniken-zur-gestaltung-kurzer-v-u1",
+              "titel": "Stichwortzettel"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-arbeitstechniken-zur-gestaltung-kurzer-v-u2",
+              "titel": "deutliches und freies Sprechen"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-arbeitstechniken-zur-gestaltung-kurzer-v-u3",
+              "titel": "Anschauungsmaterialien"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb1-kennen-von-merkstrategien",
+          "operator": "Kennen",
+          "titel": "Kennen von Merkstrategien",
+          "unterziele": [
+            {
+              "id": "de-5-lb1-kennen-von-merkstrategien-u1",
+              "titel": "Mnemotechniken"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-merkstrategien-u2",
+              "titel": "Teil-Lernmethode, Ganz-Lernmethode"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb1-kennen-von-techniken-der-fehlervermeidung-und-beric",
+          "operator": "Kennen",
+          "titel": "Kennen von Techniken der Fehlervermeidung und -berichtigung",
+          "unterziele": [
+            {
+              "id": "de-5-lb1-kennen-von-techniken-der-fehlervermeidung-und-beric-u1",
+              "titel": "Selbst- und Fremdkontrolle"
+            },
+            {
+              "id": "de-5-lb1-kennen-von-techniken-der-fehlervermeidung-und-beric-u2",
+              "titel": "Arbeit mit digitalen und traditionellen Wörterbüchern"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-5-lb2",
+      "nummer": 2,
+      "stufe": "5",
+      "titel": "Schritt für Schritt: Wort – Satz – Text",
+      "ustd": 45,
+      "lernziele": [
+        {
+          "id": "de-5-lb2-kennen-von-form-und-funktion-der-wortarten",
+          "operator": "Kennen",
+          "titel": "Kennen von Form und Funktion der Wortarten",
+          "unterziele": [
+            {
+              "id": "de-5-lb2-kennen-von-form-und-funktion-der-wortarten-u1",
+              "titel": "Verb"
+            },
+            {
+              "id": "de-5-lb2-kennen-von-form-und-funktion-der-wortarten-u2",
+              "titel": "Substantive und Artikel"
+            },
+            {
+              "id": "de-5-lb2-kennen-von-form-und-funktion-der-wortarten-u3",
+              "titel": "Adjektive und ihre Steigerungsstufen"
+            },
+            {
+              "id": "de-5-lb2-kennen-von-form-und-funktion-der-wortarten-u4",
+              "titel": "Personal-, Possessivpronomen"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb2-kennen-von-moeglichkeiten-der-wortschatzerweiterung",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Wortschatzerweiterung",
+          "unterziele": [
+            {
+              "id": "de-5-lb2-kennen-von-moeglichkeiten-der-wortschatzerweiterung-u1",
+              "titel": "Wortfamilien"
+            },
+            {
+              "id": "de-5-lb2-kennen-von-moeglichkeiten-der-wortschatzerweiterung-u2",
+              "titel": "Wortfelder"
+            },
+            {
+              "id": "de-5-lb2-kennen-von-moeglichkeiten-der-wortschatzerweiterung-u3",
+              "titel": "Relationen der Über- und Unterordnung"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb2-anwenden-der-satzarten",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Satzarten",
+          "unterziele": []
+        },
+        {
+          "id": "de-5-lb2-kennen-der-satzglieder",
+          "operator": "Kennen",
+          "titel": "Kennen der Satzglieder",
+          "unterziele": [
+            {
+              "id": "de-5-lb2-kennen-der-satzglieder-u1",
+              "titel": "Subjekt und Prädikat als Satzkern"
+            },
+            {
+              "id": "de-5-lb2-kennen-der-satzglieder-u2",
+              "titel": "Dativ- und Akkusativobjekt"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb2-kennen-von-vorangestellten-attributen",
+          "operator": "Kennen",
+          "titel": "Kennen von vorangestellten Attributen",
+          "unterziele": []
+        },
+        {
+          "id": "de-5-lb2-kennen-der-merkmale-von-haupt-und-nebensaetzen",
+          "operator": "Kennen",
+          "titel": "Kennen der Merkmale von Haupt- und Nebensätzen",
+          "unterziele": []
+        },
+        {
+          "id": "de-5-lb2-kennen-der-zeichensetzung",
+          "operator": "Kennen",
+          "titel": "Kennen der Zeichensetzung",
+          "unterziele": [
+            {
+              "id": "de-5-lb2-kennen-der-zeichensetzung-u1",
+              "titel": "im einfachen Satz"
+            },
+            {
+              "id": "de-5-lb2-kennen-der-zeichensetzung-u2",
+              "titel": "in zweigliedrigen Satzgefügen"
+            },
+            {
+              "id": "de-5-lb2-kennen-der-zeichensetzung-u3",
+              "titel": "bei direkter Rede"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb2-bertragen-von-wissen-ueber-grammatische-verfahren",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über grammatische Verfahren",
+          "unterziele": [
+            {
+              "id": "de-5-lb2-bertragen-von-wissen-ueber-grammatische-verfahren-u1",
+              "titel": "Umstellprobe"
+            },
+            {
+              "id": "de-5-lb2-bertragen-von-wissen-ueber-grammatische-verfahren-u2",
+              "titel": "Frageprobe"
+            },
+            {
+              "id": "de-5-lb2-bertragen-von-wissen-ueber-grammatische-verfahren-u3",
+              "titel": "Weglassprobe"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb2-kennen-von-laut-buchstaben-beziehungen",
+          "operator": "Kennen",
+          "titel": "Kennen von Laut-Buchstaben-Beziehungen",
+          "unterziele": [
+            {
+              "id": "de-5-lb2-kennen-von-laut-buchstaben-beziehungen-u1",
+              "titel": "Umgang mit dem Wörterverzeichnis"
+            },
+            {
+              "id": "de-5-lb2-kennen-von-laut-buchstaben-beziehungen-u2",
+              "titel": "kurze und lange Vokale und Konsonanten"
+            },
+            {
+              "id": "de-5-lb2-kennen-von-laut-buchstaben-beziehungen-u3",
+              "titel": "s-Laute"
+            },
+            {
+              "id": "de-5-lb2-kennen-von-laut-buchstaben-beziehungen-u4",
+              "titel": "gleich und ähnlich klingende Laute"
+            },
+            {
+              "id": "de-5-lb2-kennen-von-laut-buchstaben-beziehungen-u5",
+              "titel": "Wörter auf -ig, -lich, -isch"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb2-kennen-der-gross-und-kleinschreibung",
+          "operator": "Kennen",
+          "titel": "Kennen der Groß- und Kleinschreibung",
+          "unterziele": [
+            {
+              "id": "de-5-lb2-kennen-der-gross-und-kleinschreibung-u1",
+              "titel": "von Substantiven"
+            },
+            {
+              "id": "de-5-lb2-kennen-der-gross-und-kleinschreibung-u2",
+              "titel": "von Personalpronomen in der Anrede"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb2-anwenden-von-regeln-der-worttrennung",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Regeln der Worttrennung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-5-lb3",
+      "nummer": 3,
+      "stufe": "5",
+      "titel": "Über mich und andere: Heimat",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "de-5-lb3-einblick-gewinnen-in-die-darstellung-des-heimatorte",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Darstellung des Heimatortes bzw. der Heimatregion in unterschiedlichen Medien",
+          "unterziele": [
+            {
+              "id": "de-5-lb3-einblick-gewinnen-in-die-darstellung-des-heimatorte-u1",
+              "titel": "digitale Medien nutzen"
+            },
+            {
+              "id": "de-5-lb3-einblick-gewinnen-in-die-darstellung-des-heimatorte-u2",
+              "titel": "Informationen sammeln und ordnen"
+            },
+            {
+              "id": "de-5-lb3-einblick-gewinnen-in-die-darstellung-des-heimatorte-u3",
+              "titel": "Ergebnisse präsentieren und auswerten"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb3-anwenden-von-gebrauchsformen",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Gebrauchsformen",
+          "unterziele": [
+            {
+              "id": "de-5-lb3-anwenden-von-gebrauchsformen-u1",
+              "titel": "E-Mail, Brief"
+            },
+            {
+              "id": "de-5-lb3-anwenden-von-gebrauchsformen-u2",
+              "titel": "Zweck, Adressatenbezug, formale Gestaltung"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb3-kennen-der-merkmale-von-sagen",
+          "operator": "Kennen",
+          "titel": "Kennen der Merkmale von Sagen",
+          "unterziele": [
+            {
+              "id": "de-5-lb3-kennen-der-merkmale-von-sagen-u1",
+              "titel": "Orts- und Heimatsagen"
+            },
+            {
+              "id": "de-5-lb3-kennen-der-merkmale-von-sagen-u2",
+              "titel": "lesen, vorlesen, aktiv zuhören"
+            },
+            {
+              "id": "de-5-lb3-kennen-der-merkmale-von-sagen-u3",
+              "titel": "nacherzählen"
+            },
+            {
+              "id": "de-5-lb3-kennen-der-merkmale-von-sagen-u4",
+              "titel": "Personen- und Ortsnamen erläutern"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb3-anwenden-von-sprachlichen-mitteln-zur-auseinanderse",
+          "operator": "Anwenden",
+          "titel": "Anwenden von sprachlichen Mitteln zur Auseinandersetzung mit dem eigenen Lebensumfeld",
+          "unterziele": [
+            {
+              "id": "de-5-lb3-anwenden-von-sprachlichen-mitteln-zur-auseinanderse-u1",
+              "titel": "Selbstvorstellung"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-5-lb4",
+      "nummer": 4,
+      "stufe": "5",
+      "titel": "Entdeckungen: Natur und Geschichte",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-5-lb4-kennen-von-sachtexten-als-quelle-der-informationsge",
+          "operator": "Kennen",
+          "titel": "Kennen von Sachtexten als Quelle der Informationsgewinnung",
+          "unterziele": [
+            {
+              "id": "de-5-lb4-kennen-von-sachtexten-als-quelle-der-informationsge-u1",
+              "titel": "kurzer informierender Vortrag"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb4-kennen-sprachlicher-mittel-des-beschreibens",
+          "operator": "Kennen",
+          "titel": "Kennen sprachlicher Mittel des Beschreibens",
+          "unterziele": []
+        },
+        {
+          "id": "de-5-lb4-kennen-lyrischer-texte-als-ausdruck-der-auseinander",
+          "operator": "Kennen",
+          "titel": "Kennen lyrischer Texte als Ausdruck der Auseinandersetzung mit Naturphänomenen",
+          "unterziele": [
+            {
+              "id": "de-5-lb4-kennen-lyrischer-texte-als-ausdruck-der-auseinander-u1",
+              "titel": "Inhalt und Grundstimmung erfassen"
+            },
+            {
+              "id": "de-5-lb4-kennen-lyrischer-texte-als-ausdruck-der-auseinander-u2",
+              "titel": "Strophenaufbau, einfache Reime"
+            },
+            {
+              "id": "de-5-lb4-kennen-lyrischer-texte-als-ausdruck-der-auseinander-u3",
+              "titel": "einfache sprachliche Bilder deuten"
+            },
+            {
+              "id": "de-5-lb4-kennen-lyrischer-texte-als-ausdruck-der-auseinander-u4",
+              "titel": "Lyrik gestaltend vortragen"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-5-lb5",
+      "nummer": 5,
+      "stufe": "5",
+      "titel": "Die Welt der Bücher: Bibliotheken",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-5-lb5-einblick-gewinnen-in-moeglichkeiten-der-orientierun",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Möglichkeiten der Orientierung in Bibliotheken",
+          "unterziele": [
+            {
+              "id": "de-5-lb5-einblick-gewinnen-in-moeglichkeiten-der-orientierun-u1",
+              "titel": "Aufbau von Bibliotheken"
+            },
+            {
+              "id": "de-5-lb5-einblick-gewinnen-in-moeglichkeiten-der-orientierun-u2",
+              "titel": "Off- und Online-Kataloge nutzen"
+            },
+            {
+              "id": "de-5-lb5-einblick-gewinnen-in-moeglichkeiten-der-orientierun-u3",
+              "titel": "ein selbst gewähltes Buch vorstellen"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb5-sich-positionieren-zu-wesentlichen-inhalten-und-zur",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu wesentlichen Inhalten und zur Gestaltung eines Kinderbuches",
+          "unterziele": [
+            {
+              "id": "de-5-lb5-sich-positionieren-zu-wesentlichen-inhalten-und-zur-u1",
+              "titel": "ausgewählte Kapitel gemeinsam lesen"
+            },
+            {
+              "id": "de-5-lb5-sich-positionieren-zu-wesentlichen-inhalten-und-zur-u2",
+              "titel": "Lesetagebuch schreiben"
+            },
+            {
+              "id": "de-5-lb5-sich-positionieren-zu-wesentlichen-inhalten-und-zur-u3",
+              "titel": "gestaltendes Erschließen von Handlung, Figuren und deren Konflikten"
+            },
+            {
+              "id": "de-5-lb5-sich-positionieren-zu-wesentlichen-inhalten-und-zur-u4",
+              "titel": "künstlerische Gestaltung einschätzen"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-5-lb6",
+      "nummer": 6,
+      "stufe": "5",
+      "titel": "Fantasie und Wirklichkeit: Märchenhaftes und Unglaubliches",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-5-lb6-beurteilen-epischer-texte-hinsichtlich-der-darstell",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen epischer Texte hinsichtlich der Darstellung von Realität und Fiktion",
+          "unterziele": [
+            {
+              "id": "de-5-lb6-beurteilen-epischer-texte-hinsichtlich-der-darstell-u1",
+              "titel": "lesen, vorlesen, aktiv zuhören"
+            },
+            {
+              "id": "de-5-lb6-beurteilen-epischer-texte-hinsichtlich-der-darstell-u2",
+              "titel": "Merkmale von Volksmärchen, Kunstmärchen, Märchen unterschiedlicher Kulturen"
+            },
+            {
+              "id": "de-5-lb6-beurteilen-epischer-texte-hinsichtlich-der-darstell-u3",
+              "titel": "Realitätsnahes und Fantastisches unterscheiden"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb6-kennen-sprachlicher-mittel-des-erzaehlens",
+          "operator": "Kennen",
+          "titel": "Kennen sprachlicher Mittel des Erzählens",
+          "unterziele": [
+            {
+              "id": "de-5-lb6-kennen-sprachlicher-mittel-des-erzaehlens-u1",
+              "titel": "Gelesenes nacherzählen, Gehörtes, Gesehenes erzählen"
+            },
+            {
+              "id": "de-5-lb6-kennen-sprachlicher-mittel-des-erzaehlens-u2",
+              "titel": "freies Erzählen"
+            },
+            {
+              "id": "de-5-lb6-kennen-sprachlicher-mittel-des-erzaehlens-u3",
+              "titel": "Spannungsbogen/Höhepunkt"
+            },
+            {
+              "id": "de-5-lb6-kennen-sprachlicher-mittel-des-erzaehlens-u4",
+              "titel": "sprachliche und sprecherische Gestaltung"
+            }
+          ]
+        },
+        {
+          "id": "de-5-lb6-kennen-von-mitteln-der-kuenstlerischen-gestaltung-v",
+          "operator": "Kennen",
+          "titel": "Kennen von Mitteln der künstlerischen Gestaltung von Fantastischem und Wirklichem",
+          "unterziele": [
+            {
+              "id": "de-5-lb6-kennen-von-mitteln-der-kuenstlerischen-gestaltung-v-u1",
+              "titel": "Fantasiegeschichten schreiben"
+            },
+            {
+              "id": "de-5-lb6-kennen-von-mitteln-der-kuenstlerischen-gestaltung-v-u2",
+              "titel": "gestaltend lesen"
+            },
+            {
+              "id": "de-5-lb6-kennen-von-mitteln-der-kuenstlerischen-gestaltung-v-u3",
+              "titel": "Darstellendes Spiel"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-5-wb1",
+      "nummer": 1,
+      "stufe": "5",
+      "titel": "Vorhang auf – Das Spiel mit Licht und Schatten",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-5-wb1-kennen-des-schattenspiels-als-kuenstlerisch-dramati",
+          "operator": "Kennen",
+          "titel": "Kennen des Schattenspiels als künstlerisch dramatische Darstellungsform",
+          "unterziele": [
+            {
+              "id": "de-5-wb1-kennen-des-schattenspiels-als-kuenstlerisch-dramati-u1",
+              "titel": "Herkunft und Arten"
+            },
+            {
+              "id": "de-5-wb1-kennen-des-schattenspiels-als-kuenstlerisch-dramati-u2",
+              "titel": "Bühnenformen"
+            }
+          ]
+        },
+        {
+          "id": "de-5-wb1-gestalten-eines-schattenspiels-nach-literarischer-v",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Schattenspiels nach literarischer Vorlage",
+          "unterziele": [
+            {
+              "id": "de-5-wb1-gestalten-eines-schattenspiels-nach-literarischer-v-u1",
+              "titel": "kreative Ausgestaltung"
+            },
+            {
+              "id": "de-5-wb1-gestalten-eines-schattenspiels-nach-literarischer-v-u2",
+              "titel": "Probenphase"
+            },
+            {
+              "id": "de-5-wb1-gestalten-eines-schattenspiels-nach-literarischer-v-u3",
+              "titel": "Präsentation"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-5-wb2",
+      "nummer": 2,
+      "stufe": "5",
+      "titel": "Reise in die Vergangenheit",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-5-wb2-kennen-der-entstehung-von-namen",
+          "operator": "Kennen",
+          "titel": "Kennen der Entstehung von Namen",
+          "unterziele": [
+            {
+              "id": "de-5-wb2-kennen-der-entstehung-von-namen-u1",
+              "titel": "Vor- und Nachnamen"
+            },
+            {
+              "id": "de-5-wb2-kennen-der-entstehung-von-namen-u2",
+              "titel": "geographische Namen, Orts- und Flurnamen"
+            }
+          ]
+        },
+        {
+          "id": "de-5-wb2-einblick-gewinnen-in-moeglichkeiten-der-familienfor",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Möglichkeiten der Familienforschung",
+          "unterziele": []
+        },
+        {
+          "id": "de-5-wb2-einblick-gewinnen-in-die-sprachentwicklung-anhand-v",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Sprachentwicklung anhand von Erb-, Lehn- und Fremdwörtern",
+          "unterziele": []
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-5-wb3",
+      "nummer": 3,
+      "stufe": "5",
+      "titel": "Lyrik verstehen",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-5-wb3-gestalten-lyrischer-texte",
+          "operator": "Gestalten",
+          "titel": "Gestalten lyrischer Texte",
+          "unterziele": [
+            {
+              "id": "de-5-wb3-gestalten-lyrischer-texte-u1",
+              "titel": "rezitieren"
+            },
+            {
+              "id": "de-5-wb3-gestalten-lyrischer-texte-u2",
+              "titel": "nach Vorgaben schreiben"
+            },
+            {
+              "id": "de-5-wb3-gestalten-lyrischer-texte-u3",
+              "titel": "präsentieren"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-6-lb1",
+      "nummer": 1,
+      "stufe": "6",
+      "titel": "Gewusst wie",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-6-lb1-beherrschen-von-verschiedenen-lesetechniken",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von verschiedenen Lesetechniken",
+          "unterziele": [
+            {
+              "id": "de-6-lb1-beherrschen-von-verschiedenen-lesetechniken-u1",
+              "titel": "orientierendes, verweilendes Lesen"
+            },
+            {
+              "id": "de-6-lb1-beherrschen-von-verschiedenen-lesetechniken-u2",
+              "titel": "selektives Lesen"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb1-beherrschen-von-strategien-der-texterschliessung",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Strategien der Texterschließung",
+          "unterziele": [
+            {
+              "id": "de-6-lb1-beherrschen-von-strategien-der-texterschliessung-u1",
+              "titel": "Symbole, Randnotizen"
+            },
+            {
+              "id": "de-6-lb1-beherrschen-von-strategien-der-texterschliessung-u2",
+              "titel": "Informationen erfassen, ordnen und veranschaulichen"
+            },
+            {
+              "id": "de-6-lb1-beherrschen-von-strategien-der-texterschliessung-u3",
+              "titel": "Wortbedeutung aus dem Kontext erschließen"
+            },
+            {
+              "id": "de-6-lb1-beherrschen-von-strategien-der-texterschliessung-u4",
+              "titel": "wesentliche von unwesentlichen Informationen unterscheiden"
+            },
+            {
+              "id": "de-6-lb1-beherrschen-von-strategien-der-texterschliessung-u5",
+              "titel": "Sinnabschnitte erfassen"
+            },
+            {
+              "id": "de-6-lb1-beherrschen-von-strategien-der-texterschliessung-u6",
+              "titel": "Hauptgedanken erkennen"
+            },
+            {
+              "id": "de-6-lb1-beherrschen-von-strategien-der-texterschliessung-u7",
+              "titel": "Informationen des Textes mit Alltagswissen und persönlichen Erfahrungen verbinden"
+            },
+            {
+              "id": "de-6-lb1-beherrschen-von-strategien-der-texterschliessung-u8",
+              "titel": "nichtkontinuierliche Texte erarbeiten"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb1-kennen-von-moeglichkeiten-der-informationsbeschaffu",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Informationsbeschaffung",
+          "unterziele": [
+            {
+              "id": "de-6-lb1-kennen-von-moeglichkeiten-der-informationsbeschaffu-u1",
+              "titel": "Internetrecherche"
+            },
+            {
+              "id": "de-6-lb1-kennen-von-moeglichkeiten-der-informationsbeschaffu-u2",
+              "titel": "einfache Formen der Quellenangabe"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb1-bertragen-von-wissen-ueber-die-phasen-der-textprodu",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über die Phasen der Textproduktion auf neue Schreibaufgaben",
+          "unterziele": []
+        },
+        {
+          "id": "de-6-lb1-einblick-gewinnen-in-grundlegende-ablaeufe-von-disk",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in grundlegende Abläufe von Diskussionen",
+          "unterziele": [
+            {
+              "id": "de-6-lb1-einblick-gewinnen-in-grundlegende-ablaeufe-von-disk-u1",
+              "titel": "eigene Meinung sachlich äußern und begründen"
+            },
+            {
+              "id": "de-6-lb1-einblick-gewinnen-in-grundlegende-ablaeufe-von-disk-u2",
+              "titel": "argumentierende und appellierende Redebeiträge"
+            },
+            {
+              "id": "de-6-lb1-einblick-gewinnen-in-grundlegende-ablaeufe-von-disk-u3",
+              "titel": "auf Gegenmeinungen reagieren"
+            },
+            {
+              "id": "de-6-lb1-einblick-gewinnen-in-grundlegende-ablaeufe-von-disk-u4",
+              "titel": "Organisation und Regeln der Diskussion"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb1-bertragen-von-wissen-ueber-arbeitstechniken-des-kur",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Arbeitstechniken des Kurzvortrages und einfacher Präsentationen",
+          "unterziele": []
+        },
+        {
+          "id": "de-6-lb1-beherrschen-von-merkstrategien",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Merkstrategien",
+          "unterziele": [
+            {
+              "id": "de-6-lb1-beherrschen-von-merkstrategien-u1",
+              "titel": "Textinhalte visualisieren"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb1-anwenden-von-techniken-der-fehlervermeidung-und-ber",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Techniken der Fehlervermeidung und -berichtigung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-6-lb2",
+      "nummer": 2,
+      "stufe": "6",
+      "titel": "Schritt für Schritt: Wort – Satz – Text",
+      "ustd": 45,
+      "lernziele": [
+        {
+          "id": "de-6-lb2-beherrschen-von-wissen-ueber-form-und-funktion-der",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Wissen über Form und Funktion der Wortarten",
+          "unterziele": [
+            {
+              "id": "de-6-lb2-beherrschen-von-wissen-ueber-form-und-funktion-der-u1",
+              "titel": "Verb"
+            },
+            {
+              "id": "de-6-lb2-beherrschen-von-wissen-ueber-form-und-funktion-der-u2",
+              "titel": "Substantiv, Adjektiv, Pronomen"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb2-kennen-der-funktion-von",
+          "operator": "Kennen",
+          "titel": "Kennen der Funktion von",
+          "unterziele": [
+            {
+              "id": "de-6-lb2-kennen-der-funktion-von-u1",
+              "titel": "Präpositionen mit Dativ, Akkusativ"
+            },
+            {
+              "id": "de-6-lb2-kennen-der-funktion-von-u2",
+              "titel": "Konjunktionen"
+            },
+            {
+              "id": "de-6-lb2-kennen-der-funktion-von-u3",
+              "titel": "Adverbien"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb2-bertragen-von-wissen-ueber-wortschatzerweiterung",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Wortschatzerweiterung",
+          "unterziele": [
+            {
+              "id": "de-6-lb2-bertragen-von-wissen-ueber-wortschatzerweiterung-u1",
+              "titel": "Relationen der Über- und Unterordnung"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb2-bertragen-von-formen-der-wortbildung-auf-adjektive",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Formen der Wortbildung auf Adjektive",
+          "unterziele": []
+        },
+        {
+          "id": "de-6-lb2-kennen-von-form-und-funktion-der-genitivobjekte",
+          "operator": "Kennen",
+          "titel": "Kennen von Form und Funktion der Genitivobjekte",
+          "unterziele": [
+            {
+              "id": "de-6-lb2-kennen-von-form-und-funktion-der-genitivobjekte-u1",
+              "titel": "Lokal-, Temporal-, Modal- und Kausalbestimmungen"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb2-kennen-von-nachgestellten-attributen",
+          "operator": "Kennen",
+          "titel": "Kennen von nachgestellten Attributen",
+          "unterziele": [
+            {
+              "id": "de-6-lb2-kennen-von-nachgestellten-attributen-u1",
+              "titel": "Wort, Wortgruppe, Nebensatz"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb2-beherrschen-der-zeichensetzung-in-einfachen-aufzaeh",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Zeichensetzung in einfachen Aufzählungen und zweigliedrigen Satzgefügen",
+          "unterziele": [
+            {
+              "id": "de-6-lb2-beherrschen-der-zeichensetzung-in-einfachen-aufzaeh-u1",
+              "titel": "Merkmale von Haupt- und Nebensätzen"
+            },
+            {
+              "id": "de-6-lb2-beherrschen-der-zeichensetzung-in-einfachen-aufzaeh-u2",
+              "titel": "Konjunktionen, Relativpronomen"
+            },
+            {
+              "id": "de-6-lb2-beherrschen-der-zeichensetzung-in-einfachen-aufzaeh-u3",
+              "titel": "dass/das"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb2-kennen-der-zeichensetzung-in-zweigliedrigen-satzver",
+          "operator": "Kennen",
+          "titel": "Kennen der Zeichensetzung in zweigliedrigen Satzverbindungen",
+          "unterziele": []
+        },
+        {
+          "id": "de-6-lb2-kennen-der-zeichensetzung-bei-direkter-rede",
+          "operator": "Kennen",
+          "titel": "Kennen der Zeichensetzung bei direkter Rede",
+          "unterziele": []
+        },
+        {
+          "id": "de-6-lb2-anwenden-von-grammatischen-verfahren",
+          "operator": "Anwenden",
+          "titel": "Anwenden von grammatischen Verfahren",
+          "unterziele": [
+            {
+              "id": "de-6-lb2-anwenden-von-grammatischen-verfahren-u1",
+              "titel": "Ersatzprobe"
+            },
+            {
+              "id": "de-6-lb2-anwenden-von-grammatischen-verfahren-u2",
+              "titel": "Erweiterungsprobe"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb2-bertragen-von-wissen-ueber-laut-buchstaben-beziehun",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Laut-Buchstaben-Beziehungen",
+          "unterziele": []
+        },
+        {
+          "id": "de-6-lb2-kennen-der-gross-und-kleinschreibung",
+          "operator": "Kennen",
+          "titel": "Kennen der Groß- und Kleinschreibung",
+          "unterziele": [
+            {
+              "id": "de-6-lb2-kennen-der-gross-und-kleinschreibung-u1",
+              "titel": "substantivierte Verben und Adjektive"
+            },
+            {
+              "id": "de-6-lb2-kennen-der-gross-und-kleinschreibung-u2",
+              "titel": "Personalpronomen in der Anrede"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-6-lb3",
+      "nummer": 3,
+      "stufe": "6",
+      "titel": "Über mich und andere: Kinder hier und anderswo",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "de-6-lb3-kennen-von-moeglichkeiten-der-informationsgewinnung",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Informationsgewinnung zum Thema",
+          "unterziele": [
+            {
+              "id": "de-6-lb3-kennen-von-moeglichkeiten-der-informationsgewinnung-u1",
+              "titel": "literarische und Sachtexte"
+            },
+            {
+              "id": "de-6-lb3-kennen-von-moeglichkeiten-der-informationsgewinnung-u2",
+              "titel": "lesen, vorlesen, aktiv zuhören"
+            },
+            {
+              "id": "de-6-lb3-kennen-von-moeglichkeiten-der-informationsgewinnung-u3",
+              "titel": "Gespräche und Diskussionen zu Sachverhalten und Konflikten"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb3-kennen-sprachlicher-mittel-des-berichtens",
+          "operator": "Kennen",
+          "titel": "Kennen sprachlicher Mittel des Berichtens",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-6-lb4",
+      "nummer": 4,
+      "stufe": "6",
+      "titel": "Entdeckungen: Helden und Idole",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-6-lb4-kennen-von-moeglichkeiten-des-figurenaufbaus-und-de",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten des Figurenaufbaus und der Konfliktgestaltung in epischen Texten",
+          "unterziele": [
+            {
+              "id": "de-6-lb4-kennen-von-moeglichkeiten-des-figurenaufbaus-und-de-u1",
+              "titel": "lesen, vorlesen, aktiv zuhören"
+            },
+            {
+              "id": "de-6-lb4-kennen-von-moeglichkeiten-des-figurenaufbaus-und-de-u2",
+              "titel": "nacherzählen"
+            },
+            {
+              "id": "de-6-lb4-kennen-von-moeglichkeiten-des-figurenaufbaus-und-de-u3",
+              "titel": "Merkmale von Götter- und Heldensagen"
+            },
+            {
+              "id": "de-6-lb4-kennen-von-moeglichkeiten-des-figurenaufbaus-und-de-u4",
+              "titel": "Handlungsweisen und -motive von literarischen Figuren in Ausnahmesituationen"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb4-sich-positionieren-zur-darstellung-von-historischen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Darstellung von historischen und modernen Helden in unterschiedlichen Medien",
+          "unterziele": [
+            {
+              "id": "de-6-lb4-sich-positionieren-zur-darstellung-von-historischen-u1",
+              "titel": "zwischen realen und fiktiven/virtuellen Welten unterscheiden"
+            },
+            {
+              "id": "de-6-lb4-sich-positionieren-zur-darstellung-von-historischen-u2",
+              "titel": "Einflüsse von Medien auf Vorstellungen, Gefühle und Verhalten untersuchen"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb4-beherrschen-sprachlicher-mittel-des-beschreibens",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen sprachlicher Mittel des Beschreibens",
+          "unterziele": []
+        },
+        {
+          "id": "de-6-lb4-gestalten-eines-epischen-textes-unter-beachtung-spr",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines epischen Textes unter Beachtung sprechkünstlerischer Möglichkeiten",
+          "unterziele": [
+            {
+              "id": "de-6-lb4-gestalten-eines-epischen-textes-unter-beachtung-spr-u1",
+              "titel": "gestaltend lesen"
+            },
+            {
+              "id": "de-6-lb4-gestalten-eines-epischen-textes-unter-beachtung-spr-u2",
+              "titel": "Darstellendes Spiel"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-6-lb5",
+      "nummer": 5,
+      "stufe": "6",
+      "titel": "Die Welt der Bücher: Autor und Buch",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-6-lb5-einblick-gewinnen-in-die-entstehung-eines-buches",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Entstehung eines Buches",
+          "unterziele": [
+            {
+              "id": "de-6-lb5-einblick-gewinnen-in-die-entstehung-eines-buches-u1",
+              "titel": "Arbeit des Autors"
+            },
+            {
+              "id": "de-6-lb5-einblick-gewinnen-in-die-entstehung-eines-buches-u2",
+              "titel": "Aufgaben eines Verlages"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb5-sich-positionieren-zu-wesentlichen-inhalten-und-zur",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu wesentlichen Inhalten und zur Gestaltung eines Buches",
+          "unterziele": [
+            {
+              "id": "de-6-lb5-sich-positionieren-zu-wesentlichen-inhalten-und-zur-u1",
+              "titel": "Lesetagebuch schreiben"
+            },
+            {
+              "id": "de-6-lb5-sich-positionieren-zu-wesentlichen-inhalten-und-zur-u2",
+              "titel": "gestaltendes Erschließen von Handlung, Figuren und deren Konflikten"
+            },
+            {
+              "id": "de-6-lb5-sich-positionieren-zu-wesentlichen-inhalten-und-zur-u3",
+              "titel": "Möglichkeiten der Konfliktlösung"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb5-anwenden-von-wissen-zur-buchempfehlung-und-buchvors",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen zur Buchempfehlung und Buchvorstellung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-6-lb6",
+      "nummer": 6,
+      "stufe": "6",
+      "titel": "Fantasie und Wirklichkeit: Abenteuer und Gruseliges",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-6-lb6-anwenden-von-wissen-ueber-den-spannungsaufbau-in-ep",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen über den Spannungsaufbau in epischen und lyrischen Texten",
+          "unterziele": [
+            {
+              "id": "de-6-lb6-anwenden-von-wissen-ueber-den-spannungsaufbau-in-ep-u1",
+              "titel": "lesen, vorlesen, aktiv zuhören"
+            },
+            {
+              "id": "de-6-lb6-anwenden-von-wissen-ueber-den-spannungsaufbau-in-ep-u2",
+              "titel": "nacherzählen"
+            },
+            {
+              "id": "de-6-lb6-anwenden-von-wissen-ueber-den-spannungsaufbau-in-ep-u3",
+              "titel": "Inhalt und Grundstimmung erfassen"
+            },
+            {
+              "id": "de-6-lb6-anwenden-von-wissen-ueber-den-spannungsaufbau-in-ep-u4",
+              "titel": "einfache sprachliche Bilder erkennen und deuten"
+            },
+            {
+              "id": "de-6-lb6-anwenden-von-wissen-ueber-den-spannungsaufbau-in-ep-u5",
+              "titel": "gestaltend lesen"
+            }
+          ]
+        },
+        {
+          "id": "de-6-lb6-gestalten-einer-abenteuer-oder-einer-gruselgeschich",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Abenteuer- oder einer Gruselgeschichte",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-6-wb1",
+      "nummer": 1,
+      "stufe": "6",
+      "titel": "Vorhang auf – Lasst die Puppen tanzen",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-6-wb1-kennen-von-gestaltungsprinzipien-des-puppenspiels",
+          "operator": "Kennen",
+          "titel": "Kennen von Gestaltungsprinzipien des Puppenspiels",
+          "unterziele": [
+            {
+              "id": "de-6-wb1-kennen-von-gestaltungsprinzipien-des-puppenspiels-u1",
+              "titel": "Aufführungstechniken"
+            }
+          ]
+        },
+        {
+          "id": "de-6-wb1-gestalten-eines-puppenspiels-nach-literarischer-vor",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Puppenspiels nach literarischer Vorlage",
+          "unterziele": [
+            {
+              "id": "de-6-wb1-gestalten-eines-puppenspiels-nach-literarischer-vor-u1",
+              "titel": "szenisches Lesen"
+            },
+            {
+              "id": "de-6-wb1-gestalten-eines-puppenspiels-nach-literarischer-vor-u2",
+              "titel": "Regieanweisungen umsetzen"
+            },
+            {
+              "id": "de-6-wb1-gestalten-eines-puppenspiels-nach-literarischer-vor-u3",
+              "titel": "Aufführung"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-6-wb2",
+      "nummer": 2,
+      "stufe": "6",
+      "titel": "Verknüpfte Geschichten",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-6-wb2-kennen-von-gestaltungsprinzipien-von-hypertexten",
+          "operator": "Kennen",
+          "titel": "Kennen von Gestaltungsprinzipien von Hypertexten",
+          "unterziele": [
+            {
+              "id": "de-6-wb2-kennen-von-gestaltungsprinzipien-von-hypertexten-u1",
+              "titel": "Textabschnitte mit Textverarbeitungsprogrammen verfassen"
+            },
+            {
+              "id": "de-6-wb2-kennen-von-gestaltungsprinzipien-von-hypertexten-u2",
+              "titel": "Animation"
+            },
+            {
+              "id": "de-6-wb2-kennen-von-gestaltungsprinzipien-von-hypertexten-u3",
+              "titel": "nach Schlüsselwörtern erzählen"
+            },
+            {
+              "id": "de-6-wb2-kennen-von-gestaltungsprinzipien-von-hypertexten-u4",
+              "titel": "Textabschnitte zum Hypertext verlinken"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-6-wb3",
+      "nummer": 3,
+      "stufe": "6",
+      "titel": "Feste feiern – Traditionen wahren",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-6-wb3-anwenden-von-wissen-zur-informationsgewinnung-bei-r",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen zur Informationsgewinnung bei Recherchen über regionales Brauchtum",
+          "unterziele": [
+            {
+              "id": "de-6-wb3-anwenden-von-wissen-zur-informationsgewinnung-bei-r-u1",
+              "titel": "Entstehung, Bedeutung und Pflege"
+            },
+            {
+              "id": "de-6-wb3-anwenden-von-wissen-zur-informationsgewinnung-bei-r-u2",
+              "titel": "Materialsammlung"
+            },
+            {
+              "id": "de-6-wb3-anwenden-von-wissen-zur-informationsgewinnung-bei-r-u3",
+              "titel": "Präsentation"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-hs-7-lb1",
+      "nummer": 1,
+      "stufe": "hs-7",
+      "titel": "Gewusst wie",
+      "ustd": 13,
+      "lernziele": [
+        {
+          "id": "de-hs-7-lb1-beherrschen-von-lesetechniken",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Lesetechniken",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb1-beherrschen-von-lesetechniken-u1",
+              "titel": "orientierendes, verweilendes, selektives Lesen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb1-beherrschen-von-strategien-der-texterschliessung",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Strategien der Texterschließung",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u1",
+              "titel": "Inhalte durch Assoziationen zu Überschriften, Titeln, Bildern vorhersagen"
+            },
+            {
+              "id": "de-hs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u2",
+              "titel": "Informationen unter bestimmten Gesichtspunkten erfassen und veranschaulichen"
+            },
+            {
+              "id": "de-hs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u3",
+              "titel": "Sinnabschnitte erfassen"
+            },
+            {
+              "id": "de-hs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u4",
+              "titel": "Hauptgedanken erkennen"
+            },
+            {
+              "id": "de-hs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u5",
+              "titel": "Text- und Bildinhalte vergleichen und in Beziehung zueinander setzen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-die-informationsbesch",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über die Informationsbeschaffung",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-die-informationsbesch-u1",
+              "titel": "Informationssuche mit Internetrecherche"
+            },
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-die-informationsbesch-u2",
+              "titel": "Stichwortnotizen als kurze Inhaltsangabe"
+            },
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-die-informationsbesch-u3",
+              "titel": "einfache Formen der Quellenangabe"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-die-phasen-der-textpr",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über die Phasen der Textproduktion auf neue Schreibaufgaben",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-diskussionen",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Diskussionen",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-diskussionen-u1",
+              "titel": "eigene Meinung sachlich äußern und begründen"
+            },
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-diskussionen-u2",
+              "titel": "auf Gegenmeinungen adressaten- und situationsgerecht reagieren"
+            },
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-diskussionen-u3",
+              "titel": "Regeln der Diskussion einhalten"
+            },
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-diskussionen-u4",
+              "titel": "Passagen der Diskussion selbstständig leiten"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-arbeitstechniken-des",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Arbeitstechniken des Kurzvortrages und der Präsentation",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-arbeitstechniken-des-u1",
+              "titel": "Stichwortzettel erarbeiten"
+            },
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-arbeitstechniken-des-u2",
+              "titel": "deutlich und frei sprechen"
+            },
+            {
+              "id": "de-hs-7-lb1-bertragen-von-wissen-ueber-arbeitstechniken-des-u3",
+              "titel": "visualisieren"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb1-beherrschen-von-techniken-der-fehlervermeidung-u",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Techniken der Fehlervermeidung und -berichtigung",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb1-beherrschen-von-techniken-der-fehlervermeidung-u-u1",
+              "titel": "Selbst- und Fremdkontrolle"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-7-lb2",
+      "nummer": 2,
+      "stufe": "hs-7",
+      "titel": "Schritt für Schritt: Wort – Satz – Text",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "de-hs-7-lb2-bertragen-von-wissen-ueber-form-und-funktion-der",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Form und Funktion der Wortarten",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb2-kennen-von-funktion-und-form-der-satzglieder",
+          "operator": "Kennen",
+          "titel": "Kennen von Funktion und Form der Satzglieder",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb2-bertragen-von-wissen-ueber-die-wortschatzerweite",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über die Wortschatzerweiterung auf neue Sachverhalte",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb2-beherrschen-der-zeichensetzung",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Zeichensetzung",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb2-beherrschen-der-zeichensetzung-u1",
+              "titel": "bei Aufzählungen von Wörtern und Wortgruppen"
+            },
+            {
+              "id": "de-hs-7-lb2-beherrschen-der-zeichensetzung-u2",
+              "titel": "bei direkter Rede"
+            },
+            {
+              "id": "de-hs-7-lb2-beherrschen-der-zeichensetzung-u3",
+              "titel": "in zweigliedrigen Satzverbindungen und Satzgefügen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb2-kennen-der-zeichensetzung-bei-datumsangaben",
+          "operator": "Kennen",
+          "titel": "Kennen der Zeichensetzung bei Datumsangaben",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb2-anwenden-von-grammatischen-verfahren",
+          "operator": "Anwenden",
+          "titel": "Anwenden von grammatischen Verfahren",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb2-kennen-der-regeln-der-gross-und-kleinschreibung",
+          "operator": "Kennen",
+          "titel": "Kennen der Regeln der Groß- und Kleinschreibung",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb2-kennen-der-regeln-der-gross-und-kleinschreibung-u1",
+              "titel": "Substantivierung von Verben und Adjektiven"
+            },
+            {
+              "id": "de-hs-7-lb2-kennen-der-regeln-der-gross-und-kleinschreibung-u2",
+              "titel": "Zeitangaben in Form von Substantiven und Adverbien"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb2-einblick-gewinnen-in-regeln-der-getrennt-und-zus",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Regeln der Getrennt- und Zusammenschreibung",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb2-kennen-der-schreibung-von-haeufig-vorkommenden-f",
+          "operator": "Kennen",
+          "titel": "Kennen der Schreibung von häufig vorkommenden Fremdwörtern",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb2-beherrschen-von-laut-buchstaben-beziehungen",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Laut-Buchstaben-Beziehungen",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-7-lb3",
+      "nummer": 3,
+      "stufe": "hs-7",
+      "titel": "Über mich und andere: Clique und Außenseiter",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "de-hs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Gestaltung von Charakteren und Handlungsweisen von Figuren",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere-u1",
+              "titel": "lesen, vorlesen, aktiv zuhören"
+            },
+            {
+              "id": "de-hs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere-u2",
+              "titel": "gestaltender Vortrag einer Fabel"
+            },
+            {
+              "id": "de-hs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere-u3",
+              "titel": "künstlerische Gestaltung"
+            },
+            {
+              "id": "de-hs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere-u4",
+              "titel": "mündliches Argumentieren"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb3-bertragen-von-wissen-zum-lernbereichsthema-auf-d",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen zum Lernbereichsthema auf die Gestaltung eigener Texte",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-7-lb4",
+      "nummer": 4,
+      "stufe": "hs-7",
+      "titel": "Entdeckungen: Das Fremde",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-hs-7-lb4-kennen-von-moeglichkeiten-der-darstellung-des-le",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Darstellung des Lernbereichsthemas in Sachtexten",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb4-beherrschen-von-sprachlichen-mitteln-des-bericht",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von sprachlichen Mitteln des Berichtens",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-7-lb4-kennen-von-strategien-des-eroerternden-erschlies",
+          "operator": "Kennen",
+          "titel": "Kennen von Strategien des erörternden Erschließens",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb4-kennen-von-strategien-des-eroerternden-erschlies-u1",
+              "titel": "Problem erkennen"
+            },
+            {
+              "id": "de-hs-7-lb4-kennen-von-strategien-des-eroerternden-erschlies-u2",
+              "titel": "Argumente finden und abwägen"
+            },
+            {
+              "id": "de-hs-7-lb4-kennen-von-strategien-des-eroerternden-erschlies-u3",
+              "titel": "Position beziehen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb4-bertragen-von-wissen-zum-thema-auf-eine-praesent",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen zum Thema auf eine Präsentation",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-7-lb5",
+      "nummer": 5,
+      "stufe": "hs-7",
+      "titel": "Die Welt der Bücher: Denken und Handeln",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "de-hs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Gestaltung von literarischen Figuren in einem ausgewählten Jugendbuch",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u1",
+              "titel": "Lesetagebuch schreiben"
+            },
+            {
+              "id": "de-hs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u2",
+              "titel": "Handlungsaufbau, Figuren und deren Verhaltensweisen erschließen"
+            },
+            {
+              "id": "de-hs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u3",
+              "titel": "Gefühle einer Figur wiedergeben"
+            },
+            {
+              "id": "de-hs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u4",
+              "titel": "in literarische Figuren hineinversetzen"
+            },
+            {
+              "id": "de-hs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u5",
+              "titel": "eigene Erlebnisse in Beziehung setzen"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-7-lb6",
+      "nummer": 6,
+      "stufe": "hs-7",
+      "titel": "Fantasie und Wirklichkeit: Balladen",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-hs-7-lb6-kennen-von-balladen-als-genre-der-lyrik",
+          "operator": "Kennen",
+          "titel": "Kennen von Balladen als Genre der Lyrik",
+          "unterziele": [
+            {
+              "id": "de-hs-7-lb6-kennen-von-balladen-als-genre-der-lyrik-u1",
+              "titel": "Balladen in Vergangenheit und Gegenwart"
+            },
+            {
+              "id": "de-hs-7-lb6-kennen-von-balladen-als-genre-der-lyrik-u2",
+              "titel": "lyrische, epische, dramatische Elemente"
+            },
+            {
+              "id": "de-hs-7-lb6-kennen-von-balladen-als-genre-der-lyrik-u3",
+              "titel": "lesen, vorlesen, nacherzählen"
+            },
+            {
+              "id": "de-hs-7-lb6-kennen-von-balladen-als-genre-der-lyrik-u4",
+              "titel": "gestaltendes Erschließen einer Ballade"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-lb6-kennen-dramatischer-kleinformen",
+          "operator": "Kennen",
+          "titel": "Kennen dramatischer Kleinformen",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-7-wb1",
+      "nummer": 1,
+      "stufe": "hs-7",
+      "titel": "Hörspiel",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-hs-7-wb1-kennen-eines-hoerspiels-als-moeglichkeit-der-kue",
+          "operator": "Kennen",
+          "titel": "Kennen eines Hörspiels als Möglichkeit der künstlerischen Gestaltung literarischer Texte",
+          "unterziele": [
+            {
+              "id": "de-hs-7-wb1-kennen-eines-hoerspiels-als-moeglichkeit-der-kue-u1",
+              "titel": "aktiv zuhören"
+            },
+            {
+              "id": "de-hs-7-wb1-kennen-eines-hoerspiels-als-moeglichkeit-der-kue-u2",
+              "titel": "Umsetzung des Textes nachvollziehen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-wb1-gestalten-eines-hoerspiels-bzw-von-hoerspielsequ",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Hörspiels bzw. von Hörspielsequenzen nach Textvorlage",
+          "unterziele": [
+            {
+              "id": "de-hs-7-wb1-gestalten-eines-hoerspiels-bzw-von-hoerspielsequ-u1",
+              "titel": "Textgrundlage bearbeiten bzw. erstellen"
+            },
+            {
+              "id": "de-hs-7-wb1-gestalten-eines-hoerspiels-bzw-von-hoerspielsequ-u2",
+              "titel": "Ergebnisse festhalten und präsentieren"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-hs-7-wb2",
+      "nummer": 2,
+      "stufe": "hs-7",
+      "titel": "Werbung",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-hs-7-wb2-kennen-von-gestaltungsprinzipien-der-werbung",
+          "operator": "Kennen",
+          "titel": "Kennen von Gestaltungsprinzipien der Werbung",
+          "unterziele": [
+            {
+              "id": "de-hs-7-wb2-kennen-von-gestaltungsprinzipien-der-werbung-u1",
+              "titel": "Ziel – Mittel – Wirkung"
+            },
+            {
+              "id": "de-hs-7-wb2-kennen-von-gestaltungsprinzipien-der-werbung-u2",
+              "titel": "Produktion und Vermarktung"
+            },
+            {
+              "id": "de-hs-7-wb2-kennen-von-gestaltungsprinzipien-der-werbung-u3",
+              "titel": "verschiedene Medien untersuchen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-7-wb2-gestalten-eines-werbebeitrags-mit-praesentation",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Werbebeitrags mit Präsentation",
+          "unterziele": []
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-hs-7-wb3",
+      "nummer": 3,
+      "stufe": "hs-7",
+      "titel": "Wünsche zwischen Traum und Wirklichkeit",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-hs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen zur sprachlichen Gestaltung von epischen Texten",
+          "unterziele": [
+            {
+              "id": "de-hs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u1",
+              "titel": "Auseinandersetzung mit dem Verhältnis von Realität und Fiktion"
+            },
+            {
+              "id": "de-hs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u2",
+              "titel": "Ideenfindung"
+            },
+            {
+              "id": "de-hs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u3",
+              "titel": "weiterschreiben"
+            },
+            {
+              "id": "de-hs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u4",
+              "titel": "umschreiben"
+            },
+            {
+              "id": "de-hs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u5",
+              "titel": "Geschichten verfassen"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-hs-8-lb1",
+      "nummer": 1,
+      "stufe": "hs-8",
+      "titel": "Gewusst wie",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-hs-8-lb1-beherrschen-von-lesetechniken",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Lesetechniken",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb1-beherrschen-von-lesetechniken-u1",
+              "titel": "orientierendes, verweilendes, selektives Lesen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb1-bertragen-von-strategien-der-texterschliessung",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Strategien der Texterschließung",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb1-bertragen-von-strategien-der-texterschliessung-u1",
+              "titel": "Inhalte vorhersagen"
+            },
+            {
+              "id": "de-hs-8-lb1-bertragen-von-strategien-der-texterschliessung-u2",
+              "titel": "Informationen erfassen, strukturieren und veranschaulichen"
+            },
+            {
+              "id": "de-hs-8-lb1-bertragen-von-strategien-der-texterschliessung-u3",
+              "titel": "Bezüge zwischen Textteilen herstellen"
+            },
+            {
+              "id": "de-hs-8-lb1-bertragen-von-strategien-der-texterschliessung-u4",
+              "titel": "Inhaltsangabe"
+            },
+            {
+              "id": "de-hs-8-lb1-bertragen-von-strategien-der-texterschliessung-u5",
+              "titel": "spezifische Informationsgehalte von kontinuierlichen und nichtkontinuierlichen Texten vergleichen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb1-beherrschen-von-methoden-der-informationsbeschaf",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Methoden der Informationsbeschaffung",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb1-beherrschen-der-phasen-der-textproduktion",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Phasen der Textproduktion",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb1-beherrschen-der-regeln-der-diskussion",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Regeln der Diskussion",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb1-beherrschen-der-regeln-der-diskussion-u1",
+              "titel": "eigene Meinung argumentierend äußern"
+            },
+            {
+              "id": "de-hs-8-lb1-beherrschen-der-regeln-der-diskussion-u2",
+              "titel": "auf Gegenmeinungen angemessen reagieren"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb1-beherrschen-von-arbeitstechniken-von-kurzvortrag",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Arbeitstechniken von Kurzvortrag und Präsentation",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb1-beherrschen-von-arbeitstechniken-von-kurzvortrag-u1",
+              "titel": "Stichwortzettel"
+            },
+            {
+              "id": "de-hs-8-lb1-beherrschen-von-arbeitstechniken-von-kurzvortrag-u2",
+              "titel": "Gliederung"
+            },
+            {
+              "id": "de-hs-8-lb1-beherrschen-von-arbeitstechniken-von-kurzvortrag-u3",
+              "titel": "Visualisierung"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen zum Erstellen einer Bewerbungsmappe",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun-u1",
+              "titel": "Lebenslauf"
+            },
+            {
+              "id": "de-hs-8-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun-u2",
+              "titel": "Bewerbungsschreiben"
+            },
+            {
+              "id": "de-hs-8-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun-u3",
+              "titel": "Zusammenstellung der Unterlagen"
+            },
+            {
+              "id": "de-hs-8-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun-u4",
+              "titel": "Online-Bewerbung"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb1-beherrschen-von-techniken-der-fehlervermeidung-u",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Techniken der Fehlervermeidung und -berichtigung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-8-lb2",
+      "nummer": 2,
+      "stufe": "hs-8",
+      "titel": "Schritt für Schritt: Wort – Satz – Text",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "de-hs-8-lb2-bertragen-von-wissen-ueber-form-und-funktion-der",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Form und Funktion der Wortarten",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-kennen-von-modalverben",
+          "operator": "Kennen",
+          "titel": "Kennen von Modalverben",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-bertragen-von-wissen-ueber-form-und-funktion-der-2",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Form und Funktion der Satzglieder und des Attributs",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-kennen-der-zeichensetzung-bei-der-nachgestellten",
+          "operator": "Kennen",
+          "titel": "Kennen der Zeichensetzung bei der nachgestellten näheren Erläuterung",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-beherrschen-der-zeichensetzung-bei-direkter-rede",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Zeichensetzung bei direkter Rede",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-bertragen-von-regeln-der-zeichensetzung-in-zusam",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Regeln der Zeichensetzung in zusammengesetzten Sätzen",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-beherrschen-von-moeglichkeiten-der-wortschatzerw",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Möglichkeiten der Wortschatzerweiterung",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-kennen-der-unterschiedlichen-bedeutungen-von-woe",
+          "operator": "Kennen",
+          "titel": "Kennen der unterschiedlichen Bedeutungen von Wörtern und Wendungen",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb2-kennen-der-unterschiedlichen-bedeutungen-von-woe-u1",
+              "titel": "Mehrdeutigkeit"
+            },
+            {
+              "id": "de-hs-8-lb2-kennen-der-unterschiedlichen-bedeutungen-von-woe-u2",
+              "titel": "sprachliche Bilder"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb2-anwenden-von-grammatischen-verfahren",
+          "operator": "Anwenden",
+          "titel": "Anwenden von grammatischen Verfahren",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-bertragen-der-regeln-der-gross-und-kleinschreibu",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Regeln der Groß- und Kleinschreibung",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-kennen-der-regeln-der-gross-und-kleinschreibung",
+          "operator": "Kennen",
+          "titel": "Kennen der Regeln der Groß- und Kleinschreibung bei Eigennamen",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-kennen-der-regeln-der-getrennt-und-zusammenschre",
+          "operator": "Kennen",
+          "titel": "Kennen der Regeln der Getrennt- und Zusammenschreibung",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-bertragen-von-wissen-ueber-die-schreibung-von-ha",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über die Schreibung von häufig vorkommenden Fremdwörtern",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-kennen-der-schreibung-von-abkuerzungen-und-kurzw",
+          "operator": "Kennen",
+          "titel": "Kennen der Schreibung von Abkürzungen und Kurzwörtern",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb2-beherrschen-von-laut-buchstaben-beziehungen",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Laut-Buchstaben-Beziehungen",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-8-lb3",
+      "nummer": 3,
+      "stufe": "hs-8",
+      "titel": "Über mich und andere: Recht und Unrecht",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-hs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Gestaltung des Themas in Kurzgeschichten und Sachtexten",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in-u1",
+              "titel": "lesen, vorlesen, aktiv zuhören"
+            },
+            {
+              "id": "de-hs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in-u2",
+              "titel": "Inhalt zusammenfassen"
+            },
+            {
+              "id": "de-hs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in-u3",
+              "titel": "Diskussion über Handlungsweisen, -motive"
+            },
+            {
+              "id": "de-hs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in-u4",
+              "titel": "Merkmale der Kurzgeschichte"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb3-bertragen-von-wissen-zu-strategien-des-eroertern",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen zu Strategien des erörternden Erschließens auf das Thema",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb3-bertragen-von-wissen-zu-strategien-des-eroertern-u1",
+              "titel": "Argumentationsplan"
+            },
+            {
+              "id": "de-hs-8-lb3-bertragen-von-wissen-zu-strategien-des-eroertern-u2",
+              "titel": "Appellieren"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-8-lb4",
+      "nummer": 4,
+      "stufe": "hs-8",
+      "titel": "Entdeckungen: Printmedien",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-hs-8-lb4-kennen-von-gestaltungsaspekten-von-zeitungen-zei",
+          "operator": "Kennen",
+          "titel": "Kennen von Gestaltungsaspekten von Zeitungen, Zeitschriften und deren Online-Veröffentlichungen",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb4-kennen-von-gestaltungsaspekten-von-zeitungen-zei-u1",
+              "titel": "Erscheinungsweise, Verbreitung, inhaltliche Merkmale"
+            },
+            {
+              "id": "de-hs-8-lb4-kennen-von-gestaltungsaspekten-von-zeitungen-zei-u2",
+              "titel": "Bestandteile"
+            },
+            {
+              "id": "de-hs-8-lb4-kennen-von-gestaltungsaspekten-von-zeitungen-zei-u3",
+              "titel": "Gestaltungsmittel"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb4-kennen-von-moeglichkeiten-der-gestaltung-von-jou",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Gestaltung von journalistischen Textsorten",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb4-kennen-von-moeglichkeiten-der-gestaltung-von-jou-u1",
+              "titel": "Textaussagen überprüfen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb4-anwenden-von-sprachlichen-und-gestalterischen-mi",
+          "operator": "Anwenden",
+          "titel": "Anwenden von sprachlichen und gestalterischen Mitteln zum Erstellen eigener journalistischer Texte",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-8-lb5",
+      "nummer": 5,
+      "stufe": "hs-8",
+      "titel": "Die Welt der Bücher: Kriminalistisches Nr. 1",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-hs-8-lb5-kennen-von-merkmalen-der-kriminalliteratur",
+          "operator": "Kennen",
+          "titel": "Kennen von Merkmalen der Kriminalliteratur",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb5-kennen-von-merkmalen-der-kriminalliteratur-u1",
+              "titel": "Handlung, Figuren und deren Verhaltensweisen erschließen"
+            },
+            {
+              "id": "de-hs-8-lb5-kennen-von-merkmalen-der-kriminalliteratur-u2",
+              "titel": "Aufbau"
+            },
+            {
+              "id": "de-hs-8-lb5-kennen-von-merkmalen-der-kriminalliteratur-u3",
+              "titel": "ausgewählte sprachliche Mittel"
+            },
+            {
+              "id": "de-hs-8-lb5-kennen-von-merkmalen-der-kriminalliteratur-u4",
+              "titel": "Lesetagebuch schreiben"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb5-beherrschen-von-moeglichkeiten-des-gestaltenden",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Möglichkeiten des gestaltenden Erschließens",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb5-beherrschen-von-moeglichkeiten-des-gestaltenden-u1",
+              "titel": "Handlungsausschnitte umschreiben, neu schreiben"
+            },
+            {
+              "id": "de-hs-8-lb5-beherrschen-von-moeglichkeiten-des-gestaltenden-u2",
+              "titel": "äußeres Geschehen – inneres Erleben"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-8-lb6",
+      "nummer": 6,
+      "stufe": "hs-8",
+      "titel": "Fantasie und Wirklichkeit: Form im Aufbruch",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "de-hs-8-lb6-sich-positionieren-zu-literarischen-reaktionen-a",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu literarischen Reaktionen auf die Zeit um den Ersten Weltkrieg",
+          "unterziele": [
+            {
+              "id": "de-hs-8-lb6-sich-positionieren-zu-literarischen-reaktionen-a-u1",
+              "titel": "expressionistische Texte"
+            },
+            {
+              "id": "de-hs-8-lb6-sich-positionieren-zu-literarischen-reaktionen-a-u2",
+              "titel": "überfachliches Epochenverständnis"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-lb6-kennen-von-strategien-des-untersuchenden-erschli",
+          "operator": "Kennen",
+          "titel": "Kennen von Strategien des untersuchenden Erschließens bei Gedichten",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-8-lb6-bertragen-von-wissen-ueber-lyrik-auf-die-gestalt",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Lyrik auf die Gestaltung eigener Gedichte",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-8-wb1",
+      "nummer": 1,
+      "stufe": "hs-8",
+      "titel": "Kriminalistisches Nr. 2",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-hs-8-wb1-kennen-filmspezifischer-ausdrucksmoeglichkeiten",
+          "operator": "Kennen",
+          "titel": "Kennen filmspezifischer Ausdrucksmöglichkeiten am Beispiel von Kriminalfilmen",
+          "unterziele": [
+            {
+              "id": "de-hs-8-wb1-kennen-filmspezifischer-ausdrucksmoeglichkeiten-u1",
+              "titel": "Aufbau"
+            },
+            {
+              "id": "de-hs-8-wb1-kennen-filmspezifischer-ausdrucksmoeglichkeiten-u2",
+              "titel": "Gestaltungsmittel"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-wb1-gestalten-einer-krimiszene",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Krimiszene",
+          "unterziele": []
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-hs-8-wb2",
+      "nummer": 2,
+      "stufe": "hs-8",
+      "titel": "Mundart",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-hs-8-wb2-kennen-der-vielfalt-von-mundarten",
+          "operator": "Kennen",
+          "titel": "Kennen der Vielfalt von Mundarten",
+          "unterziele": [
+            {
+              "id": "de-hs-8-wb2-kennen-der-vielfalt-von-mundarten-u1",
+              "titel": "Hochsprache – Mundart unterscheiden"
+            },
+            {
+              "id": "de-hs-8-wb2-kennen-der-vielfalt-von-mundarten-u2",
+              "titel": "verschiedene Mundarten vergleichen"
+            },
+            {
+              "id": "de-hs-8-wb2-kennen-der-vielfalt-von-mundarten-u3",
+              "titel": "lesen, aktiv zuhören, nacherzählen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-8-wb2-gestalten-von-texten-in-mundart",
+          "operator": "Gestalten",
+          "titel": "Gestalten von Texten in Mundart",
+          "unterziele": [
+            {
+              "id": "de-hs-8-wb2-gestalten-von-texten-in-mundart-u1",
+              "titel": "gestaltend lesen"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-hs-8-wb3",
+      "nummer": 3,
+      "stufe": "hs-8",
+      "titel": "Unsere Zeitung",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-hs-8-wb3-gestalten-einer-schuelerzeitung",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Schülerzeitung",
+          "unterziele": [
+            {
+              "id": "de-hs-8-wb3-gestalten-einer-schuelerzeitung-u1",
+              "titel": "Konzept erstellen"
+            },
+            {
+              "id": "de-hs-8-wb3-gestalten-einer-schuelerzeitung-u2",
+              "titel": "Recherche"
+            },
+            {
+              "id": "de-hs-8-wb3-gestalten-einer-schuelerzeitung-u3",
+              "titel": "Texte schreiben"
+            },
+            {
+              "id": "de-hs-8-wb3-gestalten-einer-schuelerzeitung-u4",
+              "titel": "Layout gestalten"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-hs-9-lb1",
+      "nummer": 1,
+      "stufe": "hs-9",
+      "titel": "Gewusst wie",
+      "ustd": 16,
+      "lernziele": [
+        {
+          "id": "de-hs-9-lb1-anwenden-von-lesetechniken",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Lesetechniken",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-9-lb1-beherrschen-von-strategien-der-texterschliessung",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Strategien der Texterschließung",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb1-beherrschen-von-strategien-der-texterschliessung-u1",
+              "titel": "Bezüge zwischen Text und Bild herstellen und Inhalte vergleichen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-lb1-anwenden-von-methoden-der-informationsbeschaffun",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Methoden der Informationsbeschaffung",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb1-anwenden-von-methoden-der-informationsbeschaffun-u1",
+              "titel": "Mitschrift"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-lb1-kennen-des-aufbaus-und-der-gestaltungsmoeglichke",
+          "operator": "Kennen",
+          "titel": "Kennen des Aufbaus und der Gestaltungsmöglichkeiten einer komplexen schriftlichen Arbeit",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb1-kennen-des-aufbaus-und-der-gestaltungsmoeglichke-u1",
+              "titel": "Text strukturieren, gliedern"
+            },
+            {
+              "id": "de-hs-9-lb1-kennen-des-aufbaus-und-der-gestaltungsmoeglichke-u2",
+              "titel": "zitieren"
+            },
+            {
+              "id": "de-hs-9-lb1-kennen-des-aufbaus-und-der-gestaltungsmoeglichke-u3",
+              "titel": "Quellen angeben"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-lb1-beherrschen-der-anforderungen-von-pruefungssitua",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Anforderungen von Prüfungssituationen und Vorstellungsgesprächen",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb1-beherrschen-der-anforderungen-von-pruefungssitua-u1",
+              "titel": "Vorbereitung"
+            },
+            {
+              "id": "de-hs-9-lb1-beherrschen-der-anforderungen-von-pruefungssitua-u2",
+              "titel": "Gesprächsverlauf"
+            },
+            {
+              "id": "de-hs-9-lb1-beherrschen-der-anforderungen-von-pruefungssitua-u3",
+              "titel": "Nachbereitung"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-lb1-anwenden-von-techniken-der-fehlervermeidung-und",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Techniken der Fehlervermeidung und -berichtigung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-9-lb2",
+      "nummer": 2,
+      "stufe": "hs-9",
+      "titel": "Schritt für Schritt",
+      "ustd": 26,
+      "lernziele": [
+        {
+          "id": "de-hs-9-lb2-beherrschen-von-form-und-funktion-der-wortarten",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Form und Funktion der Wortarten",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-9-lb2-beherrschen-von-form-und-funktion-der-satzgliede",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Form und Funktion der Satzglieder und des Attributs",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-9-lb2-beherrschen-der-regeln-der-zeichensetzung-in-ein",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Regeln der Zeichensetzung in einfachen und zusammengesetzten Sätzen",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-9-lb2-kennen-unterschiedlicher-varietaeten-der-sprache",
+          "operator": "Kennen",
+          "titel": "Kennen unterschiedlicher Varietäten der Sprache und der Regeln für ihren situationsgerechten Gebrauch",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb2-kennen-unterschiedlicher-varietaeten-der-sprache-u1",
+              "titel": "Hochsprache, Umgangssprache, Jugendsprache"
+            },
+            {
+              "id": "de-hs-9-lb2-kennen-unterschiedlicher-varietaeten-der-sprache-u2",
+              "titel": "Erscheinungsformen der Mehrsprachigkeit"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-lb2-bertragen-der-regeln-der-getrennt-und-zusammensc",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Regeln der Getrennt- und Zusammenschreibung",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-9-lb2-anwenden-der-regeln-der-gross-und-kleinschreibun",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Regeln der Groß- und Kleinschreibung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-9-lb3",
+      "nummer": 3,
+      "stufe": "hs-9",
+      "titel": "Bestehen und Scheitern",
+      "ustd": 18,
+      "lernziele": [
+        {
+          "id": "de-hs-9-lb3-beurteilen-ausgewaehlter-figuren-in-epischen-tex",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen ausgewählter Figuren in epischen Texten",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb3-beurteilen-ausgewaehlter-figuren-in-epischen-tex-u1",
+              "titel": "Figurenkonstellation und Konflikte"
+            },
+            {
+              "id": "de-hs-9-lb3-beurteilen-ausgewaehlter-figuren-in-epischen-tex-u2",
+              "titel": "Entwicklung des Denkens und Handelns von Figuren analysieren"
+            },
+            {
+              "id": "de-hs-9-lb3-beurteilen-ausgewaehlter-figuren-in-epischen-tex-u3",
+              "titel": "gestaltendes Erschließen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-lb3-kennen-wesentlicher-merkmale-verschiedener-episc",
+          "operator": "Kennen",
+          "titel": "Kennen wesentlicher Merkmale verschiedener epischer Kleinformen",
+          "unterziele": []
+        },
+        {
+          "id": "de-hs-9-lb3-gestalten-einer-textbeschreibung",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Textbeschreibung",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb3-gestalten-einer-textbeschreibung-u1",
+              "titel": "Inhaltsangabe"
+            },
+            {
+              "id": "de-hs-9-lb3-gestalten-einer-textbeschreibung-u2",
+              "titel": "Auffälligkeiten der Form"
+            },
+            {
+              "id": "de-hs-9-lb3-gestalten-einer-textbeschreibung-u3",
+              "titel": "Autorenintention/Mitteilungszweck"
+            },
+            {
+              "id": "de-hs-9-lb3-gestalten-einer-textbeschreibung-u4",
+              "titel": "Stellungnahme"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-9-lb4",
+      "nummer": 4,
+      "stufe": "hs-9",
+      "titel": "Botschaften verstehen",
+      "ustd": 24,
+      "lernziele": [
+        {
+          "id": "de-hs-9-lb4-kennen-von-funktion-und-wirkung-der-sprachlichen",
+          "operator": "Kennen",
+          "titel": "Kennen von Funktion und Wirkung der sprachlichen Kommunikation",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb4-kennen-von-funktion-und-wirkung-der-sprachlichen-u1",
+              "titel": "konkrete Kommunikationssituationen untersuchen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-lb4-bertragen-von-verhaltensregeln-bei-digitaler-int",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Verhaltensregeln bei digitaler Interaktion",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb4-bertragen-von-verhaltensregeln-bei-digitaler-int-u1",
+              "titel": "Verwendung von Sprache in Bezug auf Absicht und Wirkung untersuchen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-lb4-beherrschen-von-strategien-des-eroerternden-ersc",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Strategien des erörternden Erschließens",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb4-beherrschen-von-strategien-des-eroerternden-ersc-u1",
+              "titel": "Problem erkennen"
+            },
+            {
+              "id": "de-hs-9-lb4-beherrschen-von-strategien-des-eroerternden-ersc-u2",
+              "titel": "Argumentationsplan"
+            },
+            {
+              "id": "de-hs-9-lb4-beherrschen-von-strategien-des-eroerternden-ersc-u3",
+              "titel": "Aufbau"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-9-lb5",
+      "nummer": 5,
+      "stufe": "hs-9",
+      "titel": "Wege und Irrwege",
+      "ustd": 16,
+      "lernziele": [
+        {
+          "id": "de-hs-9-lb5-sich-positionieren-zu-ausgewaehlten-figuren-in-e",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu ausgewählten Figuren in einem aktuellen Jugendbuch",
+          "unterziele": [
+            {
+              "id": "de-hs-9-lb5-sich-positionieren-zu-ausgewaehlten-figuren-in-e-u1",
+              "titel": "Handlungsablauf"
+            },
+            {
+              "id": "de-hs-9-lb5-sich-positionieren-zu-ausgewaehlten-figuren-in-e-u2",
+              "titel": "Figurencharakteristik"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-lb5-anwenden-von-formen-des-gestaltenden-erschliesse",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Formen des gestaltenden Erschließens",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-hs-9-wb1",
+      "nummer": 1,
+      "stufe": "hs-9",
+      "titel": "Soundcheck",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-hs-9-wb1-sich-positionieren-zu-texten-aktueller-musikprod",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Texten aktueller Musikproduktionen",
+          "unterziele": [
+            {
+              "id": "de-hs-9-wb1-sich-positionieren-zu-texten-aktueller-musikprod-u1",
+              "titel": "lesen und hören"
+            },
+            {
+              "id": "de-hs-9-wb1-sich-positionieren-zu-texten-aktueller-musikprod-u2",
+              "titel": "Textbeschreibung"
+            },
+            {
+              "id": "de-hs-9-wb1-sich-positionieren-zu-texten-aktueller-musikprod-u3",
+              "titel": "Zusammenspiel von Musik und Text"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-hs-9-wb2",
+      "nummer": 2,
+      "stufe": "hs-9",
+      "titel": "Fernsehen und Medien in der Freizeit",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-hs-9-wb2-sich-positionieren-zum-angebot-unterschiedlicher",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zum Angebot unterschiedlicher Medien",
+          "unterziele": [
+            {
+              "id": "de-hs-9-wb2-sich-positionieren-zum-angebot-unterschiedlicher-u1",
+              "titel": "Angebote öffentlich-rechtlicher und privater Fernsehsender vergleichen"
+            },
+            {
+              "id": "de-hs-9-wb2-sich-positionieren-zum-angebot-unterschiedlicher-u2",
+              "titel": "unterschiedliche Darstellungen eines Ereignisses in verschiedenen Medien"
+            },
+            {
+              "id": "de-hs-9-wb2-sich-positionieren-zum-angebot-unterschiedlicher-u3",
+              "titel": "eigenes Mediennutzungsverhalten analysieren"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-hs-9-wb3",
+      "nummer": 3,
+      "stufe": "hs-9",
+      "titel": "Abenteuer Sprache",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-hs-9-wb3-beurteilen-von-sprache-in-verschiedenen-erschein",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Sprache in verschiedenen Erscheinungsformen",
+          "unterziele": [
+            {
+              "id": "de-hs-9-wb3-beurteilen-von-sprache-in-verschiedenen-erschein-u1",
+              "titel": "Sprachvarietäten in mündlichen und schriftlichen Äußerungen erkennen"
+            },
+            {
+              "id": "de-hs-9-wb3-beurteilen-von-sprache-in-verschiedenen-erschein-u2",
+              "titel": "Angemessenheit von Umgangssprache"
+            },
+            {
+              "id": "de-hs-9-wb3-beurteilen-von-sprache-in-verschiedenen-erschein-u3",
+              "titel": "Sprachliche Mischformen"
+            }
+          ]
+        },
+        {
+          "id": "de-hs-9-wb3-anwenden-von-wissen-beim-produktiven-umgang-mit",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen beim produktiven Umgang mit Sprache",
+          "unterziele": [
+            {
+              "id": "de-hs-9-wb3-anwenden-von-wissen-beim-produktiven-umgang-mit-u1",
+              "titel": "übersetzen"
+            },
+            {
+              "id": "de-hs-9-wb3-anwenden-von-wissen-beim-produktiven-umgang-mit-u2",
+              "titel": "verfremden"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-7-lb1",
+      "nummer": 1,
+      "stufe": "rs-7",
+      "titel": "Gewusst wie",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "de-rs-7-lb1-beherrschen-von-lesetechniken",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Lesetechniken",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-lesetechniken-u1",
+              "titel": "orientierendes, verweilendes, selektives Lesen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb1-beherrschen-von-strategien-der-texterschliessung",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Strategien der Texterschließung",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u1",
+              "titel": "Inhalte vorhersagen"
+            },
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u2",
+              "titel": "Informationen erfassen, wichten, strukturieren und veranschaulichen"
+            },
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u3",
+              "titel": "Bezüge zwischen Textteilen herstellen"
+            },
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u4",
+              "titel": "Inhalte von Texten vergleichen"
+            },
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-strategien-der-texterschliessung-u5",
+              "titel": "Inhaltsangabe"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb1-beherrschen-von-moeglichkeiten-der-informationsb",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Möglichkeiten der Informationsbeschaffung",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-moeglichkeiten-der-informationsb-u1",
+              "titel": "Internetrecherche mit Quellenangabe"
+            },
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-moeglichkeiten-der-informationsb-u2",
+              "titel": "Stichwortnotizen als kurze Inhaltsangabe"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb1-beherrschen-der-phasen-der-textproduktion",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Phasen der Textproduktion",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb1-bertragen-von-wissen-ueber-diskussionen",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen über Diskussionen",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb1-bertragen-von-wissen-ueber-diskussionen-u1",
+              "titel": "eigene Meinung argumentierend äußern"
+            },
+            {
+              "id": "de-rs-7-lb1-bertragen-von-wissen-ueber-diskussionen-u2",
+              "titel": "auf Gegenmeinungen adressaten- und situationsgerecht reagieren"
+            },
+            {
+              "id": "de-rs-7-lb1-bertragen-von-wissen-ueber-diskussionen-u3",
+              "titel": "Passagen der Diskussion selbstständig leiten bzw. moderieren"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb1-kennen-von-strategien-des-eroerternden-erschlies",
+          "operator": "Kennen",
+          "titel": "Kennen von Strategien des erörternden Erschließens",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb1-kennen-von-strategien-des-eroerternden-erschlies-u1",
+              "titel": "Argumentationsplan"
+            },
+            {
+              "id": "de-rs-7-lb1-kennen-von-strategien-des-eroerternden-erschlies-u2",
+              "titel": "sprachliche Mittel des schriftlichen Argumentierens"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb1-beherrschen-von-arbeitstechniken-des-kurzvortrag",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Arbeitstechniken des Kurzvortrags und der Präsentation",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-arbeitstechniken-des-kurzvortrag-u1",
+              "titel": "Gliederung"
+            },
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-arbeitstechniken-des-kurzvortrag-u2",
+              "titel": "Visualisierung"
+            },
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-arbeitstechniken-des-kurzvortrag-u3",
+              "titel": "Bedeutung von Urheberrecht und geistigem Eigentum"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb1-beherrschen-von-techniken-der-fehlervermeidung-u",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Techniken der Fehlervermeidung und -berichtigung",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb1-beherrschen-von-techniken-der-fehlervermeidung-u-u1",
+              "titel": "Selbst- und Fremdkontrolle"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-7-lb2",
+      "nummer": 2,
+      "stufe": "rs-7",
+      "titel": "Schritt für Schritt: Wort – Satz – Text",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "de-rs-7-lb2-beherrschen-von-form-und-funktion-der-wortarten",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Form und Funktion der Wortarten",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb2-anwenden-von-form-und-funktion-der-satzglieder-u",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Form und Funktion der Satzglieder und des Attributs",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb2-beherrschen-von-moeglichkeiten-der-wortschatzerw",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Möglichkeiten der Wortschatzerweiterung",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb2-beherrschen-der-zeichensetzung-bei-direkter-rede",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Zeichensetzung bei direkter Rede und Aufzählungen",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb2-anwenden-der-zeichensetzung-in-zusammengesetzten",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Zeichensetzung in zusammengesetzten Sätzen",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb2-kennen-der-zeichensetzung-bei-datumsangaben",
+          "operator": "Kennen",
+          "titel": "Kennen der Zeichensetzung bei Datumsangaben",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb2-kennen-von-moeglichkeiten-der-satzverknuepfung",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Satzverknüpfung",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb2-kennen-von-moeglichkeiten-der-satzverknuepfung-u1",
+              "titel": "Pronomen"
+            },
+            {
+              "id": "de-rs-7-lb2-kennen-von-moeglichkeiten-der-satzverknuepfung-u2",
+              "titel": "Vorfeldbesetzung"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb2-anwenden-von-grammatischen-verfahren",
+          "operator": "Anwenden",
+          "titel": "Anwenden von grammatischen Verfahren",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb2-anwenden-der-regeln-der-gross-und-kleinschreibun",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Regeln der Groß- und Kleinschreibung",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb2-anwenden-der-regeln-der-gross-und-kleinschreibun-u1",
+              "titel": "Substantivierung"
+            },
+            {
+              "id": "de-rs-7-lb2-anwenden-der-regeln-der-gross-und-kleinschreibun-u2",
+              "titel": "Zeitangaben"
+            },
+            {
+              "id": "de-rs-7-lb2-anwenden-der-regeln-der-gross-und-kleinschreibun-u3",
+              "titel": "nach unbestimmten Zahlwörtern"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb2-kennen-von-regeln-der-getrennt-und-zusammenschre",
+          "operator": "Kennen",
+          "titel": "Kennen von Regeln der Getrennt- und Zusammenschreibung",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb2-beherrschen-der-schreibung-von-haeufig-vorkommen",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Schreibung von häufig vorkommenden Fremdwörtern",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb2-beherrschen-von-laut-buchstaben-beziehungen",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Laut-Buchstaben-Beziehungen",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-7-lb3",
+      "nummer": 3,
+      "stufe": "rs-7",
+      "titel": "Über mich und andere: Clique und Außenseiter",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "de-rs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Gestaltung von Charakteren und Handlungsweisen von Figuren",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere-u1",
+              "titel": "lesen, vorlesen, aktiv zuhören"
+            },
+            {
+              "id": "de-rs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere-u2",
+              "titel": "Merkmale von Fabeln"
+            },
+            {
+              "id": "de-rs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere-u3",
+              "titel": "gestaltendes Erschließen"
+            },
+            {
+              "id": "de-rs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere-u4",
+              "titel": "Darstellendes Spiel"
+            },
+            {
+              "id": "de-rs-7-lb3-sich-positionieren-zur-gestaltung-von-charaktere-u5",
+              "titel": "Text zum Thema schreiben"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb3-kennen-von-sprachlichen-mitteln-des-muendlichen",
+          "operator": "Kennen",
+          "titel": "Kennen von sprachlichen Mitteln des mündlichen Argumentierens",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-7-lb4",
+      "nummer": 4,
+      "stufe": "rs-7",
+      "titel": "Entdeckungen: Das Fremde",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-rs-7-lb4-kennen-von-moeglichkeiten-der-darstellung-des-th",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Darstellung des Themas in Sachtexten",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-7-lb4-beherrschen-des-berichtens",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Berichtens",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb4-beherrschen-des-berichtens-u1",
+              "titel": "kontinuierliche Texte"
+            },
+            {
+              "id": "de-rs-7-lb4-beherrschen-des-berichtens-u2",
+              "titel": "nichtkontinuierliche Texte"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb4-gestalten-einer-praesentation",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Präsentation",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-7-lb5",
+      "nummer": 5,
+      "stufe": "rs-7",
+      "titel": "Die Welt der Bücher: Denken und Handeln",
+      "ustd": 18,
+      "lernziele": [
+        {
+          "id": "de-rs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Gestaltung von literarischen Figuren in einem ausgewählten Jugendbuch",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u1",
+              "titel": "Handlungsaufbau, Figuren und ihre Verhaltensweisen erschließen"
+            },
+            {
+              "id": "de-rs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u2",
+              "titel": "Lesetagebuch schreiben"
+            },
+            {
+              "id": "de-rs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u3",
+              "titel": "Zitate sammeln, um Personen zu beschreiben"
+            },
+            {
+              "id": "de-rs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u4",
+              "titel": "Inhalt zusammenfassen"
+            },
+            {
+              "id": "de-rs-7-lb5-beurteilen-der-gestaltung-von-literarischen-figu-u5",
+              "titel": "Gefühle einer Figur wiedergeben"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-lb5-kennen-der-gestaltungsmoeglichkeiten-einer-schri",
+          "operator": "Kennen",
+          "titel": "Kennen der Gestaltungsmöglichkeiten einer schriftlichen Buchempfehlung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-7-lb6",
+      "nummer": 6,
+      "stufe": "rs-7",
+      "titel": "Fantasie und Wirklichkeit: Balladen",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-rs-7-lb6-kennen-von-balladen-als-genre-der-lyrik",
+          "operator": "Kennen",
+          "titel": "Kennen von Balladen als Genre der Lyrik",
+          "unterziele": [
+            {
+              "id": "de-rs-7-lb6-kennen-von-balladen-als-genre-der-lyrik-u1",
+              "titel": "Balladen in Vergangenheit und Gegenwart"
+            },
+            {
+              "id": "de-rs-7-lb6-kennen-von-balladen-als-genre-der-lyrik-u2",
+              "titel": "lyrische, epische, dramatische Elemente"
+            },
+            {
+              "id": "de-rs-7-lb6-kennen-von-balladen-als-genre-der-lyrik-u3",
+              "titel": "lesen, vorlesen, nacherzählen"
+            },
+            {
+              "id": "de-rs-7-lb6-kennen-von-balladen-als-genre-der-lyrik-u4",
+              "titel": "gestaltendes Erschließen einer Ballade"
+            },
+            {
+              "id": "de-rs-7-lb6-kennen-von-balladen-als-genre-der-lyrik-u5",
+              "titel": "gestaltend sprechen"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-7-wb1",
+      "nummer": 1,
+      "stufe": "rs-7",
+      "titel": "Hörspiel",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-7-wb1-kennen-eines-hoerspiels-als-moeglichkeit-der-kue",
+          "operator": "Kennen",
+          "titel": "Kennen eines Hörspiels als Möglichkeit der künstlerischen Gestaltung literarischer Texte",
+          "unterziele": [
+            {
+              "id": "de-rs-7-wb1-kennen-eines-hoerspiels-als-moeglichkeit-der-kue-u1",
+              "titel": "aktiv zuhören"
+            },
+            {
+              "id": "de-rs-7-wb1-kennen-eines-hoerspiels-als-moeglichkeit-der-kue-u2",
+              "titel": "Umsetzung des Textes nachvollziehen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-wb1-gestalten-eines-hoerspiels-bzw-von-hoerspielsequ",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Hörspiels bzw. von Hörspielsequenzen nach Textvorlage",
+          "unterziele": [
+            {
+              "id": "de-rs-7-wb1-gestalten-eines-hoerspiels-bzw-von-hoerspielsequ-u1",
+              "titel": "Textgrundlage bearbeiten oder erstellen"
+            },
+            {
+              "id": "de-rs-7-wb1-gestalten-eines-hoerspiels-bzw-von-hoerspielsequ-u2",
+              "titel": "Geräusche produzieren, Musik auswählen"
+            },
+            {
+              "id": "de-rs-7-wb1-gestalten-eines-hoerspiels-bzw-von-hoerspielsequ-u3",
+              "titel": "Ergebnisse festhalten und präsentieren"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-7-wb2",
+      "nummer": 2,
+      "stufe": "rs-7",
+      "titel": "Werbung",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-7-wb2-kennen-von-gestaltungsprinzipien-der-werbung",
+          "operator": "Kennen",
+          "titel": "Kennen von Gestaltungsprinzipien der Werbung",
+          "unterziele": [
+            {
+              "id": "de-rs-7-wb2-kennen-von-gestaltungsprinzipien-der-werbung-u1",
+              "titel": "Ziel – Mittel – Wirkung"
+            },
+            {
+              "id": "de-rs-7-wb2-kennen-von-gestaltungsprinzipien-der-werbung-u2",
+              "titel": "Produktion und Vermarktung"
+            },
+            {
+              "id": "de-rs-7-wb2-kennen-von-gestaltungsprinzipien-der-werbung-u3",
+              "titel": "verschiedene Medien untersuchen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-7-wb2-gestalten-eines-werbebeitrags",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Werbebeitrags",
+          "unterziele": []
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-7-wb3",
+      "nummer": 3,
+      "stufe": "rs-7",
+      "titel": "Wünsche zwischen Traum und Wirklichkeit",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen zur sprachlichen Gestaltung von epischen Texten",
+          "unterziele": [
+            {
+              "id": "de-rs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u1",
+              "titel": "Auseinandersetzung mit dem Verhältnis von Realität und Fiktion"
+            },
+            {
+              "id": "de-rs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u2",
+              "titel": "Ideenfindung"
+            },
+            {
+              "id": "de-rs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u3",
+              "titel": "weiterschreiben"
+            },
+            {
+              "id": "de-rs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u4",
+              "titel": "umschreiben"
+            },
+            {
+              "id": "de-rs-7-wb3-anwenden-von-wissen-zur-sprachlichen-gestaltung-u5",
+              "titel": "Geschichten verfassen"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-8-lb1",
+      "nummer": 1,
+      "stufe": "rs-8",
+      "titel": "Gewusst wie",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-rs-8-lb1-anwenden-von-lesetechniken",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Lesetechniken",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-8-lb1-beherrschen-von-strategien-der-texterschliessung",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Strategien der Texterschließung",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb1-beherrschen-von-strategien-der-texterschliessung-u1",
+              "titel": "Inhalte vorhersagen"
+            },
+            {
+              "id": "de-rs-8-lb1-beherrschen-von-strategien-der-texterschliessung-u2",
+              "titel": "Informationen erfassen, strukturieren und veranschaulichen"
+            },
+            {
+              "id": "de-rs-8-lb1-beherrschen-von-strategien-der-texterschliessung-u3",
+              "titel": "Bezüge zwischen Texten herstellen und Inhalte vergleichen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb1-anwenden-der-methoden-der-informationsbeschaffun",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Methoden der Informationsbeschaffung",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb1-anwenden-der-methoden-der-informationsbeschaffun-u1",
+              "titel": "Interview"
+            },
+            {
+              "id": "de-rs-8-lb1-anwenden-der-methoden-der-informationsbeschaffun-u2",
+              "titel": "Kriterien für die Auswahl von Quellen und Vergleich der Informationen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb1-anwenden-von-wissen-ueber-die-phasen-der-textpro",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen über die Phasen der Textproduktion",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-8-lb1-beherrschen-der-regeln-der-diskussion",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Regeln der Diskussion",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb1-beherrschen-der-regeln-der-diskussion-u1",
+              "titel": "eigene Meinung argumentierend äußern"
+            },
+            {
+              "id": "de-rs-8-lb1-beherrschen-der-regeln-der-diskussion-u2",
+              "titel": "auf Gegenmeinungen angemessen reagieren"
+            },
+            {
+              "id": "de-rs-8-lb1-beherrschen-der-regeln-der-diskussion-u3",
+              "titel": "Diskussionsergebnisse festhalten"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb1-bertragen-von-strategien-des-eroerternden-erschl",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Strategien des erörternden Erschließen",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb1-bertragen-von-strategien-des-eroerternden-erschl-u1",
+              "titel": "These, Argumentationsplan"
+            },
+            {
+              "id": "de-rs-8-lb1-bertragen-von-strategien-des-eroerternden-erschl-u2",
+              "titel": "Aufbau"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli",
+          "operator": "Kennen",
+          "titel": "Kennen von Strategien des untersuchenden Erschließens",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli-u1",
+              "titel": "Autor"
+            },
+            {
+              "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli-u2",
+              "titel": "Thematik, Inhalt"
+            },
+            {
+              "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli-u3",
+              "titel": "historischer Hintergrund der Entstehung"
+            },
+            {
+              "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli-u4",
+              "titel": "Figuren und Figurenkonstellation"
+            },
+            {
+              "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli-u5",
+              "titel": "Erzählperspektive"
+            },
+            {
+              "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli-u6",
+              "titel": "formale Merkmale, Aufbau"
+            },
+            {
+              "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli-u7",
+              "titel": "sprachliche Gestaltung"
+            },
+            {
+              "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli-u8",
+              "titel": "Wirkung auf den Leser"
+            },
+            {
+              "id": "de-rs-8-lb1-kennen-von-strategien-des-untersuchenden-erschli-u9",
+              "titel": "Wertung des Textes"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb1-gestalten-eines-kurzvortrages-mit-praesentation",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Kurzvortrages mit Präsentation",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-8-lb1-anwenden-von-techniken-der-fehlervermeidung-und",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Techniken der Fehlervermeidung und -berichtigung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-8-lb2",
+      "nummer": 2,
+      "stufe": "rs-8",
+      "titel": "Schritt für Schritt: Wort – Satz – Text",
+      "ustd": 22,
+      "lernziele": [
+        {
+          "id": "de-rs-8-lb2-beherrschen-von-form-und-funktion-der-wortarten",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Form und Funktion der Wortarten",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb2-beherrschen-von-form-und-funktion-der-wortarten-u1",
+              "titel": "Zeitformen des Verbs: Vor-, Nach-, Gleichzeitigkeit"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb2-kennen-von-form-und-funktion-der-modalverben-und",
+          "operator": "Kennen",
+          "titel": "Kennen von Form und Funktion der Modalverben und des Konjunktivs",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb2-kennen-von-form-und-funktion-der-modalverben-und-u1",
+              "titel": "indirekte Rede"
+            },
+            {
+              "id": "de-rs-8-lb2-kennen-von-form-und-funktion-der-modalverben-und-u2",
+              "titel": "situationsangemessener Gebrauch"
+            },
+            {
+              "id": "de-rs-8-lb2-kennen-von-form-und-funktion-der-modalverben-und-u3",
+              "titel": "Anweisungen, Gesetze, Regeln"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb2-anwenden-von-wissen-ueber-form-und-funktion-der",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen über Form und Funktion der Satzglieder und des Attributs",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-8-lb2-beherrschen-der-zeichensetzung-bei-nachtrag-appo",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Zeichensetzung bei Nachtrag, Apposition, direkter Rede",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-8-lb2-beherrschen-der-zeichensetzung-in-zusammengesetz",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Zeichensetzung in zusammengesetzten Sätzen",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-8-lb2-beherrschen-der-moeglichkeiten-zur-verknuepfung",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Möglichkeiten zur Verknüpfung von Sätzen",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-8-lb2-beherrschen-von-wissen-ueber-wortbedeutungen",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Wissen über Wortbedeutungen",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb2-beherrschen-von-wissen-ueber-wortbedeutungen-u1",
+              "titel": "Synonym"
+            },
+            {
+              "id": "de-rs-8-lb2-beherrschen-von-wissen-ueber-wortbedeutungen-u2",
+              "titel": "Homonym"
+            },
+            {
+              "id": "de-rs-8-lb2-beherrschen-von-wissen-ueber-wortbedeutungen-u3",
+              "titel": "Metapher"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb2-beherrschen-von-regeln-der-gross-und-kleinschrei",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Regeln der Groß- und Kleinschreibung",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb2-beherrschen-von-regeln-der-gross-und-kleinschrei-u1",
+              "titel": "Eigennamen"
+            },
+            {
+              "id": "de-rs-8-lb2-beherrschen-von-regeln-der-gross-und-kleinschrei-u2",
+              "titel": "Herkunftsbezeichnungen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb2-kennen-von-regeln-der-getrennt-und-zusammenschre",
+          "operator": "Kennen",
+          "titel": "Kennen von Regeln der Getrennt- und Zusammenschreibung",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-8-lb2-beherrschen-der-schreibung-von-fremdwoertern",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Schreibung von Fremdwörtern",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-8-lb2-kennen-der-schreibung-von-abkuerzungen-und-kurzw",
+          "operator": "Kennen",
+          "titel": "Kennen der Schreibung von Abkürzungen und Kurzwörtern",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-8-lb3",
+      "nummer": 3,
+      "stufe": "rs-8",
+      "titel": "Über mich und andere: Recht und Unrecht",
+      "ustd": 23,
+      "lernziele": [
+        {
+          "id": "de-rs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Gestaltung des Themas in literarischen Texten und Sachtexten",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in-u1",
+              "titel": "lesen, vorlesen, aktiv zuhören"
+            },
+            {
+              "id": "de-rs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in-u2",
+              "titel": "Inhalt zusammenfassen"
+            },
+            {
+              "id": "de-rs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in-u3",
+              "titel": "Handlungsweisen und -motive bewerten"
+            },
+            {
+              "id": "de-rs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in-u4",
+              "titel": "Aspekte des erörternden Erschließens"
+            },
+            {
+              "id": "de-rs-8-lb3-sich-positionieren-zur-gestaltung-des-themas-in-u5",
+              "titel": "Darstellendes Spiel"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb3-kennen-von-merkmalen-der-kurzgeschichte",
+          "operator": "Kennen",
+          "titel": "Kennen von Merkmalen der Kurzgeschichte",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb3-kennen-von-merkmalen-der-kurzgeschichte-u1",
+              "titel": "Aspekte des untersuchenden Erschließens"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-8-lb4",
+      "nummer": 4,
+      "stufe": "rs-8",
+      "titel": "Entdeckungen: Printmedien",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-rs-8-lb4-kennen-von-gestaltungsprinzipien-von-zeitungen-z",
+          "operator": "Kennen",
+          "titel": "Kennen von Gestaltungsprinzipien von Zeitungen, Zeitschriften und deren Online-Veröffentlichungen",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb4-kennen-von-gestaltungsprinzipien-von-zeitungen-z-u1",
+              "titel": "Erscheinungsweise, Verbreitung, inhaltliche Merkmale"
+            },
+            {
+              "id": "de-rs-8-lb4-kennen-von-gestaltungsprinzipien-von-zeitungen-z-u2",
+              "titel": "Bestandteile"
+            },
+            {
+              "id": "de-rs-8-lb4-kennen-von-gestaltungsprinzipien-von-zeitungen-z-u3",
+              "titel": "Gestaltungsmittel"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb4-kennen-von-funktion-und-merkmalen-journalistisch",
+          "operator": "Kennen",
+          "titel": "Kennen von Funktion und Merkmalen journalistischer Textsorten",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb4-kennen-von-funktion-und-merkmalen-journalistisch-u1",
+              "titel": "Textaussagen überprüfen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb4-anwenden-von-sprachlichen-und-gestalterischen-mi",
+          "operator": "Anwenden",
+          "titel": "Anwenden von sprachlichen und gestalterischen Mitteln zum Schreiben eigener journalistischer Texte",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb4-anwenden-von-sprachlichen-und-gestalterischen-mi-u1",
+              "titel": "informierende Texte und meinungsäußernde Texte"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-8-lb5",
+      "nummer": 5,
+      "stufe": "rs-8",
+      "titel": "Die Welt der Bücher: Kriminalistisches Nr. 1",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-rs-8-lb5-kennen-von-erzaehlstrukturen-der-kriminalliterat",
+          "operator": "Kennen",
+          "titel": "Kennen von Erzählstrukturen der Kriminalliteratur",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb5-kennen-von-erzaehlstrukturen-der-kriminalliterat-u1",
+              "titel": "Handlung, Figuren und deren Verhaltensweisen erschließen"
+            },
+            {
+              "id": "de-rs-8-lb5-kennen-von-erzaehlstrukturen-der-kriminalliterat-u2",
+              "titel": "Darstellung von Raum und Zeit"
+            },
+            {
+              "id": "de-rs-8-lb5-kennen-von-erzaehlstrukturen-der-kriminalliterat-u3",
+              "titel": "Konfliktverlauf"
+            },
+            {
+              "id": "de-rs-8-lb5-kennen-von-erzaehlstrukturen-der-kriminalliterat-u4",
+              "titel": "Lesetagebuch schreiben"
+            },
+            {
+              "id": "de-rs-8-lb5-kennen-von-erzaehlstrukturen-der-kriminalliterat-u5",
+              "titel": "Aufbau"
+            },
+            {
+              "id": "de-rs-8-lb5-kennen-von-erzaehlstrukturen-der-kriminalliterat-u6",
+              "titel": "sprachliche Mittel"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb5-bertragen-von-wissen-auf-die-gestaltung-eigener",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Wissen auf die Gestaltung eigener Texte",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-8-lb6",
+      "nummer": 6,
+      "stufe": "rs-8",
+      "titel": "Fantasie und Wirklichkeit: Form im Aufbruch",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "de-rs-8-lb6-sich-positionieren-zu-literarischen-reaktionen-a",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu literarischen Reaktionen auf die Zeit um den Ersten Weltkrieg",
+          "unterziele": [
+            {
+              "id": "de-rs-8-lb6-sich-positionieren-zu-literarischen-reaktionen-a-u1",
+              "titel": "Möglichkeiten zur Analyse einer literarischen Epoche"
+            },
+            {
+              "id": "de-rs-8-lb6-sich-positionieren-zu-literarischen-reaktionen-a-u2",
+              "titel": "überfachliches Epochenverständnis"
+            },
+            {
+              "id": "de-rs-8-lb6-sich-positionieren-zu-literarischen-reaktionen-a-u3",
+              "titel": "Ausdrucksformen expressionistischer Lyrik"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-lb6-bertragen-des-zusammenhangs-zwischen-autoreninte",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Zusammenhangs zwischen Autorenintention und Textmerkmalen auf andere Texte dieser Zeit",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-8-wb1",
+      "nummer": 1,
+      "stufe": "rs-8",
+      "titel": "Kriminalistisches Nr. 2",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-8-wb1-kennen-filmspezifischer-ausdrucksmoeglichkeiten",
+          "operator": "Kennen",
+          "titel": "Kennen filmspezifischer Ausdrucksmöglichkeiten am Beispiel von Kriminalfilmen",
+          "unterziele": [
+            {
+              "id": "de-rs-8-wb1-kennen-filmspezifischer-ausdrucksmoeglichkeiten-u1",
+              "titel": "Aufbau"
+            },
+            {
+              "id": "de-rs-8-wb1-kennen-filmspezifischer-ausdrucksmoeglichkeiten-u2",
+              "titel": "Gestaltungsmittel"
+            },
+            {
+              "id": "de-rs-8-wb1-kennen-filmspezifischer-ausdrucksmoeglichkeiten-u3",
+              "titel": "Bildeinstellung als Handlungsstütze"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-wb1-gestalten-einer-krimiszene",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Krimiszene",
+          "unterziele": [
+            {
+              "id": "de-rs-8-wb1-gestalten-einer-krimiszene-u1",
+              "titel": "Drehbuchausschnitt schreiben, spielen und filmen"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-8-wb2",
+      "nummer": 2,
+      "stufe": "rs-8",
+      "titel": "Mundart",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-8-wb2-kennen-der-vielfalt-von-mundarten",
+          "operator": "Kennen",
+          "titel": "Kennen der Vielfalt von Mundarten",
+          "unterziele": [
+            {
+              "id": "de-rs-8-wb2-kennen-der-vielfalt-von-mundarten-u1",
+              "titel": "Hochsprache – Mundart vergleichen"
+            },
+            {
+              "id": "de-rs-8-wb2-kennen-der-vielfalt-von-mundarten-u2",
+              "titel": "verschiedene Mundarten vergleichen"
+            },
+            {
+              "id": "de-rs-8-wb2-kennen-der-vielfalt-von-mundarten-u3",
+              "titel": "lesen, aktiv zuhören, nacherzählen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-8-wb2-gestalten-von-texten-in-mundart",
+          "operator": "Gestalten",
+          "titel": "Gestalten von Texten in Mundart",
+          "unterziele": [
+            {
+              "id": "de-rs-8-wb2-gestalten-von-texten-in-mundart-u1",
+              "titel": "gestaltendes Lesen"
+            },
+            {
+              "id": "de-rs-8-wb2-gestalten-von-texten-in-mundart-u2",
+              "titel": "Texte umschreiben"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-8-wb3",
+      "nummer": 3,
+      "stufe": "rs-8",
+      "titel": "Unsere Zeitung",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-8-wb3-gestalten-einer-schuelerzeitung",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Schülerzeitung",
+          "unterziele": [
+            {
+              "id": "de-rs-8-wb3-gestalten-einer-schuelerzeitung-u1",
+              "titel": "Konzept erstellen"
+            },
+            {
+              "id": "de-rs-8-wb3-gestalten-einer-schuelerzeitung-u2",
+              "titel": "Recherche"
+            },
+            {
+              "id": "de-rs-8-wb3-gestalten-einer-schuelerzeitung-u3",
+              "titel": "Texte schreiben"
+            },
+            {
+              "id": "de-rs-8-wb3-gestalten-einer-schuelerzeitung-u4",
+              "titel": "Layout gestalten"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-9-lb1",
+      "nummer": 1,
+      "stufe": "rs-9",
+      "titel": "Gewusst wie",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-rs-9-lb1-anwenden-von-strategien-der-texterschliessung",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Strategien der Texterschließung",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb1-anwenden-von-strategien-der-texterschliessung-u1",
+              "titel": "Daten und Grafiken verbalisieren"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb1-anwenden-von-methoden-der-informationsbeschaffun",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Methoden der Informationsbeschaffung",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-9-lb1-gestalten-eines-vortrages-mit-praesentation",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Vortrages mit Präsentation",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-9-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen zum Erstellen einer Bewerbungsmappe",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun-u1",
+              "titel": "Lebenslauf"
+            },
+            {
+              "id": "de-rs-9-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun-u2",
+              "titel": "Bewerbungsschreiben"
+            },
+            {
+              "id": "de-rs-9-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun-u3",
+              "titel": "Unterlagen zusammenstellen"
+            },
+            {
+              "id": "de-rs-9-lb1-anwenden-von-wissen-zum-erstellen-einer-bewerbun-u4",
+              "titel": "Online-Bewerbung"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb1-anwenden-der-regeln-der-diskussion",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Regeln der Diskussion",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb1-anwenden-der-regeln-der-diskussion-u1",
+              "titel": "Ergebnisprotokoll"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb1-beherrschen-von-strategien-des-eroerternden-ersc",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Strategien des erörternden Erschließens",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-9-lb1-gestalten-einer-interpretation-auf-der-basis-von",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Interpretation auf der Basis von Strategien des untersuchenden Erschließens",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-9-lb1-kennen-von-aufbau-und-gestaltungsmoeglichkeiten",
+          "operator": "Kennen",
+          "titel": "Kennen von Aufbau und Gestaltungsmöglichkeiten einer Facharbeit",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb1-kennen-von-aufbau-und-gestaltungsmoeglichkeiten-u1",
+              "titel": "Text strukturieren, gliedern"
+            },
+            {
+              "id": "de-rs-9-lb1-kennen-von-aufbau-und-gestaltungsmoeglichkeiten-u2",
+              "titel": "exzerpieren, zitieren"
+            },
+            {
+              "id": "de-rs-9-lb1-kennen-von-aufbau-und-gestaltungsmoeglichkeiten-u3",
+              "titel": "Quellen angeben"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb1-anwenden-von-techniken-der-fehlervermeidung-und",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Techniken der Fehlervermeidung und -berichtigung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-9-lb2",
+      "nummer": 2,
+      "stufe": "rs-9",
+      "titel": "Schritt für Schritt: Wort – Satz – Text",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-rs-9-lb2-anwenden-von-wissen-ueber-flektierbare-und-unfle",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen über flektierbare und unflektierbare Wortarten",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-9-lb2-anwenden-von-wissen-ueber-satzstrukturen",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen über Satzstrukturen",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb2-anwenden-von-wissen-ueber-satzstrukturen-u1",
+              "titel": "Zeichensetzung, stilistische Funktionen und Varianten, Satzverknüpfung"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb2-kennen-der-varietaeten-von-sprache-und-ihrer-wir",
+          "operator": "Kennen",
+          "titel": "Kennen der Varietäten von Sprache und ihrer Wirkung",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb2-kennen-der-varietaeten-von-sprache-und-ihrer-wir-u1",
+              "titel": "Hochsprache, Umgangssprache, Dialekt"
+            },
+            {
+              "id": "de-rs-9-lb2-kennen-der-varietaeten-von-sprache-und-ihrer-wir-u2",
+              "titel": "Erscheinungsformen der Mehrsprachigkeit"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb2-anwenden-der-regeln-zur-gross-und-kleinschreibun",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Regeln zur Groß- und Kleinschreibung, Getrennt- und Zusammenschreibung",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-9-lb3",
+      "nummer": 3,
+      "stufe": "rs-9",
+      "titel": "Über mich und andere: Bestehen und Scheitern",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-rs-9-lb3-beurteilen-der-figurengestaltung-in-epischen-tex",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Figurengestaltung in epischen Texten",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb3-beurteilen-der-figurengestaltung-in-epischen-tex-u1",
+              "titel": "Figurenkonstellation und Konflikte"
+            },
+            {
+              "id": "de-rs-9-lb3-beurteilen-der-figurengestaltung-in-epischen-tex-u2",
+              "titel": "Denken und Handeln einer Figur analysieren und kritisch bewerten"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb3-anwenden-wesentlicher-merkmale-verschiedener-epi",
+          "operator": "Anwenden",
+          "titel": "Anwenden wesentlicher Merkmale verschiedener epischer Kleinformen",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-9-lb4",
+      "nummer": 4,
+      "stufe": "rs-9",
+      "titel": "Entdeckungen: Botschaften verstehen",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "de-rs-9-lb4-kennen-von-funktion-und-wirkung-sprachlicher-kom",
+          "operator": "Kennen",
+          "titel": "Kennen von Funktion und Wirkung sprachlicher Kommunikation",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb4-kennen-von-funktion-und-wirkung-sprachlicher-kom-u1",
+              "titel": "Inhalts- und Beziehungsaspekte der Kommunikation"
+            },
+            {
+              "id": "de-rs-9-lb4-kennen-von-funktion-und-wirkung-sprachlicher-kom-u2",
+              "titel": "konkrete Kommunikationssituationen untersuchen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb4-bertragen-von-verhaltensregeln-bei-digitaler-int",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Verhaltensregeln bei digitaler Interaktion",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-9-lb4-beurteilen-der-verwendung-von-sprache-in-bezug-a",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Verwendung von Sprache in Bezug auf Absicht und Wirkung",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb4-beurteilen-der-verwendung-von-sprache-in-bezug-a-u1",
+              "titel": "Sprache als Mittel von Information und Manipulation"
+            },
+            {
+              "id": "de-rs-9-lb4-beurteilen-der-verwendung-von-sprache-in-bezug-a-u2",
+              "titel": "Wortbedeutungen analysieren"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-9-lb5",
+      "nummer": 5,
+      "stufe": "rs-9",
+      "titel": "Die Welt der Bücher: Vom Text zur Inszenierung",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-rs-9-lb5-anwenden-von-mitteln-und-moeglichkeiten-des-dram",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Mitteln und Möglichkeiten des Dramas",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb5-anwenden-von-mitteln-und-moeglichkeiten-des-dram-u1",
+              "titel": "in verteilten Rollen lesen und szenisches Spiel"
+            },
+            {
+              "id": "de-rs-9-lb5-anwenden-von-mitteln-und-moeglichkeiten-des-dram-u2",
+              "titel": "Form deuten, Inhalt erfassen"
+            },
+            {
+              "id": "de-rs-9-lb5-anwenden-von-mitteln-und-moeglichkeiten-des-dram-u3",
+              "titel": "Merkmale"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb5-beherrschen-des-gestaltendes-erschliessens",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des gestaltendes Erschließens",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-9-lb5-einblick-gewinnen-in-die-inszenierung-eines-dram",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Inszenierung eines Dramas",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-9-lb6",
+      "nummer": 6,
+      "stufe": "rs-9",
+      "titel": "Fantasie und Wirklichkeit: Literatur in ihrer Zeit",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-rs-9-lb6-bertragen-des-ueberfachlichen-epochenverstaendni",
+          "operator": "Übertragen",
+          "titel": "Übertragen des überfachlichen Epochenverständnisses auf eine andere Epoche der deutschen Literatur",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb6-bertragen-des-ueberfachlichen-epochenverstaendni-u1",
+              "titel": "Schriftsteller in ihrer Zeit"
+            },
+            {
+              "id": "de-rs-9-lb6-bertragen-des-ueberfachlichen-epochenverstaendni-u2",
+              "titel": "ein Werk des gewählten Schriftstellers einordnen und untersuchen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-lb6-gestalten-eines-vortrags-mit-praesentation-oder",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Vortrags mit Präsentation oder einer Facharbeit zur gewählten Epoche",
+          "unterziele": [
+            {
+              "id": "de-rs-9-lb6-gestalten-eines-vortrags-mit-praesentation-oder-u1",
+              "titel": "Präsentationen auswerten"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-9-wb1",
+      "nummer": 1,
+      "stufe": "rs-9",
+      "titel": "Soundcheck",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-9-wb1-sich-positionieren-zu-texten-aktueller-musikprod",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Texten aktueller Musikproduktionen",
+          "unterziele": [
+            {
+              "id": "de-rs-9-wb1-sich-positionieren-zu-texten-aktueller-musikprod-u1",
+              "titel": "lesen und hören"
+            },
+            {
+              "id": "de-rs-9-wb1-sich-positionieren-zu-texten-aktueller-musikprod-u2",
+              "titel": "Zusammenspiel von Musik und Text"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-9-wb2",
+      "nummer": 2,
+      "stufe": "rs-9",
+      "titel": "Fernsehen und Medien in der Freizeit",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-9-wb2-sich-positionieren-zum-angebot-unterschiedlicher",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zum Angebot unterschiedlicher Medien",
+          "unterziele": []
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-9-wb3",
+      "nummer": 3,
+      "stufe": "rs-9",
+      "titel": "Abenteuer Sprache",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-9-wb3-beurteilen-von-sprache-in-verschiedenen-erschein",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Sprache in verschiedenen Erscheinungsformen",
+          "unterziele": [
+            {
+              "id": "de-rs-9-wb3-beurteilen-von-sprache-in-verschiedenen-erschein-u1",
+              "titel": "Sprachvarietäten in mündlichen und schriftlichen Äußerungen erkennen"
+            },
+            {
+              "id": "de-rs-9-wb3-beurteilen-von-sprache-in-verschiedenen-erschein-u2",
+              "titel": "Wandelbarkeit von Sprache"
+            },
+            {
+              "id": "de-rs-9-wb3-beurteilen-von-sprache-in-verschiedenen-erschein-u3",
+              "titel": "sprachliche Mischformen"
+            },
+            {
+              "id": "de-rs-9-wb3-beurteilen-von-sprache-in-verschiedenen-erschein-u4",
+              "titel": "Anwendungsbereiche definieren und abgrenzen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-9-wb3-anwenden-von-wissen-beim-produktiven-umgang-mit",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Wissen beim produktiven Umgang mit Sprache",
+          "unterziele": [
+            {
+              "id": "de-rs-9-wb3-anwenden-von-wissen-beim-produktiven-umgang-mit-u1",
+              "titel": "übersetzen, umschreiben, verfremden"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-10-lb1",
+      "nummer": 1,
+      "stufe": "rs-10",
+      "titel": "Gewusst wie",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-rs-10-lb1-beherrschen-der-anforderungen-von-pruefungssitu",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Anforderungen von Prüfungssituationen und Vorstellungsgesprächen",
+          "unterziele": [
+            {
+              "id": "de-rs-10-lb1-beherrschen-der-anforderungen-von-pruefungssitu-u1",
+              "titel": "Vorbereitung"
+            },
+            {
+              "id": "de-rs-10-lb1-beherrschen-der-anforderungen-von-pruefungssitu-u2",
+              "titel": "Gesprächsverlauf"
+            },
+            {
+              "id": "de-rs-10-lb1-beherrschen-der-anforderungen-von-pruefungssitu-u3",
+              "titel": "Nachbereitung"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-10-lb1-anwenden-von-methoden-der-informationsbeschaffu",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Methoden der Informationsbeschaffung",
+          "unterziele": [
+            {
+              "id": "de-rs-10-lb1-anwenden-von-methoden-der-informationsbeschaffu-u1",
+              "titel": "Mitschrift"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-10-lb1-anwenden-von-techniken-der-individuellen-fehler",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Techniken der individuellen Fehlervermeidung und -berichtigung",
+          "unterziele": [
+            {
+              "id": "de-rs-10-lb1-anwenden-von-techniken-der-individuellen-fehler-u1",
+              "titel": "orthographische und grammatische Schwerpunkte wiederholen"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-10-lb2",
+      "nummer": 2,
+      "stufe": "rs-10",
+      "titel": "Ich und die Welt",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-rs-10-lb2-gestalten-einer-eroerterung-in-auseinandersetzu",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Erörterung in Auseinandersetzung mit globalen und individuellen Problemen",
+          "unterziele": [
+            {
+              "id": "de-rs-10-lb2-gestalten-einer-eroerterung-in-auseinandersetzu-u1",
+              "titel": "linear oder dialektisch"
+            },
+            {
+              "id": "de-rs-10-lb2-gestalten-einer-eroerterung-in-auseinandersetzu-u2",
+              "titel": "Ergebnisse präsentieren und diskutieren"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-10-lb2-beurteilen-von-wirkungen-lyrischer-texte",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Wirkungen lyrischer Texte",
+          "unterziele": [
+            {
+              "id": "de-rs-10-lb2-beurteilen-von-wirkungen-lyrischer-texte-u1",
+              "titel": "Gedichte aus unterschiedlichen Epochen"
+            },
+            {
+              "id": "de-rs-10-lb2-beurteilen-von-wirkungen-lyrischer-texte-u2",
+              "titel": "untersuchendes Erschließen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-10-lb2-gestalten-eines-lyrischen-textes",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines lyrischen Textes",
+          "unterziele": [
+            {
+              "id": "de-rs-10-lb2-gestalten-eines-lyrischen-textes-u1",
+              "titel": "Ergebnisse präsentieren und diskutieren"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-10-lb3",
+      "nummer": 3,
+      "stufe": "rs-10",
+      "titel": "Der Mensch in seiner Zeit",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-rs-10-lb3-gestalten-einer-praesentation-zum-schaffen-eine",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Präsentation zum Schaffen eines deutschsprachigen Autors des 20.Jahrhunderts",
+          "unterziele": []
+        },
+        {
+          "id": "de-rs-10-lb3-gestalten-eines-textes-auf-der-basis-des-gestal",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Textes auf der Basis des gestaltenden Erschließens",
+          "unterziele": [
+            {
+              "id": "de-rs-10-lb3-gestalten-eines-textes-auf-der-basis-des-gestal-u1",
+              "titel": "innerer Monolog, Tagebucheintrag, Brief, E-Mail, Blogpost"
+            }
+          ]
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-10-lb4",
+      "nummer": 4,
+      "stufe": "rs-10",
+      "titel": "Selbstverwirklichung und Verantwortung",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "de-rs-10-lb4-sich-positionieren-zur-thematik-ausgehend-von-j",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Thematik ausgehend von J. W. Goethe, Faust I",
+          "unterziele": [
+            {
+              "id": "de-rs-10-lb4-sich-positionieren-zur-thematik-ausgehend-von-j-u1",
+              "titel": "untersuchendes Erschließen von Szenen"
+            },
+            {
+              "id": "de-rs-10-lb4-sich-positionieren-zur-thematik-ausgehend-von-j-u2",
+              "titel": "Konfliktlösung"
+            },
+            {
+              "id": "de-rs-10-lb4-sich-positionieren-zur-thematik-ausgehend-von-j-u3",
+              "titel": "gestaltendes Erschließen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-10-lb4-einblick-gewinnen-in-den-fauststoff",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in den Fauststoff",
+          "unterziele": []
+        }
+      ],
+      "wahl": false
+    },
+    {
+      "id": "de-rs-10-wb1",
+      "nummer": 1,
+      "stufe": "rs-10",
+      "titel": "Filme „lesen“",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-10-wb1-beurteilen-der-umsetzung-einer-romanvorlage-im",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Umsetzung einer Romanvorlage im Film",
+          "unterziele": [
+            {
+              "id": "de-rs-10-wb1-beurteilen-der-umsetzung-einer-romanvorlage-im-u1",
+              "titel": "Rezeption von Buch und Film"
+            },
+            {
+              "id": "de-rs-10-wb1-beurteilen-der-umsetzung-einer-romanvorlage-im-u2",
+              "titel": "filmtechnische und sprachliche Mittel"
+            },
+            {
+              "id": "de-rs-10-wb1-beurteilen-der-umsetzung-einer-romanvorlage-im-u3",
+              "titel": "Filminhalt vorhersagen"
+            },
+            {
+              "id": "de-rs-10-wb1-beurteilen-der-umsetzung-einer-romanvorlage-im-u4",
+              "titel": "Verfilmung einer Sequenz"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-10-wb2",
+      "nummer": 2,
+      "stufe": "rs-10",
+      "titel": "Wer bin ich? Wo will ich hin?",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-10-wb2-gestalten-eines-selbstportraets",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Selbstporträts",
+          "unterziele": [
+            {
+              "id": "de-rs-10-wb2-gestalten-eines-selbstportraets-u1",
+              "titel": "künstlerische Umsetzung"
+            },
+            {
+              "id": "de-rs-10-wb2-gestalten-eines-selbstportraets-u2",
+              "titel": "Ergebnisse präsentieren und diskutieren"
+            }
+          ]
+        }
+      ],
+      "wahl": true
+    },
+    {
+      "id": "de-rs-10-wb3",
+      "nummer": 3,
+      "stufe": "rs-10",
+      "titel": "Comedy",
+      "ustd": null,
+      "lernziele": [
+        {
+          "id": "de-rs-10-wb3-beurteilen-von-humoristischem",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Humoristischem",
+          "unterziele": [
+            {
+              "id": "de-rs-10-wb3-beurteilen-von-humoristischem-u1",
+              "titel": "Begriffsklärungen"
+            },
+            {
+              "id": "de-rs-10-wb3-beurteilen-von-humoristischem-u2",
+              "titel": "lesen, hören, sehen"
+            },
+            {
+              "id": "de-rs-10-wb3-beurteilen-von-humoristischem-u3",
+              "titel": "Inhalt und Wirkung erfassen, Grenzen einschätzen"
+            }
+          ]
+        },
+        {
+          "id": "de-rs-10-wb3-gestalten-eigener-humoristischer-beitraege",
+          "operator": "Gestalten",
+          "titel": "Gestalten eigener humoristischer Beiträge",
+          "unterziele": []
+        }
+      ],
+      "wahl": true
+    }
+  ]
+}
