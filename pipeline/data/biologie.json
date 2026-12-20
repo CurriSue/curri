@@ -1,0 +1,1946 @@
+{
+  "stufen": [
+    {
+      "id": "5",
+      "titel": "Klasse 5"
+    },
+    {
+      "id": "6",
+      "titel": "Klasse 6"
+    },
+    {
+      "id": "7",
+      "titel": "Klasse 7"
+    },
+    {
+      "id": "8",
+      "titel": "Klasse 8"
+    },
+    {
+      "id": "9",
+      "titel": "Klasse 9"
+    },
+    {
+      "id": "10",
+      "titel": "Klasse 10"
+    }
+  ],
+  "kompetenzen": [
+    {
+      "id": "bio-5-entwickeln-naturwissenschaftlicher-denk-und-arbeitsweisen-zum-erschliessen-biologischer-phaenomene",
+      "stufe": "5",
+      "position": 1,
+      "titel": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+      "text": "Die Schüler gewinnen Einblicke in die Vielfalt des Lebendigen. Sie beschreiben und vergleichen Grundbaupläne von Wirbeltieren. An Beispielen beschreiben sie Zusammenhänge zwischen dem Aufbau und der Funktion von Organen sowie die Angepasstheit der Lebewesen an ihre Lebensräume.\n\nSie lernen die Erschließungsfelder Vielfalt, Bau und Funktion, Angepasstheit sowie Fortpflanzung für das Beschreiben biologischer Sachverhalte kennen.\n\nDie Schüler erwerben erste Kenntnisse über biologische Arbeitstechniken und führen einfache Beobachtungen und Bestimmungsübungen durch und erweitern ihre Artenkenntnisse auch unter Nutzung digitaler Medien.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "bio-5-leisten-eines-beitrages-zur-entwicklung-eines-weltbildes-hinsichtlich-der-evolution-der-lebewesen",
+      "stufe": "5",
+      "position": 2,
+      "titel": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+      "text": "Die Schüler beschreiben an Vertretern der Wirbeltiere deren Fortpflanzung und Entwicklung. Beim Vergleichen der Wirbeltiergruppen erwerben sie erste Vorstellungen zu stammesgeschichtlichen Entwicklungen.\n\nDie Schüler stellen an Beispielen die Bedeutung der beobachteten Verhaltensweisen dar und beschreiben deren Anpassungswert für die Organismen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "bio-5-entwickeln-eines-grundverstaendnisses-fuer-den-eigenen-koerper-und-die-rolle-des-menschen-in-der-natur",
+      "stufe": "5",
+      "position": 3,
+      "titel": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+      "text": "Die Schüler können den Zusammenhang zwischen dem Schutz der Lebensräume und dem Artenschutz mit Hilfen an bekannten Sachverhalten darstellen sowie Maßnahmen des Menschen unter diesem Aspekt bewerten. Sie kennen Grundregeln zur Haltung von Heimtieren.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "bio-5-entwickeln-eines-verstaendigen-umgangs-mit-der-fachsprache",
+      "stufe": "5",
+      "position": 4,
+      "titel": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+      "text": "Die Schüler verwenden die eingeführten Fachbegriffe zum angeleiteten Erarbeiten und Beschreiben biologischer Sachverhalte. Sie protokollieren in einfacher Form die Ergebnisse ihrer Beobachtungen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "bio-6-entwickeln-naturwissenschaftlicher-denk-und-arbeitsweisen-zum-erschliessen-biologischer-phaenomene",
+      "stufe": "6",
+      "position": 1,
+      "titel": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+      "text": "Die Schüler kennen Zellen als Grundbausteine der Lebewesen und vergleichen Zelltypen. Sie wenden ihre Kenntnisse über Bau- und Funktionszusammenhänge auf wirbellose Tiere und Einzeller an.\n\nSie nutzen mit Hilfe die Erschließungsfelder zum Erfassen biologischer Sachverhalte.\n\nDie Schüler nutzen die erworbenen Arbeitstechniken und mikroskopieren Dauerpräparate. Unter Anleitung stellen sie einfache Frischpräparate her und fertigen nach vorgegebenen Kriterien mikroskopische Zeichnungen an.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "bio-6-leisten-eines-beitrages-zur-entwicklung-eines-weltbildes-hinsichtlich-der-evolution-der-lebewesen",
+      "stufe": "6",
+      "position": 2,
+      "titel": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+      "text": "Die Schüler beschreiben die Zelle als Lebenseinheit. Sie kennen die ungeschlechtliche Fortpflanzung als eine weitere Form der Fortpflanzung. Am Beispiel von Insekten beschreiben sie Entwicklungsformen von Lebewesen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "bio-6-entwickeln-eines-grundverstaendnisses-fuer-den-eigenen-koerper-und-die-rolle-des-menschen-in-der-natur",
+      "stufe": "6",
+      "position": 3,
+      "titel": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+      "text": "Die Schüler beschreiben an bekannten Sachverhalten Auswirkungen von Verhaltensweisen des Menschen auf Pflanzen und Wirbellose. Sie wissen um die Verantwortung des Menschen für den Erhalt der Natur. Die Schüler kennen Möglichkeiten, um sich vor Krankheitserregern zu schützen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "bio-6-entwickeln-eines-verstaendigen-umgangs-mit-der-fachsprache",
+      "stufe": "6",
+      "position": 4,
+      "titel": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+      "text": "Die Schüler stellen in verschiedenen Formen Ergebnisse ihrer Arbeit dar. Sie wählen mit Hilfen die dafür passenden Gestaltungsmittel aus. Sie können die Grundbaupläne von Lebewesen beschreiben.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "bio-7-entwickeln-naturwissenschaftlicher-denk-und-arbeitsweisen-zum-erschliessen-biologischer-phaenomene",
+      "stufe": "7",
+      "position": 1,
+      "titel": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+      "text": "Die Schüler übertragen ihre Kenntnisse zu den Erschließungsfeldern auf den Menschen.\n\nBeim Übertragen von Erschließungsfeldern auf weitere Lerninhalte festigen und erweitern die Schüler ihr Verständnis für biologische Phänomene.\n\nDie Schüler wenden Arbeitstechniken wie das Experimentieren/Protokollieren zunehmend selbstständiger auf biologische Sachverhalte an.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 nach."
+    },
+    {
+      "id": "bio-7-leisten-eines-beitrages-zur-entwicklung-eines-weltbildes-hinsichtlich-der-evolution-der-lebewesen",
+      "stufe": "7",
+      "position": 2,
+      "titel": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+      "text": "Die Schüler lernen, dass biologische Systeme dynamisch sind. Sie erkennen, dass der Mensch sich als biologisches und gesellschaftliches Wesen entwickelt.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 nach."
+    },
+    {
+      "id": "bio-7-entwickeln-eines-grundverstaendnisses-fuer-den-eigenen-koerper-und-die-rolle-des-menschen-in-der-natur",
+      "stufe": "7",
+      "position": 3,
+      "titel": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+      "text": "Die Schüler beschreiben den Bau und die Funktionen von Organen und Organsystemen des eigenen Körpers. Unter dem Gesichtspunkt der eigenen Gesundheit bewerten sie verschiedene Verhaltensweisen und Umweltbedingungen. Sie lernen das Verhalten als Ergebnis von Erlerntem und Angeborenem kennen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 nach."
+    },
+    {
+      "id": "bio-7-entwickeln-eines-verstaendigen-umgangs-mit-der-fachsprache",
+      "stufe": "7",
+      "position": 4,
+      "titel": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+      "text": "Die Schüler veranschaulichen Daten und Informationen mit sprachlichen und bildlichen Gestaltungsmitteln.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 nach."
+    },
+    {
+      "id": "bio-8-entwickeln-naturwissenschaftlicher-denk-und-arbeitsweisen-zum-erschliessen-biologischer-phaenomene",
+      "stufe": "8",
+      "position": 1,
+      "titel": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+      "text": "Die Schüler beschreiben und erklären Bau- und Funktionszusammenhänge am Auge und am Nervensystem des Menschen. Am Beispiel der Sinnesorgane und des Nervensystems lernen die Schüler das Erschließungsfeld Information kennen. Sie übertragen ihre Kenntnisse über die Erschließungsfelder auf komplexe Sachverhalte.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 nach."
+    },
+    {
+      "id": "bio-8-leisten-eines-beitrages-zur-entwicklung-eines-weltbildes-hinsichtlich-der-evolution-der-lebewesen",
+      "stufe": "8",
+      "position": 2,
+      "titel": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+      "text": "Die Schüler lernen, dass biologische Systeme dynamisch sind. Sie erkennen, dass der Mensch sich als biologisches und gesellschaftliches Wesen entwickelt.\n\nDie Schüler stellen an Beispielen die Bedeutung von Verhaltensweisen dar und beschreiben deren Auswirkungen auf den menschlichen Körper.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 nach."
+    },
+    {
+      "id": "bio-8-entwickeln-eines-grundverstaendnisses-fuer-den-eigenen-koerper-und-die-rolle-des-menschen-in-der-natur",
+      "stufe": "8",
+      "position": 3,
+      "titel": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+      "text": "Die Schüler erkennen, dass sie ihr Verhalten steuern können und die Verantwortung für ihr Verhalten tragen. Sie beurteilen verschiedene Verhaltensweisen hinsichtlich ihrer Auswirkungen auf sich selbst und ihr Umfeld. Ihnen ist bekannt, dass Drogenmissbrauch zu Suchtverhalten und zu einer Zerstörung des Körpers und der Persönlichkeit führen kann.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 nach."
+    },
+    {
+      "id": "bio-8-entwickeln-eines-verstaendigen-umgangs-mit-der-fachsprache",
+      "stufe": "8",
+      "position": 4,
+      "titel": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+      "text": "Die Schüler erarbeiten sich selbstständig Informationen aus Texten, Diagrammen und Schemata. Sie vergleichen Organmodelle mit der Wirklichkeit und können Vorzüge und Grenzen von Modellen darstellen. Sie sind zunehmend eigenständiger in der Lage, in verschiedenen Sozialformen zu arbeiten und Ergebnisse fachsprachlich korrekt darzustellen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 nach."
+    },
+    {
+      "id": "bio-9-entwickeln-naturwissenschaftlicher-denk-und-arbeitsweisen-zum-erschliessen-biologischer-phaenomene",
+      "stufe": "9",
+      "position": 1,
+      "titel": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+      "text": "Die Schüler beschreiben und begründen Wechselwirkungen zwischen den Lebewesen sowie den Lebewesen und ihren Lebensräumen am Beispiel des Waldes. Davon ausgehend erklären sie die Angepasstheit von Lebewesen an ihre Lebensräume.\n\nSie nutzen die Erschließungsfelder zum Erfassen biologischer Sachverhalte. Am Beispiel von Wechselwirkungen in der Lebensgemeinschaft Wald erarbeiten sich die Schüler ein weiteres Erschließungsfeld.\n\nDie Schüler kennen zelluläre Grundlagen der Vererbung und können den Bau der DNA beschreiben. Sie erklären die Bedeutung von Vorgängen wie Mutationen, Modifikationen und Zellteilungen für die Veränderung des Erbgutes.\n\nMit den molekularbiologischen Inhalten erschließen sich die Schüler eine weitere Ebene des Lebendigen. Sie übertragen ihre Kenntnisse über die Erschließungsfelder auf genetische Inhalte.\n\nSie nutzen zunehmend sicherer experimentelle Arbeitstechniken zum Erkenntnisgewinn und sie erwerben erste eigene Erfahrungen im Umgang mit digitalen Werkzeugen beim Experimentieren und Protokollieren.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 nach."
+    },
+    {
+      "id": "bio-9-leisten-eines-beitrages-zur-entwicklung-eines-weltbildes-hinsichtlich-der-evolution-der-lebewesen",
+      "stufe": "9",
+      "position": 2,
+      "titel": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+      "text": "Die Schüler erklären die Ursachen für die Vielfalt der Lebewesen und erkennen, dass Lebewesen und deren Lebensräume einem ständigen Wandel unterliegen.\n\nDie Schüler beschreiben an bekannten Sachverhalten Auswirkungen des Menschen auf die Lebensgemeinschaft Wald. Sie wissen um die Verantwortung des Menschen für den Erhalt der Wälder.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 nach."
+    },
+    {
+      "id": "bio-9-entwickeln-eines-grundverstaendnisses-fuer-den-eigenen-koerper-und-die-rolle-des-menschen-in-der-natur",
+      "stufe": "9",
+      "position": 3,
+      "titel": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+      "text": "Unter Anleitung analysieren die Schüler Eingriffe des Menschen in Ökosysteme und beurteilen diese unter dem Aspekt des Naturschutzes und der Nachhaltigkeit.\n\nDie Schüler erarbeiten sich eigene Standpunkte zu Fragen der Humangenetik. Dabei nutzen sie neben ihrem biologischen Fachwissen auch Wissen aus anderen Fächern. Sie beschreiben und beurteilen bioethische Sachverhalte aus verschiedenen Perspektiven.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 nach."
+    },
+    {
+      "id": "bio-9-entwickeln-eines-verstaendigen-umgangs-mit-der-fachsprache",
+      "stufe": "9",
+      "position": 4,
+      "titel": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+      "text": "Auf der Grundlage ihres biologischen Fachwissens diskutieren die Schüler in verschiedenen Sozialformen über bioethische Themen. Sie nutzen die Fachsprache zum Darlegen ihrer Argumente und wählen sach- und situationsgerechte Formen für die Präsentation.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 nach."
+    },
+    {
+      "id": "bio-10-entwickeln-naturwissenschaftlicher-denk-und-arbeitsweisen-zum-erschliessen-biologischer-phaenomene",
+      "stufe": "10",
+      "position": 1,
+      "titel": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zum Erschließen biologischer Phänomene",
+      "text": "Die Schüler erklären die Weitergabe genetischer Merkmale und kennen die Bedeutung der sexuellen Fortpflanzung. Durch vergleichendes Betrachten verschiedener Lebewesen erkennen sie stammesgeschichtliche Verwandtschaften. Am Beispiel von Eingriffen des Menschen in die Umwelt beschreiben und erklären die Schüler Vernetztheit.\n\nDie Schüler nutzen selbstständig Erschließungsfelder zur Bearbeitung biologischer Sachverhalte. Sie erkennen in den Erschließungsfeldern eine Lernhilfe zum Verstehen neuer Lerninhalte.\n\nDie Schüler wenden selbstständig die erlernten Arbeitstechniken an und beherrschen den Umgang mit digitalen Werkzeugen beim Experimentieren und Protokollieren zunehmend sicher.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 nach."
+    },
+    {
+      "id": "bio-10-leisten-eines-beitrages-zur-entwicklung-eines-weltbildes-hinsichtlich-der-evolution-der-lebewesen",
+      "stufe": "10",
+      "position": 2,
+      "titel": "Leisten eines Beitrages zur Entwicklung eines Weltbildes hinsichtlich der Evolution der Lebewesen",
+      "text": "Die Schüler beschreiben an ausgewählten Beispielen die stammesgeschichtliche Entwicklung von Lebewesen.\n\nDie Schüler kennen genetische und ökologische Grundlagen der Vielfalt von Lebewesen. Die Schüler stellen Abhängigkeiten zwischen Lebewesen sowie Lebewesen und ihren Lebensräumen dar und übertragen dieses Wissen auf die Evolution des Menschen. Sie erklären diese mit dem Zusammenwirken der Evolutionsfaktoren.\n\nDie Schüler erklären die Ursachen für die Vielfalt der Lebewesen und erkennen, dass Lebewesen und deren Lebensräume einem ständigen Wandel unterliegen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 nach."
+    },
+    {
+      "id": "bio-10-entwickeln-eines-grundverstaendnisses-fuer-den-eigenen-koerper-und-die-rolle-des-menschen-in-der-natur",
+      "stufe": "10",
+      "position": 3,
+      "titel": "Entwickeln eines Grundverständnisses für den eigenen Körper und die Rolle des Menschen in der Natur",
+      "text": "Die Schüler beschreiben und erklären Unterschiede im Bau und Verhalten von Menschen als Folgen der biologischen und kulturellen Evolution. Die Schüler bewerten an Beispielen Chancen und Risiken von biologischen Forschungen sowie der immer weiter zunehmenden Eingriffe des Menschen in die Umwelt.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 nach."
+    },
+    {
+      "id": "bio-10-entwickeln-eines-verstaendigen-umgangs-mit-der-fachsprache",
+      "stufe": "10",
+      "position": 4,
+      "titel": "Entwickeln eines verständigen Umgangs mit der Fachsprache",
+      "text": "Die Schüler werten Informationen aus verschiedenen Quellen aus und bearbeiten diese mit Hilfe verschiedener Techniken und Methoden. Sie können sich sachgerecht an Diskussionen über biologisch relevante Themen beteiligen und ihre eigenen Standpunkte darlegen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 nach."
+    }
+  ],
+  "lernbereiche": [
+    {
+      "id": "bio-5-lb1",
+      "nummer": 1,
+      "stufe": "5",
+      "titel": "Merkmale des Lebens",
+      "ustd": 2,
+      "lernziele": [
+        {
+          "id": "bio-5-lb1-einblick-in-den-gegenstand-der-biologie-gewinnen",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick in den Gegenstand der Biologie gewinnen",
+          "unterziele": []
+        },
+        {
+          "id": "bio-5-lb1-kennen-ausgewaehlter-lebensmerkmale",
+          "operator": "Kennen",
+          "titel": "Kennen ausgewählter Lebensmerkmale",
+          "unterziele": [
+            {
+              "id": "bio-5-lb1-kennen-ausgewaehlter-lebensmerkmale-u1",
+              "titel": "Ernährung und Atmung"
+            },
+            {
+              "id": "bio-5-lb1-kennen-ausgewaehlter-lebensmerkmale-u2",
+              "titel": "Reizbarkeit und Bewegung"
+            },
+            {
+              "id": "bio-5-lb1-kennen-ausgewaehlter-lebensmerkmale-u3",
+              "titel": "Fortpflanzung, Entwicklung und Wachstum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-5-lb2",
+      "nummer": 2,
+      "stufe": "5",
+      "titel": "Fische – Wirbeltiere in ihrem Lebensraum",
+      "ustd": 11,
+      "lernziele": [
+        {
+          "id": "bio-5-lb2-einblick-in-den-artenreichtum-der-fische-gewinnen",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick in den Artenreichtum der Fische gewinnen",
+          "unterziele": []
+        },
+        {
+          "id": "bio-5-lb2-kennen-des-zusammenhangs-zwischen-koerperbau-und-l",
+          "operator": "Kennen",
+          "titel": "Kennen des Zusammenhangs zwischen Körperbau und Lebensfunktionen im Lebensraum Wasser",
+          "unterziele": [
+            {
+              "id": "bio-5-lb2-kennen-des-zusammenhangs-zwischen-koerperbau-und-l-u1",
+              "titel": "Körpergliederung, Körperbedeckung – Fortbewegung"
+            },
+            {
+              "id": "bio-5-lb2-kennen-des-zusammenhangs-zwischen-koerperbau-und-l-u2",
+              "titel": "Kiemen – Atmung"
+            },
+            {
+              "id": "bio-5-lb2-kennen-des-zusammenhangs-zwischen-koerperbau-und-l-u3",
+              "titel": "Fried- und Raubfische – Ernährung"
+            },
+            {
+              "id": "bio-5-lb2-kennen-des-zusammenhangs-zwischen-koerperbau-und-l-u4",
+              "titel": "Fortpflanzung und Entwicklung"
+            },
+            {
+              "id": "bio-5-lb2-kennen-des-zusammenhangs-zwischen-koerperbau-und-l-u5",
+              "titel": "Verhalten"
+            }
+          ]
+        },
+        {
+          "id": "bio-5-lb2-beurteilen-von-massnahmen-zum-gewaesserschutz",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Maßnahmen zum Gewässerschutz",
+          "unterziele": [
+            {
+              "id": "bio-5-lb2-beurteilen-von-massnahmen-zum-gewaesserschutz-u1",
+              "titel": "Nahrungsketten"
+            },
+            {
+              "id": "bio-5-lb2-beurteilen-von-massnahmen-zum-gewaesserschutz-u2",
+              "titel": "Reinhaltung der Gewässer und Artenschutz"
+            }
+          ]
+        },
+        {
+          "id": "bio-5-lb2-kennen-von-ef-am-beispiel-der-fische",
+          "operator": "Kennen",
+          "titel": "Kennen von EF am Beispiel der Fische",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-5-lb3",
+      "nummer": 3,
+      "stufe": "5",
+      "titel": "Lurche und Kriechtiere – Wirbeltiere in ihren Lebensräumen",
+      "ustd": 11,
+      "lernziele": [
+        {
+          "id": "bio-5-lb3-kennen-von-anpassungserscheinungen-bei-lurchen-und",
+          "operator": "Kennen",
+          "titel": "Kennen von Anpassungserscheinungen bei Lurchen und Kriechtieren",
+          "unterziele": [
+            {
+              "id": "bio-5-lb3-kennen-von-anpassungserscheinungen-bei-lurchen-und-u1",
+              "titel": "Erscheinungsbild, Körpergliederung – Lebensraum"
+            },
+            {
+              "id": "bio-5-lb3-kennen-von-anpassungserscheinungen-bei-lurchen-und-u2",
+              "titel": "Bestimmen von Lurchen"
+            },
+            {
+              "id": "bio-5-lb3-kennen-von-anpassungserscheinungen-bei-lurchen-und-u3",
+              "titel": "Körperbedeckung, Körpertemperatur – Lebensraum"
+            },
+            {
+              "id": "bio-5-lb3-kennen-von-anpassungserscheinungen-bei-lurchen-und-u4",
+              "titel": "Atmung – Lebensraum"
+            },
+            {
+              "id": "bio-5-lb3-kennen-von-anpassungserscheinungen-bei-lurchen-und-u5",
+              "titel": "Befruchtungsarten – Lebensraum"
+            },
+            {
+              "id": "bio-5-lb3-kennen-von-anpassungserscheinungen-bei-lurchen-und-u6",
+              "titel": "Gestaltwandel Lurche – Lebensräume"
+            },
+            {
+              "id": "bio-5-lb3-kennen-von-anpassungserscheinungen-bei-lurchen-und-u7",
+              "titel": "Verhalten"
+            }
+          ]
+        },
+        {
+          "id": "bio-5-lb3-bertragen-der-kenntnisse-zum-gewaesserschutz-auf-d",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zum Gewässerschutz auf den Schutz der Lebensräume von Lurchen und Kriechtieren",
+          "unterziele": []
+        },
+        {
+          "id": "bio-5-lb3-kennen-des-ef-angepasstheit",
+          "operator": "Kennen",
+          "titel": "Kennen des EF Angepasstheit",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-5-lb4",
+      "nummer": 4,
+      "stufe": "5",
+      "titel": "Vögel – Wirbeltiere in ihren Lebensräumen",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Wirbeltiere auf Vögel",
+          "unterziele": [
+            {
+              "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg-u1",
+              "titel": "Körperform, Körperbedeckung"
+            },
+            {
+              "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg-u2",
+              "titel": "Körpertemperatur"
+            },
+            {
+              "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg-u3",
+              "titel": "Anpassungserscheinungen"
+            },
+            {
+              "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg-u4",
+              "titel": "Körperbau – Fliegen"
+            },
+            {
+              "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg-u5",
+              "titel": "Schnabelform – Nahrung"
+            },
+            {
+              "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg-u6",
+              "titel": "Atmung"
+            },
+            {
+              "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg-u7",
+              "titel": "Fortpflanzung und Entwicklung"
+            },
+            {
+              "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg-u8",
+              "titel": "typische Verhaltensweisen"
+            },
+            {
+              "id": "bio-5-lb4-anwenden-der-kenntnisse-ueber-wirbeltiere-auf-voeg-u9",
+              "titel": "Bedeutung und Schutz der Vögel"
+            }
+          ]
+        },
+        {
+          "id": "bio-5-lb4-kennen-des-ef-fortpflanzung",
+          "operator": "Kennen",
+          "titel": "Kennen des EF Fortpflanzung",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-5-lb5",
+      "nummer": 5,
+      "stufe": "5",
+      "titel": "Säugetiere – Wirbeltiere in ihren Lebensräumen",
+      "ustd": 16,
+      "lernziele": [
+        {
+          "id": "bio-5-lb5-bertragen-der-kenntnisse-ueber-den-zusammenhang-zw",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über den Zusammenhang zwischen Lebewesen und ihren Lebensräumen auf Säugetiere",
+          "unterziele": [
+            {
+              "id": "bio-5-lb5-bertragen-der-kenntnisse-ueber-den-zusammenhang-zw-u1",
+              "titel": "Körperbedeckung, Körpertemperatur – Lebensraum"
+            },
+            {
+              "id": "bio-5-lb5-bertragen-der-kenntnisse-ueber-den-zusammenhang-zw-u2",
+              "titel": "Skelett – Lebensraum"
+            },
+            {
+              "id": "bio-5-lb5-bertragen-der-kenntnisse-ueber-den-zusammenhang-zw-u3",
+              "titel": "Gebiss – Nahrung"
+            },
+            {
+              "id": "bio-5-lb5-bertragen-der-kenntnisse-ueber-den-zusammenhang-zw-u4",
+              "titel": "Lungen – Landleben"
+            }
+          ]
+        },
+        {
+          "id": "bio-5-lb5-kennen-der-fortpflanzung-der-saeugetiere",
+          "operator": "Kennen",
+          "titel": "Kennen der Fortpflanzung der Säugetiere",
+          "unterziele": []
+        },
+        {
+          "id": "bio-5-lb5-einblick-gewinnen-in-verhaltensweisen-der-saeugeti",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Verhaltensweisen der Säugetiere",
+          "unterziele": [
+            {
+              "id": "bio-5-lb5-einblick-gewinnen-in-verhaltensweisen-der-saeugeti-u1",
+              "titel": "Revierverhalten, Rangordnungsverhalten, Aggressionsverhalten, Imponieren"
+            }
+          ]
+        },
+        {
+          "id": "bio-5-lb5-sich-zum-erhalt-von-lebensraeumen-und-dem-schutz-b",
+          "operator": "Sich positionieren",
+          "titel": "Sich zum Erhalt von Lebensräumen und dem Schutz bedrohter Säugetierarten positionieren",
+          "unterziele": []
+        },
+        {
+          "id": "bio-5-lb5-gestalten-eines-vergleiches-von-wirbeltiergruppen",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Vergleiches von Wirbeltiergruppen als Systematisierung",
+          "unterziele": []
+        },
+        {
+          "id": "bio-5-lb5-einblick-gewinnen-in-den-evolutionsgedanken",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in den Evolutionsgedanken",
+          "unterziele": [
+            {
+              "id": "bio-5-lb5-einblick-gewinnen-in-den-evolutionsgedanken-u1",
+              "titel": "Wirbeltiere"
+            },
+            {
+              "id": "bio-5-lb5-einblick-gewinnen-in-den-evolutionsgedanken-u2",
+              "titel": "Mensch"
+            }
+          ]
+        },
+        {
+          "id": "bio-5-lb5-anwenden-verhaltensbiologischer-kenntnisse",
+          "operator": "Anwenden",
+          "titel": "Anwenden verhaltensbiologischer Kenntnisse",
+          "unterziele": [
+            {
+              "id": "bio-5-lb5-anwenden-verhaltensbiologischer-kenntnisse-u1",
+              "titel": "artgerechte Haltung von Tieren"
+            },
+            {
+              "id": "bio-5-lb5-anwenden-verhaltensbiologischer-kenntnisse-u2",
+              "titel": "menschliche Verhaltensweisen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-5-wb6",
+      "nummer": 6,
+      "stufe": "5",
+      "titel": "Vom Probieren zum Experimentieren",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-5-wb6-kennen-von-moeglichkeiten-zur-untersuchung-biologi",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten zur Untersuchung biologischer Phänomene",
+          "unterziele": [
+            {
+              "id": "bio-5-wb6-kennen-von-moeglichkeiten-zur-untersuchung-biologi-u1",
+              "titel": "problemhafte Aufgabenstellung"
+            },
+            {
+              "id": "bio-5-wb6-kennen-von-moeglichkeiten-zur-untersuchung-biologi-u2",
+              "titel": "Vermutungen aufstellen"
+            },
+            {
+              "id": "bio-5-wb6-kennen-von-moeglichkeiten-zur-untersuchung-biologi-u3",
+              "titel": "praktisches Arbeiten"
+            },
+            {
+              "id": "bio-5-wb6-kennen-von-moeglichkeiten-zur-untersuchung-biologi-u4",
+              "titel": "Vergleich Ergebnis mit Vermutungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-5-wb7",
+      "nummer": 7,
+      "stufe": "5",
+      "titel": "Heim- und Nutztiere",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-5-wb7-kennen-von-heim-und-nutztieren",
+          "operator": "Kennen",
+          "titel": "Kennen von Heim- und Nutztieren",
+          "unterziele": [
+            {
+              "id": "bio-5-wb7-kennen-von-heim-und-nutztieren-u1",
+              "titel": "Betrachten und Beobachten von Tieren"
+            },
+            {
+              "id": "bio-5-wb7-kennen-von-heim-und-nutztieren-u2",
+              "titel": "Haltung und Nutzung von Tieren durch den Menschen"
+            },
+            {
+              "id": "bio-5-wb7-kennen-von-heim-und-nutztieren-u3",
+              "titel": "Ergebnispräsentation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-5-wb8",
+      "nummer": 8,
+      "stufe": "5",
+      "titel": "Verhaltensweisen",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-5-wb8-einblicke-gewinnen-in-angeborene-und-erworbene-ver",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblicke gewinnen in angeborene und erworbene Verhaltensweisen",
+          "unterziele": [
+            {
+              "id": "bio-5-wb8-einblicke-gewinnen-in-angeborene-und-erworbene-ver-u1",
+              "titel": "Prägung und Nachahmung"
+            },
+            {
+              "id": "bio-5-wb8-einblicke-gewinnen-in-angeborene-und-erworbene-ver-u2",
+              "titel": "Lernverhalten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-6-lb1",
+      "nummer": 1,
+      "stufe": "6",
+      "titel": "Samenpflanzen",
+      "ustd": 9,
+      "lernziele": [
+        {
+          "id": "bio-6-lb1-einblick-in-den-artenreichtum-und-die-schoenheit-d",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick in den Artenreichtum und die Schönheit der Pflanzenwelt gewinnen",
+          "unterziele": []
+        },
+        {
+          "id": "bio-6-lb1-kennen-von-bau-und-funktion-der-samenpflanzen",
+          "operator": "Kennen",
+          "titel": "Kennen von Bau und Funktion der Samenpflanzen",
+          "unterziele": [
+            {
+              "id": "bio-6-lb1-kennen-von-bau-und-funktion-der-samenpflanzen-u1",
+              "titel": "Wurzel – Wasseraufnahme, Verankerung"
+            },
+            {
+              "id": "bio-6-lb1-kennen-von-bau-und-funktion-der-samenpflanzen-u2",
+              "titel": "Sprossachse – Wassertransport, Stabilität"
+            },
+            {
+              "id": "bio-6-lb1-kennen-von-bau-und-funktion-der-samenpflanzen-u3",
+              "titel": "Laubblatt – Wasserabgabe, Fotosynthese"
+            },
+            {
+              "id": "bio-6-lb1-kennen-von-bau-und-funktion-der-samenpflanzen-u4",
+              "titel": "Blüte – Fortpflanzung und Entwicklung"
+            }
+          ]
+        },
+        {
+          "id": "bio-6-lb1-beurteilen-der-nutzung-und-bedeutung-verschiedener",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Nutzung und Bedeutung verschiedener Vertreter der Samenpflanzen",
+          "unterziele": [
+            {
+              "id": "bio-6-lb1-beurteilen-der-nutzung-und-bedeutung-verschiedener-u1",
+              "titel": "Kultur- und Wildpflanzen"
+            },
+            {
+              "id": "bio-6-lb1-beurteilen-der-nutzung-und-bedeutung-verschiedener-u2",
+              "titel": "nachwachsende Rohstoffe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-6-lb2",
+      "nummer": 2,
+      "stufe": "6",
+      "titel": "Pflanzenfamilien",
+      "ustd": 8,
+      "lernziele": [
+        {
+          "id": "bio-6-lb2-kennen-zweier-pflanzenfamilien",
+          "operator": "Kennen",
+          "titel": "Kennen zweier Pflanzenfamilien",
+          "unterziele": [
+            {
+              "id": "bio-6-lb2-kennen-zweier-pflanzenfamilien-u1",
+              "titel": "Vertreter"
+            },
+            {
+              "id": "bio-6-lb2-kennen-zweier-pflanzenfamilien-u2",
+              "titel": "typische Merkmale"
+            },
+            {
+              "id": "bio-6-lb2-kennen-zweier-pflanzenfamilien-u3",
+              "titel": "Bedeutung als Kultur- und Wildpflanzen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-6-lb3",
+      "nummer": 3,
+      "stufe": "6",
+      "titel": "Sporenpflanzen und Pilze",
+      "ustd": 6,
+      "lernziele": [
+        {
+          "id": "bio-6-lb3-kennen-von-moosen-und-farnen",
+          "operator": "Kennen",
+          "titel": "Kennen von Moosen und Farnen",
+          "unterziele": [
+            {
+              "id": "bio-6-lb3-kennen-von-moosen-und-farnen-u1",
+              "titel": "äußerer Bau"
+            },
+            {
+              "id": "bio-6-lb3-kennen-von-moosen-und-farnen-u2",
+              "titel": "Fortpflanzung durch Sporen"
+            },
+            {
+              "id": "bio-6-lb3-kennen-von-moosen-und-farnen-u3",
+              "titel": "Bedeutung der Moose"
+            }
+          ]
+        },
+        {
+          "id": "bio-6-lb3-kennen-von-pilzen",
+          "operator": "Kennen",
+          "titel": "Kennen von Pilzen",
+          "unterziele": [
+            {
+              "id": "bio-6-lb3-kennen-von-pilzen-u1",
+              "titel": "äußerer Bau der Hutpilze"
+            },
+            {
+              "id": "bio-6-lb3-kennen-von-pilzen-u2",
+              "titel": "Fortpflanzung durch Sporen"
+            },
+            {
+              "id": "bio-6-lb3-kennen-von-pilzen-u3",
+              "titel": "Bedeutung der Pilze"
+            }
+          ]
+        },
+        {
+          "id": "bio-6-lb3-anwenden-der-kenntnisse-zu-samenpflanzen-und-spore",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zu Samenpflanzen und Sporenpflanzen im Vergleich",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-6-lb4",
+      "nummer": 4,
+      "stufe": "6",
+      "titel": "Mikroskopie, Zellen und einzellige Lebewesen",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "bio-6-lb4-kennen-des-aufbaus-eines-lichtmikroskops-und-mikro",
+          "operator": "Kennen",
+          "titel": "Kennen des Aufbaus eines Lichtmikroskops und mikroskopischer Arbeitstechniken",
+          "unterziele": [
+            {
+              "id": "bio-6-lb4-kennen-des-aufbaus-eines-lichtmikroskops-und-mikro-u1",
+              "titel": "Teile des Mikroskops und deren Funktionen"
+            },
+            {
+              "id": "bio-6-lb4-kennen-des-aufbaus-eines-lichtmikroskops-und-mikro-u2",
+              "titel": "Mikroskopieren von Dauer- und Frischpräparaten"
+            },
+            {
+              "id": "bio-6-lb4-kennen-des-aufbaus-eines-lichtmikroskops-und-mikro-u3",
+              "titel": "Präparieren mikroskopischer Objekte"
+            }
+          ]
+        },
+        {
+          "id": "bio-6-lb4-kennen-der-zelle-als-lebenseinheit",
+          "operator": "Kennen",
+          "titel": "Kennen der Zelle als Lebenseinheit",
+          "unterziele": [
+            {
+              "id": "bio-6-lb4-kennen-der-zelle-als-lebenseinheit-u1",
+              "titel": "Zellbestandteile pflanzlicher und tierischer Zellen"
+            },
+            {
+              "id": "bio-6-lb4-kennen-der-zelle-als-lebenseinheit-u2",
+              "titel": "autotrophe und heterotrophe Ernährung"
+            },
+            {
+              "id": "bio-6-lb4-kennen-der-zelle-als-lebenseinheit-u3",
+              "titel": "Zellteilung und Wachstum"
+            }
+          ]
+        },
+        {
+          "id": "bio-6-lb4-kennen-je-eines-vertreters-tierischer-und-pflanzli",
+          "operator": "Kennen",
+          "titel": "Kennen je eines Vertreters tierischer und pflanzlicher Einzeller",
+          "unterziele": []
+        },
+        {
+          "id": "bio-6-lb4-kennen-der-organismengruppe-bakterien",
+          "operator": "Kennen",
+          "titel": "Kennen der Organismengruppe Bakterien",
+          "unterziele": [
+            {
+              "id": "bio-6-lb4-kennen-der-organismengruppe-bakterien-u1",
+              "titel": "Lebensraum und Lebensbedingungen"
+            },
+            {
+              "id": "bio-6-lb4-kennen-der-organismengruppe-bakterien-u2",
+              "titel": "Formen und Größen"
+            },
+            {
+              "id": "bio-6-lb4-kennen-der-organismengruppe-bakterien-u3",
+              "titel": "Bau der Bakterienzelle"
+            }
+          ]
+        },
+        {
+          "id": "bio-6-lb4-kennen-der-bedeutung-einzelliger-lebewesen-fuer-me",
+          "operator": "Kennen",
+          "titel": "Kennen der Bedeutung einzelliger Lebewesen für Mensch und Natur",
+          "unterziele": [
+            {
+              "id": "bio-6-lb4-kennen-der-bedeutung-einzelliger-lebewesen-fuer-me-u1",
+              "titel": "Herstellung von Nahrungsmitteln"
+            },
+            {
+              "id": "bio-6-lb4-kennen-der-bedeutung-einzelliger-lebewesen-fuer-me-u2",
+              "titel": "Nahrungsbeziehungen"
+            },
+            {
+              "id": "bio-6-lb4-kennen-der-bedeutung-einzelliger-lebewesen-fuer-me-u3",
+              "titel": "Krankheitserreger"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-6-lb5",
+      "nummer": 5,
+      "stufe": "6",
+      "titel": "Wirbellose Tiere in ihren Lebensräumen",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "bio-6-lb5-einblick-in-den-artenreichtum-wirbelloser-tiere-ge",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick in den Artenreichtum wirbelloser Tiere gewinnen",
+          "unterziele": []
+        },
+        {
+          "id": "bio-6-lb5-kennen-des-regenwurms-als-vertreter-der-ringelwuer",
+          "operator": "Kennen",
+          "titel": "Kennen des Regenwurms als Vertreter der Ringelwürmer",
+          "unterziele": [
+            {
+              "id": "bio-6-lb5-kennen-des-regenwurms-als-vertreter-der-ringelwuer-u1",
+              "titel": "Körperbau – Fortbewegung – Lebensraum"
+            },
+            {
+              "id": "bio-6-lb5-kennen-des-regenwurms-als-vertreter-der-ringelwuer-u2",
+              "titel": "Ernährung – ökologische Bedeutung"
+            },
+            {
+              "id": "bio-6-lb5-kennen-des-regenwurms-als-vertreter-der-ringelwuer-u3",
+              "titel": "Fortpflanzung"
+            }
+          ]
+        },
+        {
+          "id": "bio-6-lb5-kennen-der-vielfalt-der-insekten",
+          "operator": "Kennen",
+          "titel": "Kennen der Vielfalt der Insekten",
+          "unterziele": [
+            {
+              "id": "bio-6-lb5-kennen-der-vielfalt-der-insekten-u1",
+              "titel": "Bedeutung der Insekten"
+            },
+            {
+              "id": "bio-6-lb5-kennen-der-vielfalt-der-insekten-u2",
+              "titel": "Körpergliederung"
+            },
+            {
+              "id": "bio-6-lb5-kennen-der-vielfalt-der-insekten-u3",
+              "titel": "unvollständige und vollständige Verwandlung"
+            },
+            {
+              "id": "bio-6-lb5-kennen-der-vielfalt-der-insekten-u4",
+              "titel": "Bienenstaat"
+            }
+          ]
+        },
+        {
+          "id": "bio-6-lb5-sich-zum-schutz-und-zur-bekaempfung-von-insekten-p",
+          "operator": "Sich positionieren",
+          "titel": "Sich zum Schutz und zur Bekämpfung von Insekten positionieren",
+          "unterziele": []
+        },
+        {
+          "id": "bio-6-lb5-kennen-des-zusammenhangs-zwischen-koerperbau-und-p",
+          "operator": "Kennen",
+          "titel": "Kennen des Zusammenhangs zwischen Körperbau und parasitärer Lebensweise",
+          "unterziele": [
+            {
+              "id": "bio-6-lb5-kennen-des-zusammenhangs-zwischen-koerperbau-und-p-u1",
+              "titel": "Außen- und Innenparasiten"
+            },
+            {
+              "id": "bio-6-lb5-kennen-des-zusammenhangs-zwischen-koerperbau-und-p-u2",
+              "titel": "Gesundheitsgefährdung durch Parasiten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-6-wb6",
+      "nummer": 6,
+      "stufe": "6",
+      "titel": "Bedeutung der Nutzpflanzen",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-6-wb6-kennen-von-nutzpflanzen",
+          "operator": "Kennen",
+          "titel": "Kennen von Nutzpflanzen",
+          "unterziele": [
+            {
+              "id": "bio-6-wb6-kennen-von-nutzpflanzen-u1",
+              "titel": "Betrachten und Untersuchen von Pflanzen"
+            },
+            {
+              "id": "bio-6-wb6-kennen-von-nutzpflanzen-u2",
+              "titel": "Nutzung durch den Menschen"
+            },
+            {
+              "id": "bio-6-wb6-kennen-von-nutzpflanzen-u3",
+              "titel": "Ergebnispräsentation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-6-wb7",
+      "nummer": 7,
+      "stufe": "6",
+      "titel": "Mikroorganismen",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-6-wb7-kennen-der-mannigfaltigkeit-bei-ausgewaehlten-einz",
+          "operator": "Kennen",
+          "titel": "Kennen der Mannigfaltigkeit bei ausgewählten einzelligen Organismen",
+          "unterziele": [
+            {
+              "id": "bio-6-wb7-kennen-der-mannigfaltigkeit-bei-ausgewaehlten-einz-u1",
+              "titel": "Ansetzen eines Heuaufgusses"
+            },
+            {
+              "id": "bio-6-wb7-kennen-der-mannigfaltigkeit-bei-ausgewaehlten-einz-u2",
+              "titel": "Mikroskopieren verschiedener Wasserproben/Waldböden"
+            },
+            {
+              "id": "bio-6-wb7-kennen-der-mannigfaltigkeit-bei-ausgewaehlten-einz-u3",
+              "titel": "zeichnerisches Darstellen einzelliger Lebewesen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-6-wb8",
+      "nummer": 8,
+      "stufe": "6",
+      "titel": "Beobachtung und Untersuchung wirbelloser Tiere",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-6-wb8-anwenden-der-arbeitstechniken-beobachten-und-unter",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Arbeitstechniken Beobachten und Untersuchen auf eine weitere Gruppe der wirbellosen Tiere",
+          "unterziele": [
+            {
+              "id": "bio-6-wb8-anwenden-der-arbeitstechniken-beobachten-und-unter-u1",
+              "titel": "Formenvielfalt und Schönheit"
+            },
+            {
+              "id": "bio-6-wb8-anwenden-der-arbeitstechniken-beobachten-und-unter-u2",
+              "titel": "typische Verhaltensweisen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-7-lb1",
+      "nummer": 1,
+      "stufe": "7",
+      "titel": "Bau und Funktion des menschlichen Körpers",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "bio-7-lb1-bertragen-der-kenntnisse-ueber-den-koerperbau-von",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über den Körperbau von Säugetieren auf den Menschen",
+          "unterziele": [
+            {
+              "id": "bio-7-lb1-bertragen-der-kenntnisse-ueber-den-koerperbau-von-u1",
+              "titel": "Gewebe, Organ, Organsystem, Organismus"
+            }
+          ]
+        },
+        {
+          "id": "bio-7-lb1-anwenden-der-kenntnisse-ueber-die-fortpflanzung",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über die Fortpflanzung",
+          "unterziele": [
+            {
+              "id": "bio-7-lb1-anwenden-der-kenntnisse-ueber-die-fortpflanzung-u1",
+              "titel": "Bau und Funktion der Geschlechtsorgane"
+            },
+            {
+              "id": "bio-7-lb1-anwenden-der-kenntnisse-ueber-die-fortpflanzung-u2",
+              "titel": "Bedeutung von Sexualität und Fortpflanzung"
+            },
+            {
+              "id": "bio-7-lb1-anwenden-der-kenntnisse-ueber-die-fortpflanzung-u3",
+              "titel": "Menstruationszyklus"
+            },
+            {
+              "id": "bio-7-lb1-anwenden-der-kenntnisse-ueber-die-fortpflanzung-u4",
+              "titel": "Schwangerschaft und Geburt"
+            },
+            {
+              "id": "bio-7-lb1-anwenden-der-kenntnisse-ueber-die-fortpflanzung-u5",
+              "titel": "Gesunderhaltung und Hygiene der Geschlechtsorgane"
+            }
+          ]
+        },
+        {
+          "id": "bio-7-lb1-kennen-von-moeglichkeiten-der-empfaengnisverhuetun",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Empfängnisverhütung",
+          "unterziele": []
+        },
+        {
+          "id": "bio-7-lb1-kennen-von-sexuell-uebertragbare-krankheiten-hepat",
+          "operator": "Kennen",
+          "titel": "Kennen von sexuell übertragbare Krankheiten – Hepatitis, AIDS",
+          "unterziele": []
+        },
+        {
+          "id": "bio-7-lb1-kennen-der-phasen-der-individualentwicklung",
+          "operator": "Kennen",
+          "titel": "Kennen der Phasen der Individualentwicklung",
+          "unterziele": [
+            {
+              "id": "bio-7-lb1-kennen-der-phasen-der-individualentwicklung-u1",
+              "titel": "Verhalten als Ergebnis von Angeborenem und Erworbenem"
+            },
+            {
+              "id": "bio-7-lb1-kennen-der-phasen-der-individualentwicklung-u2",
+              "titel": "Nachahmung"
+            },
+            {
+              "id": "bio-7-lb1-kennen-der-phasen-der-individualentwicklung-u3",
+              "titel": "Lernverhalten"
+            }
+          ]
+        },
+        {
+          "id": "bio-7-lb1-kennen-von-naehrstoffgruppen-weitere-bestandteile",
+          "operator": "Kennen",
+          "titel": "Kennen von Nährstoffgruppen, weitere Bestandteile der Nahrung und deren Bedeutung",
+          "unterziele": [
+            {
+              "id": "bio-7-lb1-kennen-von-naehrstoffgruppen-weitere-bestandteile-u1",
+              "titel": "bewusste Ernährung"
+            }
+          ]
+        },
+        {
+          "id": "bio-7-lb1-kennen-des-verdauungssystems-und-von-verdauungsvor",
+          "operator": "Kennen",
+          "titel": "Kennen des Verdauungssystems und von Verdauungsvorgängen",
+          "unterziele": [
+            {
+              "id": "bio-7-lb1-kennen-des-verdauungssystems-und-von-verdauungsvor-u1",
+              "titel": "Bau und Funktion der Verdauungsorgane"
+            },
+            {
+              "id": "bio-7-lb1-kennen-des-verdauungssystems-und-von-verdauungsvor-u2",
+              "titel": "Verdauungsvorgänge und Resorption"
+            },
+            {
+              "id": "bio-7-lb1-kennen-des-verdauungssystems-und-von-verdauungsvor-u3",
+              "titel": "Enzyme"
+            }
+          ]
+        },
+        {
+          "id": "bio-7-lb1-bertragen-der-kenntnisse-ueber-bau-und-funktion-au",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über Bau und Funktion auf das Atmungssystem",
+          "unterziele": [
+            {
+              "id": "bio-7-lb1-bertragen-der-kenntnisse-ueber-bau-und-funktion-au-u1",
+              "titel": "Bau und Funktion der Atmungsorgan"
+            },
+            {
+              "id": "bio-7-lb1-bertragen-der-kenntnisse-ueber-bau-und-funktion-au-u2",
+              "titel": "Gasaustausch in den Lungenbläschen"
+            },
+            {
+              "id": "bio-7-lb1-bertragen-der-kenntnisse-ueber-bau-und-funktion-au-u3",
+              "titel": "Schädlichkeit des Rauchens"
+            }
+          ]
+        },
+        {
+          "id": "bio-7-lb1-kennen-des-kreislaufsystems",
+          "operator": "Kennen",
+          "titel": "Kennen des Kreislaufsystems",
+          "unterziele": [
+            {
+              "id": "bio-7-lb1-kennen-des-kreislaufsystems-u1",
+              "titel": "Bau und Funktionen von Herz und Blutgefäßen"
+            },
+            {
+              "id": "bio-7-lb1-kennen-des-kreislaufsystems-u2",
+              "titel": "Gefährdung – Gesunderhaltung – Erste Hilfe"
+            }
+          ]
+        },
+        {
+          "id": "bio-7-lb1-kennen-der-zusammensetzung-und-funktionen-des-blut",
+          "operator": "Kennen",
+          "titel": "Kennen der Zusammensetzung und Funktionen des Blutes",
+          "unterziele": [
+            {
+              "id": "bio-7-lb1-kennen-der-zusammensetzung-und-funktionen-des-blut-u1",
+              "titel": "Bestandteile und ihre Funktionen"
+            },
+            {
+              "id": "bio-7-lb1-kennen-der-zusammensetzung-und-funktionen-des-blut-u2",
+              "titel": "Blutgruppen, Blutübertragungen, Blutspende"
+            },
+            {
+              "id": "bio-7-lb1-kennen-der-zusammensetzung-und-funktionen-des-blut-u3",
+              "titel": "Infektion, Immunität, Immunisierung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-7-wb2",
+      "nummer": 2,
+      "stufe": "7",
+      "titel": "Gesunderhaltung des Atemsystems",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-7-wb2-kennen-von-massnahmen-zur-gesunderhaltung-der-atem",
+          "operator": "Kennen",
+          "titel": "Kennen von Maßnahmen zur Gesunderhaltung der Atemwege",
+          "unterziele": [
+            {
+              "id": "bio-7-wb2-kennen-von-massnahmen-zur-gesunderhaltung-der-atem-u1",
+              "titel": "Zusammenhang zwischen Lebensweise und Leistungsfähigkeit"
+            },
+            {
+              "id": "bio-7-wb2-kennen-von-massnahmen-zur-gesunderhaltung-der-atem-u2",
+              "titel": "Schutzmaßnahmen vor Luftschadstoffen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-7-wb3",
+      "nummer": 3,
+      "stufe": "7",
+      "titel": "Gesunderhaltung von Herz und Kreislaufsystem",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-7-wb3-kennen-von-moeglichkeiten-zur-vermeidung-von-herz",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten zur Vermeidung von Herz-Kreislauf-Erkrankungen",
+          "unterziele": [
+            {
+              "id": "bio-7-wb3-kennen-von-moeglichkeiten-zur-vermeidung-von-herz-u1",
+              "titel": "Risikofaktoren"
+            },
+            {
+              "id": "bio-7-wb3-kennen-von-moeglichkeiten-zur-vermeidung-von-herz-u2",
+              "titel": "Messen des Pulses mit und ohne Belastung"
+            },
+            {
+              "id": "bio-7-wb3-kennen-von-moeglichkeiten-zur-vermeidung-von-herz-u3",
+              "titel": "Vorbeugemaßnahmen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-7-wb4",
+      "nummer": 4,
+      "stufe": "7",
+      "titel": "Stärkung des Immunsystems",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-7-wb4-kennen-von-moeglichkeiten-der-vorbeugung-vor-infek",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Vorbeugung vor Infektionskrankheiten",
+          "unterziele": [
+            {
+              "id": "bio-7-wb4-kennen-von-moeglichkeiten-der-vorbeugung-vor-infek-u1",
+              "titel": "Zusammenhang zwischen Lebensweise und Gesundheit"
+            },
+            {
+              "id": "bio-7-wb4-kennen-von-moeglichkeiten-der-vorbeugung-vor-infek-u2",
+              "titel": "Möglichkeiten der Stärkung der Körperabwehr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-8-lb1",
+      "nummer": 1,
+      "stufe": "8",
+      "titel": "Bau und Funktionen des menschlichen Körpers",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "bio-8-lb1-kennen-des-grundaufbaus-und-der-funktion-des-stuet",
+          "operator": "Kennen",
+          "titel": "Kennen des Grundaufbaus und der Funktion des Stütz- und Bewegungssystems",
+          "unterziele": [
+            {
+              "id": "bio-8-lb1-kennen-des-grundaufbaus-und-der-funktion-des-stuet-u1",
+              "titel": "Skelett"
+            },
+            {
+              "id": "bio-8-lb1-kennen-des-grundaufbaus-und-der-funktion-des-stuet-u2",
+              "titel": "Muskulatur"
+            }
+          ]
+        },
+        {
+          "id": "bio-8-lb1-kennen-der-zellatmung-als-energieliefernden-vorgan",
+          "operator": "Kennen",
+          "titel": "Kennen der Zellatmung als energieliefernden Vorgang",
+          "unterziele": [
+            {
+              "id": "bio-8-lb1-kennen-der-zellatmung-als-energieliefernden-vorgan-u1",
+              "titel": "Wortgleichung, Bedingungen, Zellbestandteil"
+            }
+          ]
+        },
+        {
+          "id": "bio-8-lb1-beurteilen-der-auswirkungen-verschiedener-verhalte",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Auswirkungen verschiedener Verhaltensweisen auf das Stütz- und Bewegungssystem",
+          "unterziele": [
+            {
+              "id": "bio-8-lb1-beurteilen-der-auswirkungen-verschiedener-verhalte-u1",
+              "titel": "Notwendigkeit körperlicher Betätigung"
+            },
+            {
+              "id": "bio-8-lb1-beurteilen-der-auswirkungen-verschiedener-verhalte-u2",
+              "titel": "Risiken bei Über- und Fehlbelastung"
+            },
+            {
+              "id": "bio-8-lb1-beurteilen-der-auswirkungen-verschiedener-verhalte-u3",
+              "titel": "Maßnahmen zur Ersten Hilfe"
+            }
+          ]
+        },
+        {
+          "id": "bio-8-lb1-kennen-der-haut-als-vielseitiges-organ",
+          "operator": "Kennen",
+          "titel": "Kennen der Haut als vielseitiges Organ",
+          "unterziele": [
+            {
+              "id": "bio-8-lb1-kennen-der-haut-als-vielseitiges-organ-u1",
+              "titel": "Bau und Funktion der äußeren Haut"
+            }
+          ]
+        },
+        {
+          "id": "bio-8-lb1-einblick-in-die-bedeutung-der-ausscheidung-gewinne",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick in die Bedeutung der Ausscheidung gewinnen",
+          "unterziele": [
+            {
+              "id": "bio-8-lb1-einblick-in-die-bedeutung-der-ausscheidung-gewinne-u1",
+              "titel": "Ausscheidungsorgane – ausgeschiedene Stoffe"
+            },
+            {
+              "id": "bio-8-lb1-einblick-in-die-bedeutung-der-ausscheidung-gewinne-u2",
+              "titel": "Gesunderhaltung der Ausscheidungsorgane"
+            }
+          ]
+        },
+        {
+          "id": "bio-8-lb1-bertragen-der-kenntnisse-ueber-stoffwechselprozess",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über Stoffwechselprozesse auf das Zusammenwirken von Organen und Organsystemen",
+          "unterziele": []
+        },
+        {
+          "id": "bio-8-lb1-kennen-von-organen-und-organsystemen-der-informati",
+          "operator": "Kennen",
+          "titel": "Kennen von Organen und Organsystemen der Informationsaufnahme und -verarbeitung",
+          "unterziele": [
+            {
+              "id": "bio-8-lb1-kennen-von-organen-und-organsystemen-der-informati-u1",
+              "titel": "Sinneszellen, Sinnesorgane, Sinne"
+            },
+            {
+              "id": "bio-8-lb1-kennen-von-organen-und-organsystemen-der-informati-u2",
+              "titel": "Bau des Auges"
+            },
+            {
+              "id": "bio-8-lb1-kennen-von-organen-und-organsystemen-der-informati-u3",
+              "titel": "Funktionsweise des Auges"
+            },
+            {
+              "id": "bio-8-lb1-kennen-von-organen-und-organsystemen-der-informati-u4",
+              "titel": "Sehfehler"
+            },
+            {
+              "id": "bio-8-lb1-kennen-von-organen-und-organsystemen-der-informati-u5",
+              "titel": "Zentralnervensystem"
+            },
+            {
+              "id": "bio-8-lb1-kennen-von-organen-und-organsystemen-der-informati-u6",
+              "titel": "Hormonsystem"
+            }
+          ]
+        },
+        {
+          "id": "bio-8-lb1-kennen-des-zusammenwirkens-von-sinnesorganen-und-n",
+          "operator": "Kennen",
+          "titel": "Kennen des Zusammenwirkens von Sinnesorganen und Nervensystem",
+          "unterziele": [
+            {
+              "id": "bio-8-lb1-kennen-des-zusammenwirkens-von-sinnesorganen-und-n-u1",
+              "titel": "Reflexbogen"
+            }
+          ]
+        },
+        {
+          "id": "bio-8-lb1-beurteilen-von-verhaltensweisen-zum-schutz-und-zur",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Verhaltensweisen zum Schutz und zur Erhaltung der Gesundheit",
+          "unterziele": [
+            {
+              "id": "bio-8-lb1-beurteilen-von-verhaltensweisen-zum-schutz-und-zur-u1",
+              "titel": "Sinnesorgane"
+            },
+            {
+              "id": "bio-8-lb1-beurteilen-von-verhaltensweisen-zum-schutz-und-zur-u2",
+              "titel": "Nervensystem – Drogenmissbrauch, Suchtverhalten"
+            },
+            {
+              "id": "bio-8-lb1-beurteilen-von-verhaltensweisen-zum-schutz-und-zur-u3",
+              "titel": "Hormonsystem – Ernährungsweise Diabetes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-8-wb2",
+      "nummer": 2,
+      "stufe": "8",
+      "titel": "Gesunderhaltung der Haut",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-8-wb2-kennen-von-moeglichkeiten-der-hautpflege",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten der Hautpflege",
+          "unterziele": [
+            {
+              "id": "bio-8-wb2-kennen-von-moeglichkeiten-der-hautpflege-u1",
+              "titel": "Zusammenhang zwischen Lebensweise und Hautbeschaffenheit"
+            },
+            {
+              "id": "bio-8-wb2-kennen-von-moeglichkeiten-der-hautpflege-u2",
+              "titel": "Möglichkeiten der Hautpflege"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-8-wb3",
+      "nummer": 3,
+      "stufe": "8",
+      "titel": "Gesunderhaltung von Skelett und Muskulatur",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-8-wb3-kennen-von-massnahmen-zur-steigerung-der-koerperli",
+          "operator": "Kennen",
+          "titel": "Kennen von Maßnahmen zur Steigerung der körperlichen Leistungsfähigkeit",
+          "unterziele": [
+            {
+              "id": "bio-8-wb3-kennen-von-massnahmen-zur-steigerung-der-koerperli-u1",
+              "titel": "Zusammenhang von Ernährung, Bewegung und körperlicher Fitness"
+            },
+            {
+              "id": "bio-8-wb3-kennen-von-massnahmen-zur-steigerung-der-koerperli-u2",
+              "titel": "Durchführen einfacher Übungen zur Stärkung der Muskulatur"
+            },
+            {
+              "id": "bio-8-wb3-kennen-von-massnahmen-zur-steigerung-der-koerperli-u3",
+              "titel": "Übungen zum Ausgleich sitzender Tätigkeiten, Gestaltung von Computerarbeitsplätzen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-8-wb4",
+      "nummer": 4,
+      "stufe": "8",
+      "titel": "Bewältigen von Stress",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-8-wb4-kennen-von-techniken-zum-stressabbau",
+          "operator": "Kennen",
+          "titel": "Kennen von Techniken zum Stressabbau",
+          "unterziele": [
+            {
+              "id": "bio-8-wb4-kennen-von-techniken-zum-stressabbau-u1",
+              "titel": "Vorstellen verschiedener Techniken"
+            },
+            {
+              "id": "bio-8-wb4-kennen-von-techniken-zum-stressabbau-u2",
+              "titel": "Üben von Techniken"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-9-lb1",
+      "nummer": 1,
+      "stufe": "9",
+      "titel": "Grundlagen der Ökologie",
+      "ustd": 13,
+      "lernziele": [
+        {
+          "id": "bio-9-lb1-einblick-gewinnen-in-die-vielfalt-der-lebensraeume",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Vielfalt der Lebensräume",
+          "unterziele": []
+        },
+        {
+          "id": "bio-9-lb1-kennen-des-kosystems-wald",
+          "operator": "Kennen",
+          "titel": "Kennen des Ökosystems Wald",
+          "unterziele": [
+            {
+              "id": "bio-9-lb1-kennen-des-kosystems-wald-u1",
+              "titel": "Schichten – Lebewesen"
+            },
+            {
+              "id": "bio-9-lb1-kennen-des-kosystems-wald-u2",
+              "titel": "Artenkenntnis: einheimische Arten"
+            }
+          ]
+        },
+        {
+          "id": "bio-9-lb1-kennen-von-wechselwirkungen-zwischen-abiotischen-u",
+          "operator": "Kennen",
+          "titel": "Kennen von Wechselwirkungen zwischen abiotischen und biotischen Umweltfaktoren im Ökosystem Wald",
+          "unterziele": [
+            {
+              "id": "bio-9-lb1-kennen-von-wechselwirkungen-zwischen-abiotischen-u-u1",
+              "titel": "Wirkungen des abiotischen Umweltfaktors Licht auf Pflanzen und Tiere"
+            },
+            {
+              "id": "bio-9-lb1-kennen-von-wechselwirkungen-zwischen-abiotischen-u-u2",
+              "titel": "jahreszeitliche Veränderungen"
+            },
+            {
+              "id": "bio-9-lb1-kennen-von-wechselwirkungen-zwischen-abiotischen-u-u3",
+              "titel": "Toleranzbereich"
+            },
+            {
+              "id": "bio-9-lb1-kennen-von-wechselwirkungen-zwischen-abiotischen-u-u4",
+              "titel": "Konkurrenz"
+            }
+          ]
+        },
+        {
+          "id": "bio-9-lb1-anwenden-der-kenntnisse-ueber-umweltfaktoren-und-d",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Umweltfaktoren und deren Wechselwirkung auf das Ökosystem Wald",
+          "unterziele": [
+            {
+              "id": "bio-9-lb1-anwenden-der-kenntnisse-ueber-umweltfaktoren-und-d-u1",
+              "titel": "Begriffsverständnis: Art, Population, Ökosystem"
+            },
+            {
+              "id": "bio-9-lb1-anwenden-der-kenntnisse-ueber-umweltfaktoren-und-d-u2",
+              "titel": "Stoffkreislauf – Energiefluss"
+            },
+            {
+              "id": "bio-9-lb1-anwenden-der-kenntnisse-ueber-umweltfaktoren-und-d-u3",
+              "titel": "Wechselwirkung – Umweltfaktoren – Lebewesen"
+            },
+            {
+              "id": "bio-9-lb1-anwenden-der-kenntnisse-ueber-umweltfaktoren-und-d-u4",
+              "titel": "Experimentelles Ermitteln zweier abiotischer Umweltfaktoren und Protokollieren"
+            }
+          ]
+        },
+        {
+          "id": "bio-9-lb1-sich-zu-eingriffen-des-menschen-und-deren-auswirku",
+          "operator": "Sich positionieren",
+          "titel": "Sich zu Eingriffen des Menschen und deren Auswirkungen auf das Ökosysteme Wald positionieren",
+          "unterziele": []
+        },
+        {
+          "id": "bio-9-lb1-kennen-des-ef-wechselwirkungen",
+          "operator": "Kennen",
+          "titel": "Kennen des EF Wechselwirkungen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-9-lb2",
+      "nummer": 2,
+      "stufe": "9",
+      "titel": "Grundlagen der Genetik",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "bio-9-lb2-kennen-allgemeiner-zellulaerer-grundlagen-der-vere",
+          "operator": "Kennen",
+          "titel": "Kennen allgemeiner zellulärer Grundlagen der Vererbung",
+          "unterziele": [
+            {
+              "id": "bio-9-lb2-kennen-allgemeiner-zellulaerer-grundlagen-der-vere-u1",
+              "titel": "Bau und Funktion von Chromosomen und DNA"
+            },
+            {
+              "id": "bio-9-lb2-kennen-allgemeiner-zellulaerer-grundlagen-der-vere-u2",
+              "titel": "Begriffsverständnis: Chromosomensatz, Chromosom, DNA"
+            }
+          ]
+        },
+        {
+          "id": "bio-9-lb2-einblick-in-zellteilungsvorgaenge-mitose-und-meios",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick in Zellteilungsvorgänge Mitose und Meiose gewinnen",
+          "unterziele": [
+            {
+              "id": "bio-9-lb2-einblick-in-zellteilungsvorgaenge-mitose-und-meios-u1",
+              "titel": "Bedeutung"
+            },
+            {
+              "id": "bio-9-lb2-einblick-in-zellteilungsvorgaenge-mitose-und-meios-u2",
+              "titel": "Chromosomensatz vor und nach der Teilung"
+            }
+          ]
+        },
+        {
+          "id": "bio-9-lb2-bertragen-von-ef-auf-die-auspraegung-des-erscheinu",
+          "operator": "Übertragen",
+          "titel": "Übertragen von EF auf die Ausprägung des Erscheinungsbildes von Organismen",
+          "unterziele": [
+            {
+              "id": "bio-9-lb2-bertragen-von-ef-auf-die-auspraegung-des-erscheinu-u1",
+              "titel": "Mutagene – Mutationen"
+            },
+            {
+              "id": "bio-9-lb2-bertragen-von-ef-auf-die-auspraegung-des-erscheinu-u2",
+              "titel": "Umweltfaktoren – Modifikationen"
+            },
+            {
+              "id": "bio-9-lb2-bertragen-von-ef-auf-die-auspraegung-des-erscheinu-u3",
+              "titel": "Vielfalt als Folge von Mutationen und Modifikationen"
+            }
+          ]
+        },
+        {
+          "id": "bio-9-lb2-sich-zu-anwendungen-genetischer-kenntnisse-positio",
+          "operator": "Sich positionieren",
+          "titel": "Sich zu Anwendungen genetischer Kenntnisse positionieren",
+          "unterziele": [
+            {
+              "id": "bio-9-lb2-sich-zu-anwendungen-genetischer-kenntnisse-positio-u1",
+              "titel": "Züchtung"
+            },
+            {
+              "id": "bio-9-lb2-sich-zu-anwendungen-genetischer-kenntnisse-positio-u2",
+              "titel": "Humangenetik"
+            },
+            {
+              "id": "bio-9-lb2-sich-zu-anwendungen-genetischer-kenntnisse-positio-u3",
+              "titel": "Vergleich genetisch bedingter Krankheiten mit Infektionskrankheiten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-9-wb3",
+      "nummer": 3,
+      "stufe": "9",
+      "titel": "Lernen am Computer",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-9-wb3-anwenden-von-software-bei-der-bearbeitung-genetisc",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Software bei der Bearbeitung genetischer Themen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-9-wb4",
+      "nummer": 4,
+      "stufe": "9",
+      "titel": "Biologie in den Medien",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-9-wb4-beurteilen-von-darstellungen-biologischer-themen-i",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Darstellungen biologischer Themen in den Medien",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-9-wb5",
+      "nummer": 5,
+      "stufe": "9",
+      "titel": "Pflanzen und Tiere eines Ökosystems",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-9-wb5-kennen-des-aufbaus-eines-weiteren-kosystems",
+          "operator": "Kennen",
+          "titel": "Kennen des Aufbaus eines weiteren Ökosystems",
+          "unterziele": [
+            {
+              "id": "bio-9-wb5-kennen-des-aufbaus-eines-weiteren-kosystems-u1",
+              "titel": "Charakteristische Pflanzen und Tiere"
+            },
+            {
+              "id": "bio-9-wb5-kennen-des-aufbaus-eines-weiteren-kosystems-u2",
+              "titel": "einfache Nahrungsnetze im Ökosystem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-10-lb1",
+      "nummer": 1,
+      "stufe": "10",
+      "titel": "Genetik",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "bio-10-lb1-kennen-von-gesetzmaessigkeiten-der-vererbung",
+          "operator": "Kennen",
+          "titel": "Kennen von Gesetzmäßigkeiten der Vererbung",
+          "unterziele": [
+            {
+              "id": "bio-10-lb1-kennen-von-gesetzmaessigkeiten-der-vererbung-u1",
+              "titel": "Leben und Wirken von Mendel"
+            },
+            {
+              "id": "bio-10-lb1-kennen-von-gesetzmaessigkeiten-der-vererbung-u2",
+              "titel": "1. und 2. Mendelsche Regel"
+            },
+            {
+              "id": "bio-10-lb1-kennen-von-gesetzmaessigkeiten-der-vererbung-u3",
+              "titel": "Bedeutung der 3. Mendelschen Regel"
+            }
+          ]
+        },
+        {
+          "id": "bio-10-lb1-kennen-von-beispielen-der-vererbung-beim-menschen",
+          "operator": "Kennen",
+          "titel": "Kennen von Beispielen der Vererbung beim Menschen",
+          "unterziele": [
+            {
+              "id": "bio-10-lb1-kennen-von-beispielen-der-vererbung-beim-menschen-u1",
+              "titel": "Vererbung des Geschlechts"
+            },
+            {
+              "id": "bio-10-lb1-kennen-von-beispielen-der-vererbung-beim-menschen-u2",
+              "titel": "Vererbung der Blutgruppen"
+            }
+          ]
+        },
+        {
+          "id": "bio-10-lb1-sich-zu-anwendungen-genetischer-kenntnisse-positi",
+          "operator": "Sich positionieren",
+          "titel": "Sich zu Anwendungen genetischer Kenntnisse positionieren",
+          "unterziele": [
+            {
+              "id": "bio-10-lb1-sich-zu-anwendungen-genetischer-kenntnisse-positi-u1",
+              "titel": "ein gentechnisches Verfahren"
+            }
+          ]
+        },
+        {
+          "id": "bio-10-lb1-anwenden-geeigneter-ef-auf-grundlegende-kenntniss",
+          "operator": "Anwenden",
+          "titel": "Anwenden geeigneter EF auf grundlegende Kenntnisse der Genetik",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-10-lb2",
+      "nummer": 2,
+      "stufe": "10",
+      "titel": "Grundlagen der Evolution",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "bio-10-lb2-einblick-in-vorstellungen-zur-evolution-der-organ",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick in Vorstellungen zur Evolution der Organismen gewinnen",
+          "unterziele": [
+            {
+              "id": "bio-10-lb2-einblick-in-vorstellungen-zur-evolution-der-organ-u1",
+              "titel": "Leistungen Charles Darwins"
+            },
+            {
+              "id": "bio-10-lb2-einblick-in-vorstellungen-zur-evolution-der-organ-u2",
+              "titel": "Vergleich der Erkenntnisse Darwins mit Vorstellungen eines anderen Wissenschaftlers"
+            }
+          ]
+        },
+        {
+          "id": "bio-10-lb2-kennen-von-belegen-zur-evolution-der-organismen",
+          "operator": "Kennen",
+          "titel": "Kennen von Belegen zur Evolution der Organismen",
+          "unterziele": [
+            {
+              "id": "bio-10-lb2-kennen-von-belegen-zur-evolution-der-organismen-u1",
+              "titel": "Fossilien"
+            },
+            {
+              "id": "bio-10-lb2-kennen-von-belegen-zur-evolution-der-organismen-u2",
+              "titel": "eine Übergangsform"
+            }
+          ]
+        },
+        {
+          "id": "bio-10-lb2-anwenden-von-kenntnissen-ueber-die-wirbeltiere-au",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Kenntnissen über die Wirbeltiere auf Erscheinungen der Evolution",
+          "unterziele": [
+            {
+              "id": "bio-10-lb2-anwenden-von-kenntnissen-ueber-die-wirbeltiere-au-u1",
+              "titel": "Zusammenwirken der Evolutionsfaktoren"
+            },
+            {
+              "id": "bio-10-lb2-anwenden-von-kenntnissen-ueber-die-wirbeltiere-au-u2",
+              "titel": "vergleichendes Betrachten von Wirbeltieren verschiedener Lebensräume"
+            }
+          ]
+        },
+        {
+          "id": "bio-10-lb2-bereinstimmungen-in-bau-und-funktionen-von-organe",
+          "operator": "Kennen",
+          "titel": "Übereinstimmungen in Bau und Funktionen von Organen als Hinweis auf stammesgeschichtliche Verwandtschaft",
+          "unterziele": [
+            {
+              "id": "bio-10-lb2-bereinstimmungen-in-bau-und-funktionen-von-organe-u1",
+              "titel": "Übergang Wasser – Land"
+            }
+          ]
+        },
+        {
+          "id": "bio-10-lb2-kennen-von-etappen-der-evolution-des-menschen",
+          "operator": "Kennen",
+          "titel": "Kennen von Etappen der Evolution des Menschen",
+          "unterziele": [
+            {
+              "id": "bio-10-lb2-kennen-von-etappen-der-evolution-des-menschen-u1",
+              "titel": "Vergleich Mensch und Menschenaffe"
+            },
+            {
+              "id": "bio-10-lb2-kennen-von-etappen-der-evolution-des-menschen-u2",
+              "titel": "Überblick über Entwicklungsetappen"
+            },
+            {
+              "id": "bio-10-lb2-kennen-von-etappen-der-evolution-des-menschen-u3",
+              "titel": "kulturelle Evolution – Sprache, Kulturen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-10-lb3",
+      "nummer": 3,
+      "stufe": "10",
+      "titel": "Biologische Probleme der Globalisierung",
+      "ustd": 13,
+      "lernziele": [
+        {
+          "id": "bio-10-lb3-beurteilen-der-folgen-menschlicher-eingriffe-in-k",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Folgen menschlicher Eingriffe in Ökosysteme",
+          "unterziele": [
+            {
+              "id": "bio-10-lb3-beurteilen-der-folgen-menschlicher-eingriffe-in-k-u1",
+              "titel": "Folgen des Klimawandels"
+            },
+            {
+              "id": "bio-10-lb3-beurteilen-der-folgen-menschlicher-eingriffe-in-k-u2",
+              "titel": "Nutzung von EF"
+            }
+          ]
+        },
+        {
+          "id": "bio-10-lb3-beurteilen-menschlicher-verhaltensweisen-hinsicht",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen menschlicher Verhaltensweisen hinsichtlich der Ausbreitung von Krankheiten",
+          "unterziele": []
+        },
+        {
+          "id": "bio-10-lb3-einblick-in-berufsbilder-mit-dem-grundlagenschwer",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick in Berufsbilder mit dem Grundlagenschwerpunkt Biologie gewinnen",
+          "unterziele": []
+        },
+        {
+          "id": "bio-10-lb3-beherrschen-biologischer-arbeitstechniken",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen biologischer Arbeitstechniken",
+          "unterziele": [
+            {
+              "id": "bio-10-lb3-beherrschen-biologischer-arbeitstechniken-u1",
+              "titel": "Anfertigen von mikroskopischen Frischpräparaten"
+            },
+            {
+              "id": "bio-10-lb3-beherrschen-biologischer-arbeitstechniken-u2",
+              "titel": "Mikroskopieren und zeichnerisches Darstellen"
+            },
+            {
+              "id": "bio-10-lb3-beherrschen-biologischer-arbeitstechniken-u3",
+              "titel": "Experimentieren und Protokollieren, auch unter Nutzung digitaler Werkzeuge zur Messwerterfassung"
+            },
+            {
+              "id": "bio-10-lb3-beherrschen-biologischer-arbeitstechniken-u4",
+              "titel": "Bestimmen von Samenpflanzen"
+            },
+            {
+              "id": "bio-10-lb3-beherrschen-biologischer-arbeitstechniken-u5",
+              "titel": "Arbeit mit Diagrammen und Wertetabellen"
+            },
+            {
+              "id": "bio-10-lb3-beherrschen-biologischer-arbeitstechniken-u6",
+              "titel": "Arbeit mit EF"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bio-10-wb4",
+      "nummer": 4,
+      "stufe": "10",
+      "titel": "Nachbilden von Fossilien",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-10-wb4-anwenden-der-kenntnisse-ueber-fossilien-auf-das-h",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Fossilien auf das Herstellen von Fossilienmodellen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-10-wb5",
+      "nummer": 5,
+      "stufe": "10",
+      "titel": "Lernen am Computer I",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-10-wb5-anwenden-von-software-bei-der-bearbeitung-genetis",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Software bei der Bearbeitung genetischer Themen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "bio-10-wb6",
+      "nummer": 6,
+      "stufe": "10",
+      "titel": "Lernen am Computer II",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "bio-10-wb6-anwenden-von-software-bei-der-bearbeitung-evoluti",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Software bei der Bearbeitung evolutionsbiologischer Themen",
+          "unterziele": []
+        }
+      ]
+    }
+  ]
+}

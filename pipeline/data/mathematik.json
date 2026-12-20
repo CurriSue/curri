@@ -1,0 +1,3174 @@
+{
+  "stufen": [
+    {
+      "id": "5",
+      "titel": "Klasse 5"
+    },
+    {
+      "id": "6",
+      "titel": "Klasse 6"
+    },
+    {
+      "id": "hs-7",
+      "titel": "Klasse 7 (HS)"
+    },
+    {
+      "id": "hs-8",
+      "titel": "Klasse 8 (HS)"
+    },
+    {
+      "id": "hs-9",
+      "titel": "Klasse 9 (HS)"
+    },
+    {
+      "id": "rs-7",
+      "titel": "Klasse 7 (RS)"
+    },
+    {
+      "id": "rs-8",
+      "titel": "Klasse 8 (RS)"
+    },
+    {
+      "id": "rs-9",
+      "titel": "Klasse 9 (RS)"
+    },
+    {
+      "id": "rs-10",
+      "titel": "Klasse 10 (RS)"
+    }
+  ],
+  "kompetenzen": [
+    {
+      "id": "ma-5-entwickeln-von-problemloesefaehigkeiten",
+      "stufe": "5",
+      "position": 1,
+      "titel": "Entwickeln von Problemlösefähigkeiten",
+      "text": "Die Schüler analysieren Aufgabenstellungen, indem sie zu Sachverhalten gegebene und gesuchte Größen finden, Skizzen anfertigen und Lösungen abschätzen. Sie erfahren den Nutzen von Variablen. Zu bereits gelösten Sachaufgaben können die Schüler analoge Aufgaben erstellen.\n\nDie Problemlösestrategien systematisches Probieren und Zurückführen auf Bekanntes setzen die Schüler zum Beispiel beim inhaltlichen Lösen einfacher Gleichungen und Ungleichungen sowie bei der Bestimmung von Flächeninhalten und Volumen zusammengesetzter geometrischer Objekte ein.\n\nSie gehen sicher mit Mess- und Zeichengeräten um. Die Schüler nutzen den Taschenrechner sachgerecht als Hilfsmittel für systematisches Probieren, beim entdeckenden Lernen und zum Bearbeiten von Sachaufgaben.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ma-5-entwickeln-eines-kritischen-vernunftgebrauchs",
+      "stufe": "5",
+      "position": 2,
+      "titel": "Entwickeln eines kritischen Vernunftgebrauchs",
+      "text": "Die Schüler überprüfen ihre Rechnungen mit Hilfe eines Überschlags oder der Umkehroperation, nehmen diese Überprüfung bei Anwendungsaufgaben am Sachverhalt vor und vergleichen die Ergebnisse gegebenenfalls mit anschaulichen Erfahrungswerten aus ihrem Lebensumfeld.\n\nDie Schüler begreifen, dass Fehler als Lernanlass dienen können.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ma-5-entwickeln-des-verstaendigen-umgangs-mit-der-fachgebundenen-sprache-unter-bezug-und-abgrenzung-zur-alltaeglichen-sprache",
+      "stufe": "5",
+      "position": 3,
+      "titel": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+      "text": "Die Schüler lesen und verstehen einfach strukturierte Sachtexte, die sie auch mit eigenen Worten wiedergeben können.\n\nSie nutzen zunehmend Fachbegriffe beim Beschreiben von Lösungsschritten, Eigenschaften geometrischer Grundformen sowie von Konstruktionsschritten.\n\nDie Schüler transferieren Begriffe der Umgangssprache wie „vermehren um“, „vermehren auf“ und „vervielfachen“ in die Fachsprache und umgekehrt. Sie unterscheiden mathematische Begriffe wie Produkt, Strecke, Körper und Figur von ihrem umgangssprachlichen Gebrauch.\n\nSie verwenden verschiedene Schreibweisen und Ausdrucksformen beim Arbeiten mit Brüchen und Größen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ma-5-entwickeln-des-anschauungsvermoegens",
+      "stufe": "5",
+      "position": 4,
+      "titel": "Entwickeln des Anschauungsvermögens",
+      "text": "Die Schüler erweitern ihr Zahlvorstellungsvermögen auf Brüche durch vielfältige Veranschaulichungen, insbesondere am Zahlenstrahl.\n\nSie erweitern Größenvorstellungen für Länge, Masse und Zeit und erwerben Größenvorstellungen für Flächeninhalt und Volumen durch Vergleiche mit Bezugsobjekten aus ihrem Lebensumfeld.\n\nAusgehend vom Umgang mit Realkörpern entwickeln die Schüler ihre Raumanschauung weiter.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ma-5-erwerben-grundlegender-kompetenzen-im-umgang-mit-ausgewaehlten-mathematischen-objekten",
+      "stufe": "5",
+      "position": 5,
+      "titel": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+      "text": "Die Schüler erwerben ein inhaltliches Verständnis für gemeine Brüche und Dezimalzahlen.\n\nSie entwickeln ihre in der Grundschule erworbenen Rechenfertigkeiten im Bereich der natürlichen Zahlen weiter und übertragen diese auf das Rechnen mit Dezimalzahlen.\n\nBeim Untersuchen geometrischer Objekte verwenden die Schüler Objekt- und Relationsbegriffe aus der ebenen und räumlichen Geometrie und entwickeln ihre feinmotorischen Fähigkeiten weiter.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ma-6-entwickeln-von-problemloesefaehigkeiten",
+      "stufe": "6",
+      "position": 1,
+      "titel": "Entwickeln von Problemlösefähigkeiten",
+      "text": "Beim Lösen von Sachaufgaben nutzen die Schüler mit Texten, Gleichungen, Tabellen, Skizzen, Zeichnungen und Diagrammen verschiedene Darstellungsformen. Sie wenden das Kalkül des Dreisatzes an. Zum Lösen geometrischer Probleme verwenden sie die Methode des Zerlegens.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ma-6-entwickeln-eines-kritischen-vernunftgebrauchs",
+      "stufe": "6",
+      "position": 2,
+      "titel": "Entwickeln eines kritischen Vernunftgebrauchs",
+      "text": "Die Schüler nutzen Rechengesetze zum vorteilhaften Lösen von Aufgaben, setzen den Taschenrechner sachgerecht ein und beurteilen ihre Ergebnisse kritisch. Bei Sachaufgaben geben sie ihre Ergebnisse mit sinnvoller Genauigkeit an.\n\nDie Schüler untersuchen Fragen der Lösbarkeit und Lösungsvielfalt bei Konstruktionsaufgaben und formulieren diesbezüglich Aussagen. Sie erfahren die Notwendigkeit des Beweisens von Vermutungen. Die Schüler nutzen Fehler zunehmend als Lernanlass.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ma-6-entwickeln-des-verstaendigen-umgangs-mit-der-fachgebundenen-sprache-unter-bezug-und-abgrenzung-zur-alltaeglichen-sprache",
+      "stufe": "6",
+      "position": 3,
+      "titel": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+      "text": "Die Schüler verstehen strukturierte Sachtexte, geben diese mit eigenen Worten wieder und entnehmen daraus relevante Informationen. Sie erweitern ihren Fachwortschatz und nutzen ihn zunehmend beim Beschreiben von Lösungsschritten, Eigenschaften von Figuren und Körpern sowie von Konstruktionsschritten. Die Schüler wenden Formulierungen wie „je – desto“ und „wenn – dann“ sachgemäß an.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ma-6-entwickeln-des-anschauungsvermoegens",
+      "stufe": "6",
+      "position": 4,
+      "titel": "Entwickeln des Anschauungsvermögens",
+      "text": "Die Schüler erweitern ihr Zahlvorstellungsvermögen, wobei sie unterschiedliche Veranschaulichungen für gebrochene Zahlen verwenden.\n\nAusgehend vom Umgang mit Realkörpern entwickeln die Schüler ihr Raumvorstellungsvermögen weiter, indem sie für ausgewählte Körper\n\n- Zuordnungen zwischen realen und mathematischen Körpern, Netzen und Schrägbildern herstellen\n- die Lagebeziehung von Begrenzungsflächen, Kanten, Eckpunkten und deren Sichtbarkeit aus verschiedenen Blickrichtungen erfassen",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ma-6-erwerben-grundlegender-kompetenzen-im-umgang-mit-ausgewaehlten-mathematischen-objekten",
+      "stufe": "6",
+      "position": 5,
+      "titel": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+      "text": "Beim Umgang mit Größen und gebrochenen Zahlen entwickeln die Schüler Fertigkeiten im Kopfrechnen und im schriftlichen Rechnen sowie im Gebrauch des Taschenrechners.\n\nDie Schüler untersuchen verschiedene inner- und außermathematische Zuordnungen und lernen Vorgänge mit Zufallscharakter kennen.\n\nBei Konstruktionen und Begründungen wenden sie die Kongruenzsätze für Dreiecke und weitere geometrische Sätze an.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ma-hs-7-entwickeln-von-problemloesefaehigkeiten",
+      "stufe": "hs-7",
+      "position": 1,
+      "titel": "Entwickeln von Problemlösefähigkeiten",
+      "text": "Die Schüler vollziehen weitgehend selbstständig grundlegende Schritte beim Lösen von Sachproblemen und reflektieren zunehmend den Lösungsprozess:\n\n- Problemstellung und Problemerfassung\n- Suche und Einsatz mathematischer Mittel\n- Interpretation des Ergebnisses mit Bezug auf den Sachverhalt und Kontrolle\n\nSie verwenden Formeln bei Berechnungen zu geometrischen Objekten.\n\nDie Schüler gewinnen Einblick in den Umgang mit den Hilfsmitteln Formelsammlung und Software.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-7-entwickeln-eines-kritischen-vernunftgebrauchs",
+      "stufe": "hs-7",
+      "position": 2,
+      "titel": "Entwickeln eines kritischen Vernunftgebrauchs",
+      "text": "Die Schüler werten die Angemessenheit des Einsatzes von Rechenhilfsmitteln.\n\nAuf der Grundlage von Berechnungen betrachten sie Verpackungen unter ökonomischen und ökologischen Aspekten. Die Schüler erkennen die Zweckmäßigkeit von Formeln und kontrollieren die Einheit des Ergebnisses.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-7-entwicklung-des-verstaendigen-umgangs-mit-der-fachgebundenen-sprache-unter-bezug-und-abgrenzung-zur-alltaeglichen-sprache",
+      "stufe": "hs-7",
+      "position": 3,
+      "titel": "Entwicklung des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+      "text": "Die Schüler können aus altersgerechten Aufgabentexten, Schaubildern, Diagrammen und Zeichnungen zunehmend relevante Informationen entnehmen, in Kurzform darstellen und in Beziehung setzen.\n\nSie stellen Lösungswege in nachvollziehbarer Form dar und erläutern diese unter Verwendung von Fachbegriffen. In der Prozentrechnung nutzen sie hierfür auch Tabellen und grafische Darstellungen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-7-entwickeln-des-anschauungsvermoegens",
+      "stufe": "hs-7",
+      "position": 4,
+      "titel": "Entwickeln des Anschauungsvermögens",
+      "text": "Die Schüler erweitern ihr Zahlvorstellungsvermögen auf rationale Zahlen und erkennen Symmetrieeigenschaften bezüglich der Null auf der Zahlengeraden.\n\nAusgehend von Handlungen festigen und erweitern die Schüler ihre Vorstellungen über ebene Figuren und Körper. Sie können aus dem Schrägbild auf Körper und ihre verschiedenen Ansichten schließen und umgekehrt.\n\nZur Veranschaulichung von Anteilen nutzen die Schüler auch das Kreisdiagramm.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-7-erwerben-von-kompetenzen-im-umgang-mit-ausgewaehlten-mathematischen-objekten",
+      "stufe": "hs-7",
+      "position": 5,
+      "titel": "Erwerben von Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+      "text": "Die Schüler entwickeln Fertigkeiten im Kopfrechnen und im schriftlichen Rechnen mit ganzen Zahlen sowie im Gebrauch des Taschenrechners im Bereich der rationalen Zahlen und wenden den Dreisatz auf Aufgaben der Prozentrechnung an.\n\nSie konstruieren ausgewählte Vierecke, stellen gerade Prismen dar und berechnen Flächeninhalte, Volumen und Massen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-7-entwickeln-von-problemloesefaehigkeiten",
+      "stufe": "rs-7",
+      "position": 1,
+      "titel": "Entwickeln von Problemlösefähigkeiten",
+      "text": "Die Schüler vollziehen selbstständig grundlegende Schritte beim Lösen von Sachproblemen und reflektieren zunehmend den Lösungsprozess:\n\n- Problemstellung und Problemerfassung\n- Suche und Einsatz mathematischer Mittel\n- Interpretation der Ergebnisse mit Bezug auf den Sachverhalt und Kontrolle\n\nSie lernen als weitere Problemlösestrategie das Aufstellen einer Gleichung und deren kalkülmäßiges Lösen kennen.\n\nSie erkennen den Nutzen der Formelsammlung und von Software für die Problembearbeitung.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-7-entwickeln-eines-kritischen-vernunftgebrauchs",
+      "stufe": "rs-7",
+      "position": 2,
+      "titel": "Entwickeln eines kritischen Vernunftgebrauchs",
+      "text": "Die Schüler beurteilen die Angemessenheit unterschiedlicher Lösungswege und werten den Einsatz von Rechenhilfsmitteln.\n\nAuf der Grundlage von Berechnungen betrachten sie Verpackungen unter ökonomischen und ökologischen Gesichtspunkten.\n\nSie sehen Schaubilder und Diagramme kritisch und wissen, dass diese bei verschiedenen Darstellungen zum gleichen Sachverhalt unterschiedliche Interpretationen hervorrufen können.\n\nDie Schüler erkennen die Zweckmäßigkeit von Formeln und kontrollieren die Einheit des Ergebnisses.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-7-entwickeln-des-verstaendigen-umgangs-mit-der-fachgebundenen-sprache-unter-bezug-und-abgrenzung-zur-alltaeglichen-sprache",
+      "stufe": "rs-7",
+      "position": 3,
+      "titel": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+      "text": "Die Schüler können aus altersgerechten Texten, Schaubildern, Diagrammen, Tabellen und Zeichnungen relevante Informationen entnehmen, in Kurzform darstellen und in Beziehung setzen.\n\nSie stellen Lösungswege in nachvollziehbarer Form dar und erläutern diese unter Verwendung der Fachbegriffe.\n\nDie Schüler verwenden die fachgebundene Sprache bei der Beschreibung von Realobjekten.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-7-entwickeln-des-anschauungsvermoegens",
+      "stufe": "rs-7",
+      "position": 4,
+      "titel": "Entwickeln des Anschauungsvermögens",
+      "text": "Die Schüler erweitern ihr Zahlvorstellungsvermögen auf rationale Zahlen und erkennen Symmetrieeigenschaften bezüglich der Null auf der Zahlengeraden.\n\nZur Veranschaulichung von Anteilen und Daten aus statistischen Erhebungen nutzen sie auch das Kreisdiagramm.\n\nDie Schüler festigen und erweitern ihre Vorstellungen über geometrische Objekte. Sie können aus dem Schrägbild sowie dem senkrechten Zweitafelbild auf den Körper und seine verschiedenen Seitenansichten schließen und umgekehrt.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-7-erwerben-grundlegender-kompetenzen-im-umgang-mit-ausgewaehlten-mathematischen-objekten",
+      "stufe": "rs-7",
+      "position": 5,
+      "titel": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+      "text": "Beim Umgang mit rationalen Zahlen und mit Größen entwickeln die Schüler Fertigkeiten im Kopfrechnen und im schriftlichen Rechnen sowie im Gebrauch des Taschenrechners. Sie lösen Aufgaben der Prozent- und Zinsrechnung.\n\nSie konstruieren ausgewählte Vierecke, stellen gerade Prismen dar und berechnen Flächeninhalte, Volumen und Massen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-8-entwickeln-von-problemloesefaehigkeiten",
+      "stufe": "hs-8",
+      "position": 1,
+      "titel": "Entwickeln von Problemlösefähigkeiten",
+      "text": "Die Schüler wenden Formeln an und erkennen notwendige Hilfsgrößen. Sie benutzen Hilfsmittel wie Taschenrechner, Formelsammlung und Software sachgerecht und erkennen deren Stellenwert für das Problemlösen.\n\nSie verwenden die Problemlösestrategie des Zerlegens für weitere geometrische Objekte.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-8-entwickeln-eines-kritischen-vernunftgebrauchs",
+      "stufe": "hs-8",
+      "position": 2,
+      "titel": "Entwickeln eines kritischen Vernunftgebrauchs",
+      "text": "Die Schüler lernen auf der Grundlage von Berechnungen Alternativen abzuwägen und zwischen ihnen zu entscheiden.\n\nSie beurteilen unterschiedliche Lösungswege, wählen bewusst traditionelle und digitale Medien zur Informationsgewinnung und werten kritisch Informationen und Ergebnisse.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-8-entwickeln-des-verstaendigen-umgangs-mit-der-fachgebundenen-sprache-unter-bezug-und-abgrenzung-zur-alltaeglichen-sprache",
+      "stufe": "hs-8",
+      "position": 3,
+      "titel": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+      "text": "Die Schüler erfassen komplexere Aufgabentexte und übertragen den lösungsnotwendigen Inhalt in die mathematische Sprache und deren Symbolik.\n\nSie präsentieren zunehmend selbstständig Lösungspläne. Die Schüler grenzen den mathematischen Begriff Zins von seinem umgangssprachlichen Gebrauch ab.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-8-entwickeln-des-anschauungsvermoegens",
+      "stufe": "hs-8",
+      "position": 4,
+      "titel": "Entwickeln des Anschauungsvermögens",
+      "text": "Die Schüler erfassen Strukturen von Termen, Gleichungen und Formeln.\n\nSie wenden Schrägbildskizzen und maßstäbliche Zeichnungen für die Darstellung von Figuren und Körpern insbesondere bei praktischen Sachverhalten an.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-8-erwerben-von-kompetenzen-im-umgang-mit-ausgewaehlten-mathematischen-objekten",
+      "stufe": "hs-8",
+      "position": 5,
+      "titel": "Erwerben von Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+      "text": "Die Schüler wenden den Dreisatz auf Aufgaben der Zinsrechnung an und stellen Formeln um.\n\nSie stellen Kreise und gerade Kreis- und Hohlzylinder dar und führen Berechnungen durch.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-9-entwickeln-von-problemloesefaehigkeiten",
+      "stufe": "hs-9",
+      "position": 1,
+      "titel": "Entwickeln von Problemlösefähigkeiten",
+      "text": "Bei der Lösung von komplexeren Aufgabenstellungen wählen die Schüler entsprechende Verfahrensweisen aus, planen und realisieren Lösungswege, wobei sie auch auf heuristische Strategien zurückgreifen. Sie entwickeln Verständnis für inner- und außermathematische Sachverhalte aus ihrer unmittelbaren Erfahrungswelt und der Allgemeinkultur.\n\nDie Schüler nutzen die ihnen zur Verfügung stehenden Hilfsmittel wie Zeichengeräte, Taschenrechner, Formelsammlungen, Nachschlagewerke, Software und Internet sachgerecht und kompetent.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-9-entwickeln-eines-kritischen-vernunftgebrauchs",
+      "stufe": "hs-9",
+      "position": 2,
+      "titel": "Entwickeln eines kritischen Vernunftgebrauchs",
+      "text": "Die Schüler nutzen weitere mathematische Mittel um Alternativen abzuwägen und zwischen ihnen zu entscheiden. Sie sind in der Lage ihre Arbeitsprozesse zu reflektieren.\n\nDie Schüler führen Kalkulationen unter Berücksichtigung von Rahmenbedingungen durch und beurteilen deren Ergebnisse.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-9-entwickeln-des-verstaendigen-umgangs-mit-der-fachgebundenen-sprache-unter-bezug-und-abgrenzung-zur-alltaeglichen-sprache",
+      "stufe": "hs-9",
+      "position": 3,
+      "titel": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+      "text": "Die Schüler analysieren komplexere Aufgabenstellungen selbstständig und reflektieren deren Inhalt.\n\nSie diskutieren unterschiedliche Lösungsansätze und argumentieren auch unter Verwendung von Fachbegriffen. Die Schüler stellen mathematische Überlegungen zusammenhängend dar.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-9-entwickeln-des-anschauungsvermoegens",
+      "stufe": "hs-9",
+      "position": 4,
+      "titel": "Entwickeln des Anschauungsvermögens",
+      "text": "Die Schüler stellen funktionale Betrachtungen an und schließen aus grafischen Darstellungen auf reale Sachverhalte.\n\nBei der Darstellung und Berechnung von Pyramiden und Kreiskegeln entwickeln sie ihr Raumvorstellungsvermögen weiter.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-hs-9-erwerben-grundlegender-kompetenzen-im-umgang-mit-ausgewaehlten-mathematischen-objekten",
+      "stufe": "hs-9",
+      "position": 5,
+      "titel": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+      "text": "Die Schüler nutzen im rechtwinkligen Dreieck den Satz des Pythagoras sowie den Sinus als Streckenverhältnis. Sie erwerben Fähigkeiten im Umgang mit ausgewählten Funktionen.\n\nDie Schüler stellen Kreiskegel und Pyramiden dar, führen Berechnungen durch und übertragen diese Fähigkeiten auf zusammengesetzte Körper.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Hauptschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-8-entwickeln-von-problemloesefaehigkeiten",
+      "stufe": "rs-8",
+      "position": 1,
+      "titel": "Entwickeln von Problemlösefähigkeiten",
+      "text": "Die Schüler erfahren beim Lösen von Sachproblemen mit Hilfe von Gleichungen, Gleichungssystemen und Funktionen sowie bei der Simulation von Zufallsversuchen grundlegende Schritte des Modellierens:\n\n- Modell bilden\n- Operieren im mathematischen Modell\n- Interpretieren der mathematischen Lösung mit Bezug auf den Sachverhalt\n\nSie nutzen die Problemlösestrategien Skizzieren und Zeichnen sowie tabellarisches Darstellen beim Aufstellen von Formeln und Gleichungen zu Sachproblemen. Die Schüler wenden Formeln an und erkennen notwendige Hilfsgrößen. Sie benutzen Hilfsmittel wie Taschenrechner, Formelsammlung und Software sachgerecht und erkennen deren Stellenwert für das Problemlösen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-8-entwickeln-eines-kritischen-vernunftgebrauchs",
+      "stufe": "rs-8",
+      "position": 2,
+      "titel": "Entwickeln eines kritischen Vernunftgebrauchs",
+      "text": "Die Schüler bewerten verschiedene Darstellungen von Körpern.\n\nSie nutzen mit linearen Funktionen und Gleichungssystemen weitere mathematische Mittel um Alternativen abzuwägen und zwischen ihnen zu entscheiden.\n\nAm Beispiel des Thalessatzes gewinnen die Schüler Einsichten in logische Strukturen und in die Beweisführung.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-8-entwickeln-des-verstaendigen-umgangs-mit-der-fachgebundenen-sprache-unter-bezug-und-abgrenzung-zur-alltaeglichen-sprache",
+      "stufe": "rs-8",
+      "position": 3,
+      "titel": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+      "text": "Die Schüler verwenden Fachbegriffe wie Funktion, Ähnlichkeit, Ergebnis und Ereignis in Abgrenzung zur Umgangssprache für die Beschreibung von Realobjekten und Sachproblemen aus dem Alltag.\n\nSie nutzen die „wenn-dann“-Form zur Formulierung von Sätzen und Schlussfolgerungen.\n\nDie Schüler präsentieren zunehmend selbstständig Lösungspläne und stellen Lösungswege in nachvollziehbarer Form dar.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-8-entwickeln-des-anschauungsvermoegens",
+      "stufe": "rs-8",
+      "position": 4,
+      "titel": "Entwickeln des Anschauungsvermögens",
+      "text": "Die Schüler veranschaulichen lineare Wachstumsprozesse und Lösungsmengen linearer Gleichungssysteme im Koordinatensystem sowie mehrstufige Zufallsversuche mit Hilfe von Baumdiagrammen oder Tabellen.\n\nSie erfassen Strukturen von Termen, Gleichungen und Formeln.\n\nDie Schüler verwenden Schrägbildskizzen und maßstäbliche Zeichnungen für die Darstellung von Figuren und Körpern, insbesondere bei praktischen Sachverhalten.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-8-erwerben-grundlegender-kompetenzen-im-umgang-mit-ausgewaehlten-mathematischen-objekten",
+      "stufe": "rs-8",
+      "position": 5,
+      "titel": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+      "text": "Die Schüler können mit linearen Gleichungen, Gleichungssystemen und Funktionen umgehen und sie zum Lösen von Sachproblemen nutzen. Sie stellen Kreis, Kreisring, Kreiszylinder und Hohlzylinder dar und führen Berechnungen zu diesen Objekten aus. Die Schüler verwenden das Baumdiagramm und die Pfadregeln um Zufallsversuche zu untersuchen und auszuwerten.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-9-entwickeln-von-problemloesefaehigkeiten",
+      "stufe": "rs-9",
+      "position": 1,
+      "titel": "Entwickeln von Problemlösefähigkeiten",
+      "text": "Bei der Lösung von komplexeren Aufgabenstellungen wählen die Schüler entsprechende Verfahrensweisen aus, planen und realisieren Lösungswege, wobei sie auch auf heuristische Strategien zurückgreifen. Sie lernen das Prinzip der Fallunterscheidung kennen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-9-entwickeln-eines-kritischen-vernunftgebrauchs",
+      "stufe": "rs-9",
+      "position": 2,
+      "titel": "Entwickeln eines kritischen Vernunftgebrauchs",
+      "text": "Die Schüler entwickeln Fähigkeiten im Beurteilen von statistischen Veröffentlichungen und deren Darstellungsformen unter Nutzung von statistischen Kenngrößen, der Lage und der Streuung. Sie setzen sich kritisch mit dem Inhalt und den Strategien zum Erfassen von Daten auseinander.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-9-entwickeln-des-verstaendigen-umgangs-mit-der-fachgebundenen-sprache-unter-bezug-und-abgrenzung-zur-alltaeglichen-sprache",
+      "stufe": "rs-9",
+      "position": 3,
+      "titel": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+      "text": "Die Schüler stellen Abhängigkeiten in verbaler, tabellarischer, symbolischer und grafischer Form dar. Sie lernen die Bedeutung der Begriffe Minimum und Maximum kennen.\n\nBei der Präsentation eines Projektes tragen die Schüler ihre Vorgehensweise und Ergebnisse zusammenhängend vor.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-9-entwickeln-des-anschauungsvermoegens",
+      "stufe": "rs-9",
+      "position": 4,
+      "titel": "Entwickeln des Anschauungsvermögens",
+      "text": "Die Schüler sind in der Lage zu komplexeren Aufgabenstellungen mögliche Veranschaulichungsformen auszuwählen und anzuwenden.\n\nSie übertragen ihre Kenntnisse zum Darstellen von Körpern auf Pyramiden, Kreiskegel und zusammengesetzte Körper.\n\nDie Schüler erzeugen und analysieren Schaubilder und grafische Darstellungen, deuten deren Aussagekraft und lesen aus ihnen Merkmale wie Minimum, Maximum und Spannweite ab.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-9-erwerben-grundlegender-kompetenzen-im-umgang-mit-ausgewaehlten-mathematischen-objekten",
+      "stufe": "rs-9",
+      "position": 5,
+      "titel": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+      "text": "Die Schüler untersuchen quadratische Funktionen, lösen quadratische Gleichungen, erweitern ihre Kenntnisse über geometrische Objekte, kennen statistische Kenngrößen und interpretieren Statistiken und Erhebungen.\n\nSie nutzen im rechtwinkligen Dreieck trigonometrische Beziehungen und den Satz des Pythagoras bei der Bearbeitung vielfältiger sachbezogener Probleme.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-10-entwickeln-von-problemloesefaehigkeiten",
+      "stufe": "rs-10",
+      "position": 1,
+      "titel": "Entwickeln von Problemlösefähigkeiten",
+      "text": "Bei der Lösung von Problemen wählen die Schüler geeignete grafische und rechnerische Verfahren begründet aus. Sie planen auch unter Nutzung heuristischer Strategien Lösungswege und realisieren diese.\n\nDie Schüler nutzen selbstständig und kompetent die ihnen zur Verfügung stehenden Hilfsmittel bei der Problemerkennung, Problemlösung und Präsentation der Ergebnisse.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-10-entwickeln-eines-kritischen-vernunftgebrauchs",
+      "stufe": "rs-10",
+      "position": 2,
+      "titel": "Entwickeln eines kritischen Vernunftgebrauchs",
+      "text": "Die Schüler sind in der Lage ihren Bearbeitungsprozess kritisch zu reflektieren.\n\nSie wenden beim Lösen von komplexeren Anwendungsaufgaben die Erfahrungen aus ihrem Lebensumfeld zum Verknüpfen von mathematischen Inhalten an und prüfen mathematische Modelle auf deren Eignung.\n\nDie Schüler erkennen an Beispielen die Zweckmäßigkeit des Systematisierens und mathematischen Schlussfolgerns.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-10-entwickeln-des-verstaendigen-umgangs-mit-der-fachgebundenen-sprache-unter-bezug-und-abgrenzung-zur-alltaeglichen-sprache",
+      "stufe": "rs-10",
+      "position": 3,
+      "titel": "Entwickeln des verständigen Umgangs mit der fachgebundenen Sprache unter Bezug und Abgrenzung zur alltäglichen Sprache",
+      "text": "Die Schüler sind sicher in der Anwendung mathematischer Begriffe und können mit deren Hilfe Sachverhalte und Lösungswege präzise beschreiben.\n\nSie entwickeln in der Auseinandersetzung mit komplexeren mathematischen Aufgabenstellungen ihr Argumentationsvermögen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-10-entwickeln-des-anschauungsvermoegens",
+      "stufe": "rs-10",
+      "position": 4,
+      "titel": "Entwickeln des Anschauungsvermögens",
+      "text": "Die Schüler bedienen sich verschiedener Darstellungsformen von Funktionen, um Eigenschaften auch in Abhängigkeit von Parametern zu verdeutlichen, Vorgänge zu untersuchen und funktionale Betrachtungen durchzuführen.\n\nSie sind in der Lage zu komplexeren Aufgabenstellungen geeignete Formen der Veranschaulichung sicher auszuwählen und anzuwenden.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 (Realschulbildungsgang) nach."
+    },
+    {
+      "id": "ma-rs-10-erwerben-grundlegender-kompetenzen-im-umgang-mit-ausgewaehlten-mathematischen-objekten",
+      "stufe": "rs-10",
+      "position": 5,
+      "titel": "Erwerben grundlegender Kompetenzen im Umgang mit ausgewählten mathematischen Objekten",
+      "text": "Die Schüler erweitern ihre Kenntnisse über funktionale Zusammenhänge und Wachstumsprozesse und verwenden diese zur Lösung von Problemen.\n\nSie nutzen für trigonometrische Berechnungen als weitere Mittel den Sinus- und den Kosinussatz.\n\nDie Schüler beschreiben stochastische Vorgänge mit Hilfe von Zufallsgrößen und deren Erwartungswert.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 (Realschulbildungsgang) nach."
+    }
+  ],
+  "lernbereiche": [
+    {
+      "id": "ma-5-lb1",
+      "nummer": 1,
+      "stufe": "5",
+      "titel": "Natürliche Zahlen",
+      "ustd": 34,
+      "lernziele": [
+        {
+          "id": "ma-5-lb1-beherrschen-des-veranschaulichens-schaetzens-runden",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Veranschaulichens, Schätzens, Rundens, Vergleichens und Ordnens natürlicher Zahlen, auch großer Zahlen, am Zahlenstrahl",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-lb1-einblick-gewinnen-in-die-potenzschreibweise-insbeso",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Potenzschreibweise insbesondere die Schreibweise mit abgetrennten Zehnerpotenzen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-lb1-beherrschen-der-grundrechenarten-fuer-natuerliche-z",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Grundrechenarten für natürliche Zahlen",
+          "unterziele": [
+            {
+              "id": "ma-5-lb1-beherrschen-der-grundrechenarten-fuer-natuerliche-z-u1",
+              "titel": "mündliches, halbschriftliches, schriftliches Addieren, Subtrahieren, Multiplizieren"
+            },
+            {
+              "id": "ma-5-lb1-beherrschen-der-grundrechenarten-fuer-natuerliche-z-u2",
+              "titel": "Überschlag"
+            },
+            {
+              "id": "ma-5-lb1-beherrschen-der-grundrechenarten-fuer-natuerliche-z-u3",
+              "titel": "Verwenden von Rechenstrategien, Rechenvorteilen und Rechengesetzen einschließlich Vorrangregeln"
+            },
+            {
+              "id": "ma-5-lb1-beherrschen-der-grundrechenarten-fuer-natuerliche-z-u4",
+              "titel": "schriftliche Division durch einstelligen Divisor"
+            },
+            {
+              "id": "ma-5-lb1-beherrschen-der-grundrechenarten-fuer-natuerliche-z-u5",
+              "titel": "Formulieren von Aufgaben auch unter Nutzung von traditionellen und digitalen Medien"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-lb1-kennen-der-quadratzahl",
+          "operator": "Kennen",
+          "titel": "Kennen der Quadratzahl",
+          "unterziele": [
+            {
+              "id": "ma-5-lb1-kennen-der-quadratzahl-u1",
+              "titel": "Quadratwurzel als Umkehrung"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-lb1-bertragen-der-grundrechenarten-auf-das-inhaltliche",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Grundrechenarten auf das inhaltliche Lösen einfacher Gleichungen und Ungleichungen",
+          "unterziele": [
+            {
+              "id": "ma-5-lb1-bertragen-der-grundrechenarten-auf-das-inhaltliche-u1",
+              "titel": "systematisches Probieren, Benutzen der Umkehroperationen"
+            },
+            {
+              "id": "ma-5-lb1-bertragen-der-grundrechenarten-auf-das-inhaltliche-u2",
+              "titel": "Formulieren von Textgleichungen"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-lb1-kennen-der-teilbarkeit",
+          "operator": "Kennen",
+          "titel": "Kennen der Teilbarkeit",
+          "unterziele": [
+            {
+              "id": "ma-5-lb1-kennen-der-teilbarkeit-u1",
+              "titel": "Vielfache und Teiler"
+            },
+            {
+              "id": "ma-5-lb1-kennen-der-teilbarkeit-u2",
+              "titel": "Teilbarkeitsregeln für 3, 4 und 6"
+            },
+            {
+              "id": "ma-5-lb1-kennen-der-teilbarkeit-u3",
+              "titel": "Primzahlen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-5-lb2",
+      "nummer": 2,
+      "stufe": "5",
+      "titel": "Gemeine Brüche, Dezimalzahlen und Größen",
+      "ustd": 34,
+      "lernziele": [
+        {
+          "id": "ma-5-lb2-beherrschen-der-grundlagen-im-bereich-der-gemeinen",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Grundlagen im Bereich der gemeinen Brüche und Dezimalzahlen",
+          "unterziele": [
+            {
+              "id": "ma-5-lb2-beherrschen-der-grundlagen-im-bereich-der-gemeinen-u1",
+              "titel": "Erkennen und Darstellen"
+            },
+            {
+              "id": "ma-5-lb2-beherrschen-der-grundlagen-im-bereich-der-gemeinen-u2",
+              "titel": "Vergleichen und Ordnen"
+            },
+            {
+              "id": "ma-5-lb2-beherrschen-der-grundlagen-im-bereich-der-gemeinen-u3",
+              "titel": "Abschätzen von gemeinen Brüchen"
+            },
+            {
+              "id": "ma-5-lb2-beherrschen-der-grundlagen-im-bereich-der-gemeinen-u4",
+              "titel": "Runden von Dezimalzahlen"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-lb2-bertragen-des-rechnens-mit-natuerlichen-zahlen-auf",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Rechnens mit natürlichen Zahlen auf endliche Dezimalzahlen",
+          "unterziele": [
+            {
+              "id": "ma-5-lb2-bertragen-des-rechnens-mit-natuerlichen-zahlen-auf-u1",
+              "titel": "Addieren und Subtrahieren"
+            },
+            {
+              "id": "ma-5-lb2-bertragen-des-rechnens-mit-natuerlichen-zahlen-auf-u2",
+              "titel": "Vervielfachen mit einstelligen natürlichen Zahlen und Zehnerpotenzen"
+            },
+            {
+              "id": "ma-5-lb2-bertragen-des-rechnens-mit-natuerlichen-zahlen-auf-u3",
+              "titel": "Teilen durch einstellige natürliche Zahlen und Zehnerpotenzen"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-lb2-einblick-gewinnen-in-die-prozentschreibweise-fuer-d",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Prozentschreibweise für die Anteile",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-lb2-bertragen-des-rechnens-mit-dezimalzahlen-auf-das-lo",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Rechnens mit Dezimalzahlen auf das Lösen von Sachaufgaben in Verbindung mit den Größen Währung, Länge, Masse und Zeit",
+          "unterziele": [
+            {
+              "id": "ma-5-lb2-bertragen-des-rechnens-mit-dezimalzahlen-auf-das-lo-u1",
+              "titel": "Überschlag"
+            },
+            {
+              "id": "ma-5-lb2-bertragen-des-rechnens-mit-dezimalzahlen-auf-das-lo-u2",
+              "titel": "Größenangaben mit verschiedenen Schreibweisen"
+            },
+            {
+              "id": "ma-5-lb2-bertragen-des-rechnens-mit-dezimalzahlen-auf-das-lo-u3",
+              "titel": "Umrechnen von Einheiten"
+            },
+            {
+              "id": "ma-5-lb2-bertragen-des-rechnens-mit-dezimalzahlen-auf-das-lo-u4",
+              "titel": "Arbeiten mit den Vorsätzen Dezi, Zenti, Milli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-5-lb3",
+      "nummer": 3,
+      "stufe": "5",
+      "titel": "Geometrische Grundformen",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "ma-5-lb3-kennen-der-begriffe-koordinate-und-koordinatensyste",
+          "operator": "Kennen",
+          "titel": "Kennen der Begriffe Koordinate und Koordinatensystem",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-lb3-beherrschen-des-erzeugens-und-beschreibens-geometri",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Erzeugens und Beschreibens geometrischer Grundformen",
+          "unterziele": [
+            {
+              "id": "ma-5-lb3-beherrschen-des-erzeugens-und-beschreibens-geometri-u1",
+              "titel": "parallel zueinander"
+            },
+            {
+              "id": "ma-5-lb3-beherrschen-des-erzeugens-und-beschreibens-geometri-u2",
+              "titel": "senkrecht auf"
+            },
+            {
+              "id": "ma-5-lb3-beherrschen-des-erzeugens-und-beschreibens-geometri-u3",
+              "titel": "schneiden einander"
+            },
+            {
+              "id": "ma-5-lb3-beherrschen-des-erzeugens-und-beschreibens-geometri-u4",
+              "titel": "Messen und Zeichnen von Winkeln, Winkelarten"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-lb3-anwenden-der-eigenschaften-des-wuerfels-auf-das-ski",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Eigenschaften des Würfels auf das Skizzieren von Würfeln",
+          "unterziele": [
+            {
+              "id": "ma-5-lb3-anwenden-der-eigenschaften-des-wuerfels-auf-das-ski-u1",
+              "titel": "Zeichnen von Körpernetzen"
+            },
+            {
+              "id": "ma-5-lb3-anwenden-der-eigenschaften-des-wuerfels-auf-das-ski-u2",
+              "titel": "Zeichnen des Schrägbildes"
+            },
+            {
+              "id": "ma-5-lb3-anwenden-der-eigenschaften-des-wuerfels-auf-das-ski-u3",
+              "titel": "Herstellen eines Körpermodells"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-lb3-anwenden-des-berechnens-von-umfang-und-flaecheninha",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Berechnens von Umfang und Flächeninhalt auf Figuren, die in Rechtecke zerlegt werden können",
+          "unterziele": [
+            {
+              "id": "ma-5-lb3-anwenden-des-berechnens-von-umfang-und-flaecheninha-u1",
+              "titel": "Zerlegen, Ergänzen"
+            },
+            {
+              "id": "ma-5-lb3-anwenden-des-berechnens-von-umfang-und-flaecheninha-u2",
+              "titel": "Umfang als Summe von Seitenlängen"
+            },
+            {
+              "id": "ma-5-lb3-anwenden-des-berechnens-von-umfang-und-flaecheninha-u3",
+              "titel": "Flächeninhaltsformel für das Rechteck"
+            },
+            {
+              "id": "ma-5-lb3-anwenden-des-berechnens-von-umfang-und-flaecheninha-u4",
+              "titel": "Flächeninhaltseinheiten"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-lb3-bestimmen-von-messwerten-beispielsweise-mit-dynamis",
+          "operator": "Beherrschen",
+          "titel": "Bestimmen von Messwerten beispielsweise mit dynamischer Geometriesoftware, auch mit Lineal, Bandmaß usw.",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-lb3-anwenden-des-berechnens-von-flaecheninhalten-und-vo",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Berechnens von Flächeninhalten und Volumen für Würfel",
+          "unterziele": [
+            {
+              "id": "ma-5-lb3-anwenden-des-berechnens-von-flaecheninhalten-und-vo-u1",
+              "titel": "Zerlegen, Ergänzen"
+            },
+            {
+              "id": "ma-5-lb3-anwenden-des-berechnens-von-flaecheninhalten-und-vo-u2",
+              "titel": "Oberfläche als zusammengesetzte Fläche"
+            },
+            {
+              "id": "ma-5-lb3-anwenden-des-berechnens-von-flaecheninhalten-und-vo-u3",
+              "titel": "Volumenformel für den Würfel"
+            },
+            {
+              "id": "ma-5-lb3-anwenden-des-berechnens-von-flaecheninhalten-und-vo-u4",
+              "titel": "Volumeneinheiten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-5-lb4",
+      "nummer": 4,
+      "stufe": "5",
+      "titel": "Symmetrie und deckungsgleiche Figuren",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "ma-5-lb4-einblick-gewinnen-in-spiegelungen-und-verschiebunge",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Spiegelungen und Verschiebungen in Natur, Kunst und Technik",
+          "unterziele": [
+            {
+              "id": "ma-5-lb4-einblick-gewinnen-in-spiegelungen-und-verschiebunge-u1",
+              "titel": "Symmetrieachse"
+            },
+            {
+              "id": "ma-5-lb4-einblick-gewinnen-in-spiegelungen-und-verschiebunge-u2",
+              "titel": "Verschiebungsrichtung und Verschiebungsweite"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-lb4-bertragen-der-kenntnisse-auf-das-zeichnen-und-analy",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse auf das Zeichnen und Analysieren symmetrischer sowie zueinander deckungsgleicher Figuren",
+          "unterziele": [
+            {
+              "id": "ma-5-lb4-bertragen-der-kenntnisse-auf-das-zeichnen-und-analy-u1",
+              "titel": "Geradenspiegelung, Verschiebung"
+            },
+            {
+              "id": "ma-5-lb4-bertragen-der-kenntnisse-auf-das-zeichnen-und-analy-u2",
+              "titel": "Original, Bild"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-5-wb5",
+      "nummer": 5,
+      "stufe": "5",
+      "titel": "Wie die Menschen Zählen und Rechnen lernten",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-5-wb5-einblick-gewinnen-in-das-zaehlen-und-in-die-schreib",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Zählen und in die Schreibweise von Zahlen verschiedener Epochen und Kulturkreise",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-wb5-kennen-der-umwandlung-von-zahlzeichen-eines-zahlsys",
+          "operator": "Kennen",
+          "titel": "Kennen der Umwandlung von Zahlzeichen eines Zahlsystems ins Zehnersystem und umgekehrt",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-wb5-kennen-der-darstellung-von-natuerlichen-zahlen-und",
+          "operator": "Kennen",
+          "titel": "Kennen der Darstellung von natürlichen Zahlen und der Ausführung von Addition und Subtraktion mit Hilfe des Abakus oder nach dem Verfahren mit Rechenpfennigen und des Rechnens auf den Linien",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-wb5-einblick-gewinnen-in-die-gestaltung-einer-praesenta",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Gestaltung einer Präsentation",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-5-wb6",
+      "nummer": 6,
+      "stufe": "5",
+      "titel": "Meine neue Klasse",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-5-wb6-einblick-gewinnen-in-das-erfassen-und-darstellen-vo",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Erfassen und Darstellen von Daten",
+          "unterziele": [
+            {
+              "id": "ma-5-wb6-einblick-gewinnen-in-das-erfassen-und-darstellen-vo-u1",
+              "titel": "Befragung"
+            },
+            {
+              "id": "ma-5-wb6-einblick-gewinnen-in-das-erfassen-und-darstellen-vo-u2",
+              "titel": "Urliste, Tabelle, Säulendiagramm"
+            },
+            {
+              "id": "ma-5-wb6-einblick-gewinnen-in-das-erfassen-und-darstellen-vo-u3",
+              "titel": "absolute Häufigkeit"
+            },
+            {
+              "id": "ma-5-wb6-einblick-gewinnen-in-das-erfassen-und-darstellen-vo-u4",
+              "titel": "arithmetisches Mittel"
+            },
+            {
+              "id": "ma-5-wb6-einblick-gewinnen-in-das-erfassen-und-darstellen-vo-u5",
+              "titel": "Lesen von Statistiken"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-wb6-einblick-gewinnen-in-kombinatorische-zaehlstrategie",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in kombinatorische Zählstrategien zum Lösen einfacher kombinatorischer Aufgaben",
+          "unterziele": [
+            {
+              "id": "ma-5-wb6-einblick-gewinnen-in-kombinatorische-zaehlstrategie-u1",
+              "titel": "Probieren"
+            },
+            {
+              "id": "ma-5-wb6-einblick-gewinnen-in-kombinatorische-zaehlstrategie-u2",
+              "titel": "systematisches Auflisten und Abzählen"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-wb6-einblick-gewinnen-in-die-gestaltung-einer-praesenta",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Gestaltung einer Präsentation",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-5-wb7",
+      "nummer": 7,
+      "stufe": "5",
+      "titel": "Planen einer Klassenfahrt",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-5-wb7-kennen-des-vergleichens-verschiedener-angebote-bezu",
+          "operator": "Kennen",
+          "titel": "Kennen des Vergleichens verschiedener Angebote bezüglich Preis und Leistung",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-wb7-kennen-des-lesens-von-zeitplaenen",
+          "operator": "Kennen",
+          "titel": "Kennen des Lesens von Zeitplänen",
+          "unterziele": [
+            {
+              "id": "ma-5-wb7-kennen-des-lesens-von-zeitplaenen-u1",
+              "titel": "Erstellens von Fahrtrouten"
+            },
+            {
+              "id": "ma-5-wb7-kennen-des-lesens-von-zeitplaenen-u2",
+              "titel": "Berechnens von Fahrtkosten"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-wb7-kennen-der-verschiedenen-moeglichkeiten-zur-bezahlu",
+          "operator": "Kennen",
+          "titel": "Kennen der verschiedenen Möglichkeiten zur Bezahlung der Fahrt",
+          "unterziele": [
+            {
+              "id": "ma-5-wb7-kennen-der-verschiedenen-moeglichkeiten-zur-bezahlu-u1",
+              "titel": "Einzahlungsbelege, Raten- und Barzahlung"
+            }
+          ]
+        },
+        {
+          "id": "ma-5-wb7-einblick-gewinnen-in-das-planen-von-unternehmungen",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Planen von Unternehmungen und deren Kosten",
+          "unterziele": []
+        },
+        {
+          "id": "ma-5-wb7-einblick-gewinnen-in-die-gestaltung-einer-praesenta",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Gestaltung einer Präsentation",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-6-lb1",
+      "nummer": 1,
+      "stufe": "6",
+      "titel": "Gebrochene Zahlen",
+      "ustd": 35,
+      "lernziele": [
+        {
+          "id": "ma-6-lb1-einblick-gewinnen-in-die-notwendigkeit-einer-zahlen",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Notwendigkeit einer Zahlenbereichserweiterung",
+          "unterziele": [
+            {
+              "id": "ma-6-lb1-einblick-gewinnen-in-die-notwendigkeit-einer-zahlen-u1",
+              "titel": "Mengenbegriff"
+            },
+            {
+              "id": "ma-6-lb1-einblick-gewinnen-in-die-notwendigkeit-einer-zahlen-u2",
+              "titel": "Teilmenge"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb1-beherrschen-des-veranschaulichens-am-zahlenstrahl",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Veranschaulichens am Zahlenstrahl",
+          "unterziele": [
+            {
+              "id": "ma-6-lb1-beherrschen-des-veranschaulichens-am-zahlenstrahl-u1",
+              "titel": "Erweiterns und Kürzens"
+            },
+            {
+              "id": "ma-6-lb1-beherrschen-des-veranschaulichens-am-zahlenstrahl-u2",
+              "titel": "Umwandelns gemeiner Brüche in Dezimalzahlen und umgekehrt"
+            },
+            {
+              "id": "ma-6-lb1-beherrschen-des-veranschaulichens-am-zahlenstrahl-u3",
+              "titel": "Vergleichens und Ordnens"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb1-beherrschen-der-grundrechenarten-fuer-gebrochene-za",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Grundrechenarten für gebrochene Zahlen",
+          "unterziele": [
+            {
+              "id": "ma-6-lb1-beherrschen-der-grundrechenarten-fuer-gebrochene-za-u1",
+              "titel": "Addieren und Subtrahieren"
+            },
+            {
+              "id": "ma-6-lb1-beherrschen-der-grundrechenarten-fuer-gebrochene-za-u2",
+              "titel": "Multiplizieren und Dividieren"
+            },
+            {
+              "id": "ma-6-lb1-beherrschen-der-grundrechenarten-fuer-gebrochene-za-u3",
+              "titel": "Verwendung von Rechenstrategien, Rechenvorteilen und Rechengesetzen einschließlich der Vorrangregeln"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb1-bertragen-des-rechnens-mit-gebrochenen-zahlen-auf-d",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Rechnens mit gebrochenen Zahlen auf das Lösen von Sachaufgaben und das inhaltliche Lösen von Gleichungen und Ungleichungen",
+          "unterziele": [
+            {
+              "id": "ma-6-lb1-bertragen-des-rechnens-mit-gebrochenen-zahlen-auf-d-u1",
+              "titel": "Überschlagen, Abschätzen und Runden"
+            },
+            {
+              "id": "ma-6-lb1-bertragen-des-rechnens-mit-gebrochenen-zahlen-auf-d-u2",
+              "titel": "arithmetisches Mittel"
+            },
+            {
+              "id": "ma-6-lb1-bertragen-des-rechnens-mit-gebrochenen-zahlen-auf-d-u3",
+              "titel": "Verhältnisgleichungen"
+            },
+            {
+              "id": "ma-6-lb1-bertragen-des-rechnens-mit-gebrochenen-zahlen-auf-d-u4",
+              "titel": "Formulieren von Aufgaben auch unter Nutzung von traditionellen und digitalen Medien"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-6-lb2",
+      "nummer": 2,
+      "stufe": "6",
+      "titel": "Zuordnungen in der Umwelt",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "ma-6-lb2-kennen-von-zuordnungen-aus-der-erfahrungswelt",
+          "operator": "Kennen",
+          "titel": "Kennen von Zuordnungen aus der Erfahrungswelt",
+          "unterziele": [
+            {
+              "id": "ma-6-lb2-kennen-von-zuordnungen-aus-der-erfahrungswelt-u1",
+              "titel": "eindeutige, eineindeutige und mehrdeutige Zuordnungen"
+            },
+            {
+              "id": "ma-6-lb2-kennen-von-zuordnungen-aus-der-erfahrungswelt-u2",
+              "titel": "direkt proportionale, indirekt proportionale und nicht proportionale Zuordnungen"
+            },
+            {
+              "id": "ma-6-lb2-kennen-von-zuordnungen-aus-der-erfahrungswelt-u3",
+              "titel": "Darstellung in Wortform, Tabellenform, im Koordinatensystem, mit Pfeildarstellung und Gleichung"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb2-beherrschen-des-dreisatzes-fuer-direkte-und-indirek",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Dreisatzes für direkte und indirekte Proportionalitäten",
+          "unterziele": []
+        },
+        {
+          "id": "ma-6-lb2-anwenden-der-kenntnisse-ueber-direkte-und-indirekte",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über direkte und indirekte Proportionalitäten beim Lösen von Sachaufgaben",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-6-lb3",
+      "nummer": 3,
+      "stufe": "6",
+      "titel": "Geometrie in der Ebene",
+      "ustd": 30,
+      "lernziele": [
+        {
+          "id": "ma-6-lb3-einblick-gewinnen-in-das-aufstellen-von-vermutungen",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Aufstellen von Vermutungen und das präformale Beweisen beim Untersuchen von Winkelbeziehungen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-6-lb3-kennen-von-nebenwinkelsatz-und-scheitelwinkelsatz",
+          "operator": "Kennen",
+          "titel": "Kennen von Nebenwinkelsatz und Scheitelwinkelsatz",
+          "unterziele": [
+            {
+              "id": "ma-6-lb3-kennen-von-nebenwinkelsatz-und-scheitelwinkelsatz-u1",
+              "titel": "Stufenwinkelsatz und Wechselwinkelsatz an geschnittenen Parallelen"
+            },
+            {
+              "id": "ma-6-lb3-kennen-von-nebenwinkelsatz-und-scheitelwinkelsatz-u2",
+              "titel": "Innenwinkelsatz für Dreiecke"
+            },
+            {
+              "id": "ma-6-lb3-kennen-von-nebenwinkelsatz-und-scheitelwinkelsatz-u3",
+              "titel": "Einteilung der Dreiecke nach Seiten und Winkeln"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb3-kennen-der-kongruenzsaetze-der-seiten-winkel-relati",
+          "operator": "Kennen",
+          "titel": "Kennen der Kongruenzsätze, der Seiten-Winkel-Relation, der Dreiecksungleichung und ihrer Bedeutung für die Existenz und Eindeutigkeit von Lösungen bei Dreieckskonstruktionsaufgaben",
+          "unterziele": []
+        },
+        {
+          "id": "ma-6-lb3-bertragen-der-flaecheninhaltsberechnung-durch-zerle",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Flächeninhaltsberechnung durch Zerlegen bzw. durch Ergänzen einer Figur in berechenbare Flächen auf Dreiecke",
+          "unterziele": [
+            {
+              "id": "ma-6-lb3-bertragen-der-flaecheninhaltsberechnung-durch-zerle-u1",
+              "titel": "Parallelogramme"
+            },
+            {
+              "id": "ma-6-lb3-bertragen-der-flaecheninhaltsberechnung-durch-zerle-u2",
+              "titel": "Drachenvierecke"
+            },
+            {
+              "id": "ma-6-lb3-bertragen-der-flaecheninhaltsberechnung-durch-zerle-u3",
+              "titel": "Trapeze"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb3-beherrschen-der-umfangsberechnung",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Umfangsberechnung",
+          "unterziele": []
+        },
+        {
+          "id": "ma-6-lb3-einblick-gewinnen-in-schritte-des-problemloesens",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Schritte des Problemlösens",
+          "unterziele": [
+            {
+              "id": "ma-6-lb3-einblick-gewinnen-in-schritte-des-problemloesens-u1",
+              "titel": "Suche nach relevanten Informationen und Zusammenhängen"
+            },
+            {
+              "id": "ma-6-lb3-einblick-gewinnen-in-schritte-des-problemloesens-u2",
+              "titel": "Anfertigen von Skizzen"
+            },
+            {
+              "id": "ma-6-lb3-einblick-gewinnen-in-schritte-des-problemloesens-u3",
+              "titel": "Einführen von Variablen"
+            },
+            {
+              "id": "ma-6-lb3-einblick-gewinnen-in-schritte-des-problemloesens-u4",
+              "titel": "Zerlegen in Teilprobleme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-6-lb4",
+      "nummer": 4,
+      "stufe": "6",
+      "titel": "Geometrische Körper",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "ma-6-lb4-anwenden-der-kenntnisse-ueber-geometrische-grundfor",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über geometrische Grundformen sowie über Lagebeziehungen auf das Beschreiben von realen Objekten",
+          "unterziele": []
+        },
+        {
+          "id": "ma-6-lb4-kennen-von-verfahren-des-darstellens-von-quadern-au",
+          "operator": "Kennen",
+          "titel": "Kennen von Verfahren des Darstellens von Quadern, aus Quadern zusammengesetzter Körper und gerader Prismen",
+          "unterziele": [
+            {
+              "id": "ma-6-lb4-kennen-von-verfahren-des-darstellens-von-quadern-au-u1",
+              "titel": "Grundriss und verschiedene Seitenansichten"
+            },
+            {
+              "id": "ma-6-lb4-kennen-von-verfahren-des-darstellens-von-quadern-au-u2",
+              "titel": "Schrägbild"
+            },
+            {
+              "id": "ma-6-lb4-kennen-von-verfahren-des-darstellens-von-quadern-au-u3",
+              "titel": "Körpernetz"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb4-bertragen-des-berechnens-von-flaecheninhalten-und-v",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Berechnens von Flächeninhalten und Volumen auf aus Quadern zusammengesetzte Körper",
+          "unterziele": [
+            {
+              "id": "ma-6-lb4-bertragen-des-berechnens-von-flaecheninhalten-und-v-u1",
+              "titel": "Ausfüllen, Zerlegen, Ergänzen"
+            },
+            {
+              "id": "ma-6-lb4-bertragen-des-berechnens-von-flaecheninhalten-und-v-u2",
+              "titel": "Oberfläche als zusammengesetzte Fläche"
+            },
+            {
+              "id": "ma-6-lb4-bertragen-des-berechnens-von-flaecheninhalten-und-v-u3",
+              "titel": "Gewinnen von Größenvorstellungen anhand von Realobjekten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-6-lb5",
+      "nummer": 5,
+      "stufe": "6",
+      "titel": "Mathematik im Alltag",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "ma-6-lb5-anwenden-der-problemloesestrategien-auf-vielfaeltig",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Problemlösestrategien auf vielfältige Sachverhalte",
+          "unterziele": [
+            {
+              "id": "ma-6-lb5-anwenden-der-problemloesestrategien-auf-vielfaeltig-u1",
+              "titel": "systematisches Probieren"
+            },
+            {
+              "id": "ma-6-lb5-anwenden-der-problemloesestrategien-auf-vielfaeltig-u2",
+              "titel": "Zurückführen auf Bekanntes"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb5-einblick-gewinnen-in-die-durchfuehrung-von-zufallsv",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Durchführung von Zufallsversuchen",
+          "unterziele": [
+            {
+              "id": "ma-6-lb5-einblick-gewinnen-in-die-durchfuehrung-von-zufallsv-u1",
+              "titel": "Ergebnis eines Zufallsversuches"
+            },
+            {
+              "id": "ma-6-lb5-einblick-gewinnen-in-die-durchfuehrung-von-zufallsv-u2",
+              "titel": "absolute und relative Häufigkeit"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb5-bertragen-der-kenntnisse-von-zuordnungen-und-geomet",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse von Zuordnungen und geometrischen Objekten auf vielfältige Zusammenhänge",
+          "unterziele": [
+            {
+              "id": "ma-6-lb5-bertragen-der-kenntnisse-von-zuordnungen-und-geomet-u1",
+              "titel": "„wenn-dann“-Formulierung"
+            },
+            {
+              "id": "ma-6-lb5-bertragen-der-kenntnisse-von-zuordnungen-und-geomet-u2",
+              "titel": "„je-desto“-Formulierung"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-lb5-kennen-des-anfertigens-einer-praesentation-zu-geome",
+          "operator": "Kennen",
+          "titel": "Kennen des Anfertigens einer Präsentation zu geometrischen Figuren und Körpern in der Umwelt",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-6-wb6",
+      "nummer": 6,
+      "stufe": "6",
+      "titel": "Dynamisieren geometrischer Objekte",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-6-wb6-kennen-des-erzeugens-geometrischer-objekte-mit-dyna",
+          "operator": "Kennen",
+          "titel": "Kennen des Erzeugens geometrischer Objekte mit dynamischer Geometriesoftware",
+          "unterziele": [
+            {
+              "id": "ma-6-wb6-kennen-des-erzeugens-geometrischer-objekte-mit-dyna-u1",
+              "titel": "von Mustern und Ornamenten"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-wb6-einblick-gewinnen-in-das-dynamisieren-geometrischer",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Dynamisieren geometrischer Objekte",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-6-wb7",
+      "nummer": 7,
+      "stufe": "6",
+      "titel": "Mathematische Spiele",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-6-wb7-kennen-verschiedener-spiele-welche-die-ausbildung-d",
+          "operator": "Kennen",
+          "titel": "Kennen verschiedener Spiele, welche die Ausbildung der Problemlösefähigkeit, des Raumanschauungsvermögens oder des stochastischen Denkens unterstützen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-6-wb7-gestalten-eines-spieles",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Spieles",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-6-wb8",
+      "nummer": 8,
+      "stufe": "6",
+      "titel": "Erfassen und Auswerten von Daten",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-6-wb8-kennen-der-moeglichkeiten-zur-gewinnung-von-daten-d",
+          "operator": "Kennen",
+          "titel": "Kennen der Möglichkeiten zur Gewinnung von Daten durch Messen, Zählen",
+          "unterziele": [
+            {
+              "id": "ma-6-wb8-kennen-der-moeglichkeiten-zur-gewinnung-von-daten-d-u1",
+              "titel": "Befragen"
+            },
+            {
+              "id": "ma-6-wb8-kennen-der-moeglichkeiten-zur-gewinnung-von-daten-d-u2",
+              "titel": "Nutzung von traditionellen und digitalen Medien"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-wb8-anwenden-der-kenntnisse-ueber-berechnung-und-bedeut",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Berechnung und Bedeutung des arithmetischen Mittels auf die Auswertung von Daten",
+          "unterziele": []
+        },
+        {
+          "id": "ma-6-wb8-anwenden-der-kenntnisse-ueber-diagramme-auf-das-dar",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Diagramme auf das Darstellen von Daten",
+          "unterziele": []
+        },
+        {
+          "id": "ma-6-wb8-einblick-gewinnen-in-die-bestimmung-und-bedeutung-d",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Bestimmung und Bedeutung des Modalwertes",
+          "unterziele": [
+            {
+              "id": "ma-6-wb8-einblick-gewinnen-in-die-bestimmung-und-bedeutung-d-u1",
+              "titel": "von Maximum und Minimum"
+            }
+          ]
+        },
+        {
+          "id": "ma-6-wb8-kennen-der-gestaltung-einer-praesentation",
+          "operator": "Kennen",
+          "titel": "Kennen der Gestaltung einer Präsentation",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-7-lb1",
+      "nummer": 1,
+      "stufe": "hs-7",
+      "titel": "Zusammengesetzte Flächen und Körper",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "ma-hs-7-lb1-anwenden-der-kenntnisse-ueber-bekannte-ebene-fig",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über bekannte ebene Figuren und Körper sowie natürliche und gebrochene Zahlen auf das Zeichnen von Netzen, verschiedenen Seitenansichten und Schrägbildern",
+          "unterziele": [
+            {
+              "id": "ma-hs-7-lb1-anwenden-der-kenntnisse-ueber-bekannte-ebene-fig-u1",
+              "titel": "Herstellen von Modellen"
+            },
+            {
+              "id": "ma-hs-7-lb1-anwenden-der-kenntnisse-ueber-bekannte-ebene-fig-u2",
+              "titel": "Berechnen von Flächeninhalten und Volumen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-7-lb2",
+      "nummer": 2,
+      "stufe": "hs-7",
+      "titel": "Anteile und Prozente",
+      "ustd": 32,
+      "lernziele": [
+        {
+          "id": "ma-hs-7-lb2-anwenden-von-gemeinen-bruechen-dezimalzahlen-und",
+          "operator": "Anwenden",
+          "titel": "Anwenden von gemeinen Brüchen, Dezimalzahlen und Prozenten zur Angabe von Anteilen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb2-beherrschen-des-vergleichens-von-anteilen",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Vergleichens von Anteilen",
+          "unterziele": [
+            {
+              "id": "ma-hs-7-lb2-beherrschen-des-vergleichens-von-anteilen-u1",
+              "titel": "grafischen Darstellens von Anteilen auch im Kreisdiagramm"
+            },
+            {
+              "id": "ma-hs-7-lb2-beherrschen-des-vergleichens-von-anteilen-u2",
+              "titel": "Ermittelns von Anteilen aus grafischen Darstellungen"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-7-lb2-kennen-der-begriffe-prozent-prozentwert-prozents",
+          "operator": "Kennen",
+          "titel": "Kennen der Begriffe Prozent, Prozentwert, Prozentsatz und Grundwert",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb2-bertragen-der-bequemen-prozentsaetze-auf-das-inh",
+          "operator": "Übertragen",
+          "titel": "Übertragen der bequemen Prozentsätze auf das inhaltliche Lösen von Grundaufgaben der Prozentrechnung",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb2-anwenden-des-dreisatzes-beim-loesen-von-aufgaben",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Dreisatzes beim Lösen von Aufgaben mit vielfältigen Bezügen zur Umwelt",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb2-einblick-gewinnen-in-die-anwendung-der-tabellenk",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Anwendung der Tabellenkalkulation",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb2-beherrschen-des-durchfuehrens-und-auswertens-von",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Durchführens und Auswertens von Zufallsversuchen",
+          "unterziele": [
+            {
+              "id": "ma-hs-7-lb2-beherrschen-des-durchfuehrens-und-auswertens-von-u1",
+              "titel": "Urliste, Strichliste, absolute und relative Häufigkeit"
+            },
+            {
+              "id": "ma-hs-7-lb2-beherrschen-des-durchfuehrens-und-auswertens-von-u2",
+              "titel": "gleichwahrscheinliche Ergebnisse"
+            },
+            {
+              "id": "ma-hs-7-lb2-beherrschen-des-durchfuehrens-und-auswertens-von-u3",
+              "titel": "nicht gleichwahrscheinliche Ergebnisse, bei denen ein Stabilwerden von relativen Häufigkeiten erkennbar ist"
+            },
+            {
+              "id": "ma-hs-7-lb2-beherrschen-des-durchfuehrens-und-auswertens-von-u4",
+              "titel": "Abschätzen der Chancen einzelner Versuchsausgänge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-7-lb3",
+      "nummer": 3,
+      "stufe": "hs-7",
+      "titel": "Rationale Zahlen",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "ma-hs-7-lb3-einblick-gewinnen-in-die-notwendigkeit-einer-zah",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Notwendigkeit einer Zahlenbereichserweiterung",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb3-beherrschen-des-veranschaulichens-auf-der-zahlen",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Veranschaulichens auf der Zahlengeraden",
+          "unterziele": [
+            {
+              "id": "ma-hs-7-lb3-beherrschen-des-veranschaulichens-auf-der-zahlen-u1",
+              "titel": "Vergleichens und Ordnens"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-7-lb3-beherrschen-des-addierens-subtrahierens-vervielf",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Addierens, Subtrahierens, Vervielfachens mit einer natürlichen Zahl sowie des Teilens durch eine natürliche Zahl",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb3-anwenden-der-kenntnisse-auf-das-berechnen-von-te",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse auf das Berechnen von Termwerten",
+          "unterziele": [
+            {
+              "id": "ma-hs-7-lb3-anwenden-der-kenntnisse-auf-das-berechnen-von-te-u1",
+              "titel": "inhaltliche Lösen einfacher Gleichungen und Zahlenrätsel"
+            },
+            {
+              "id": "ma-hs-7-lb3-anwenden-der-kenntnisse-auf-das-berechnen-von-te-u2",
+              "titel": "Eintragen und Ablesen von Punktkoordinaten im Koordinatensystem"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-7-lb3-einblick-gewinnen-in-die-problemloesestrategie-g",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Problemlösestrategie Gleichung aufstellen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-7-lb4",
+      "nummer": 4,
+      "stufe": "hs-7",
+      "titel": "Vielecke und Prismen",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-hs-7-lb4-bertragen-geometrischer-begriffe-auf-das-beschre",
+          "operator": "Übertragen",
+          "titel": "Übertragen geometrischer Begriffe auf das Beschreiben von Realobjekten",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb4-beherrschen-des-konstruierens-von-dreiecken-para",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Konstruierens von Dreiecken, Parallelogrammen und Drachenvierecken",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb4-beherrschen-der-flaecheninhalts-und-umfangsberec",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Flächeninhalts- und Umfangsberechnung von Dreiecken und Vierecken mit Hilfe von Formeln",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb4-beherrschen-des-berechnens-von-flaecheninhalten",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Berechnens von Flächeninhalten für Vielecke mit Hilfe des Zerlegens",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-lb4-anwenden-der-kenntnisse-ueber-prismen-auf-das-ze",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Prismen auf das Zeichnen von Körpernetzen, Schrägbildern und verschiedenen Seitenansichten",
+          "unterziele": [
+            {
+              "id": "ma-hs-7-lb4-anwenden-der-kenntnisse-ueber-prismen-auf-das-ze-u1",
+              "titel": "Berechnen von Grund-, Mantel- und Oberflächeninhalten, Volumen und Massen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-7-wb5",
+      "nummer": 5,
+      "stufe": "hs-7",
+      "titel": "Bandornamente und Parkettierungen",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-hs-7-wb5-kennen-von-bandornamenten-und-parkettierungen-al",
+          "operator": "Kennen",
+          "titel": "Kennen von Bandornamenten und Parkettierungen als Gestaltungsmittel",
+          "unterziele": [
+            {
+              "id": "ma-hs-7-wb5-kennen-von-bandornamenten-und-parkettierungen-al-u1",
+              "titel": "der Parkettierung als lückenlose Auslegung einer Ebene mit unterschiedlichen bzw. zueinander deckungsgleichen Figuren"
+            },
+            {
+              "id": "ma-hs-7-wb5-kennen-von-bandornamenten-und-parkettierungen-al-u2",
+              "titel": "des Anfertigens eines Bandornamentes nach historischem Vorbild oder einer Parkettierung mit bildhaften Motiven"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-7-wb6",
+      "nummer": 6,
+      "stufe": "hs-7",
+      "titel": "Optische Täuschungen",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-hs-7-wb6-kennen-der-mittel-zum-schaffen-raeumlicher-illus",
+          "operator": "Kennen",
+          "titel": "Kennen der Mittel zum Schaffen räumlicher Illusionen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-wb6-einblick-gewinnen-in-darstellungen-scheinbar-rea",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Darstellungen scheinbar realer Objekte als optische Täuschungen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-7-wb6-kennen-der-gestaltung-einer-optischen-taeuschung",
+          "operator": "Kennen",
+          "titel": "Kennen der Gestaltung einer optischen Täuschung",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-7-wb7",
+      "nummer": 7,
+      "stufe": "hs-7",
+      "titel": "Unterhaltungsmathematik",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-hs-7-wb7-anwenden-mathematischer-kenntnisse-auf-probleme",
+          "operator": "Anwenden",
+          "titel": "Anwenden mathematischer Kenntnisse auf Probleme der Unterhaltungsmathematik",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-8-lb1",
+      "nummer": 1,
+      "stufe": "hs-8",
+      "titel": "Wirtschaftliches Rechnen",
+      "ustd": 24,
+      "lernziele": [
+        {
+          "id": "ma-hs-8-lb1-bertragen-der-prozentrechnung-auf-die-zinsrechnu",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Prozentrechnung auf die Zinsrechnung und auf wirtschaftliche Probleme",
+          "unterziele": [
+            {
+              "id": "ma-hs-8-lb1-bertragen-der-prozentrechnung-auf-die-zinsrechnu-u1",
+              "titel": "Kapital, Zinssatz, Jahreszins"
+            },
+            {
+              "id": "ma-hs-8-lb1-bertragen-der-prozentrechnung-auf-die-zinsrechnu-u2",
+              "titel": "Preiserhöhung, Preissenkung"
+            },
+            {
+              "id": "ma-hs-8-lb1-bertragen-der-prozentrechnung-auf-die-zinsrechnu-u3",
+              "titel": "Skonto, Rabatt"
+            },
+            {
+              "id": "ma-hs-8-lb1-bertragen-der-prozentrechnung-auf-die-zinsrechnu-u4",
+              "titel": "Mehrwertsteuer"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-8-lb1-anwenden-des-erstellens-und-deutens-von-diagramm",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Erstellens und Deutens von Diagrammen",
+          "unterziele": [
+            {
+              "id": "ma-hs-8-lb1-anwenden-des-erstellens-und-deutens-von-diagramm-u1",
+              "titel": "Säulen-, Linien-, Kreisdiagramm sowie Schaubilder"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-8-lb1-beurteilen-von-sparformen-kredit-und-ratenzahlun",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Sparformen, Kredit- und Ratenzahlungsplänen, auch unter Nutzung von Software",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-8-lb2",
+      "nummer": 2,
+      "stufe": "hs-8",
+      "titel": "Formeln und Gleichungen",
+      "ustd": 16,
+      "lernziele": [
+        {
+          "id": "ma-hs-8-lb2-kennen-des-umgangs-mit-formeln",
+          "operator": "Kennen",
+          "titel": "Kennen des Umgangs mit Formeln",
+          "unterziele": [
+            {
+              "id": "ma-hs-8-lb2-kennen-des-umgangs-mit-formeln-u1",
+              "titel": "Erkennen der Struktur"
+            },
+            {
+              "id": "ma-hs-8-lb2-kennen-des-umgangs-mit-formeln-u2",
+              "titel": "Umstellen"
+            },
+            {
+              "id": "ma-hs-8-lb2-kennen-des-umgangs-mit-formeln-u3",
+              "titel": "Berechnen von Werten"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-8-lb2-beherrschen-des-umgangs-mit-der-formelsammlung",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Umgangs mit der Formelsammlung",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-8-lb2-kennen-der-problemloesestrategie-gleichungen-auf",
+          "operator": "Kennen",
+          "titel": "Kennen der Problemlösestrategie Gleichungen aufstellen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-8-lb3",
+      "nummer": 3,
+      "stufe": "hs-8",
+      "titel": "Vom Vieleck zum Kreis",
+      "ustd": 16,
+      "lernziele": [
+        {
+          "id": "ma-hs-8-lb3-einblick-gewinnen-in-die-gestaltung-regelmaessig",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Gestaltung regelmäßiger Kreisornamente",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-8-lb3-kennen-von-eigenschaften-regelmaessiger-vielecke",
+          "operator": "Kennen",
+          "titel": "Kennen von Eigenschaften regelmäßiger Vielecke",
+          "unterziele": [
+            {
+              "id": "ma-hs-8-lb3-kennen-von-eigenschaften-regelmaessiger-vielecke-u1",
+              "titel": "Achsen- und Drehsymmetrien"
+            },
+            {
+              "id": "ma-hs-8-lb3-kennen-von-eigenschaften-regelmaessiger-vielecke-u2",
+              "titel": "Umkreis"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-8-lb3-beherrschen-des-konstruierens-regelmaessiger-vie",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Konstruierens regelmäßiger Vielecke",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-8-lb3-beherrschen-der-flaecheninhalts-und-umfangsberec",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Flächeninhalts- und Umfangsberechnung am Kreis",
+          "unterziele": [
+            {
+              "id": "ma-hs-8-lb3-beherrschen-der-flaecheninhalts-und-umfangsberec-u1",
+              "titel": "Kreiszahl"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-8-lb4",
+      "nummer": 4,
+      "stufe": "hs-8",
+      "titel": "Kreiszylinder und Hohlzylinder",
+      "ustd": 16,
+      "lernziele": [
+        {
+          "id": "ma-hs-8-lb4-bertragen-des-zeichnens-von-netzen-und-verschied",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Zeichnens von Netzen und verschiedenen Ansichten sowie des Skizzierens von Schrägbildern auf Kreiszylinder",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-8-lb4-bertragen-der-begriffe-grund-mantel-und-oberflae",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Begriffe Grund-, Mantel- und Oberfläche vom Prisma auf den Kreiszylinder",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-8-lb4-anwenden-des-berechnens-von-grund-mantel-und-obe",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Berechnens von Grund-, Mantel- und Oberflächeninhalten von Kreiszylindern sowie der Volumen- und Masseberechnung von Kreis- und Hohlzylindern auf vielfältige Sachverhalte unter Nutzung traditioneller und digitaler Medien",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-8-lb5",
+      "nummer": 5,
+      "stufe": "hs-8",
+      "titel": "Mathematik im Alltag",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-hs-8-lb5-bertragen-des-rechnens-mit-rationalen-zahlen-der",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Rechnens mit rationalen Zahlen, der Prozent- und Zinsrechnung sowie der Berechnung von Flächeninhalten und Volumen, auch unter Verwendung der Tabellenkalkulation auf das Führen eines Haushaltsbuches",
+          "unterziele": [
+            {
+              "id": "ma-hs-8-lb5-bertragen-des-rechnens-mit-rationalen-zahlen-der-u1",
+              "titel": "Lesen und Prüfen von Rechnungen"
+            },
+            {
+              "id": "ma-hs-8-lb5-bertragen-des-rechnens-mit-rationalen-zahlen-der-u2",
+              "titel": "Berechnen von Wohnkosten"
+            },
+            {
+              "id": "ma-hs-8-lb5-bertragen-des-rechnens-mit-rationalen-zahlen-der-u3",
+              "titel": "Berechnen von Baukosten"
+            },
+            {
+              "id": "ma-hs-8-lb5-bertragen-des-rechnens-mit-rationalen-zahlen-der-u4",
+              "titel": "Vergleichen von Angeboten"
+            },
+            {
+              "id": "ma-hs-8-lb5-bertragen-des-rechnens-mit-rationalen-zahlen-der-u5",
+              "titel": "Berechnen unterschiedlicher Verzinsungsmöglichkeiten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-8-wb6",
+      "nummer": 6,
+      "stufe": "hs-8",
+      "titel": "Das Fahrrad",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-hs-8-wb6-beurteilen-ausgewaehlter-kenndaten-von-fahrraede",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen ausgewählter Kenndaten von Fahrrädern",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-8-wb6-kennen-des-berechnens-von-wegstrecken-und-geschw",
+          "operator": "Kennen",
+          "titel": "Kennen des Berechnens von Wegstrecken und Geschwindigkeiten unter Verwendung von Übersetzungsverhältnissen, Radumfang, Trittfrequenz",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-8-wb7",
+      "nummer": 7,
+      "stufe": "hs-8",
+      "titel": "Achtung Schuldenfalle",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-hs-8-wb7-anwenden-der-kenntnisse-ueber-zinsrechnung-auf-p",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Zinsrechnung auf Probleme zu Kredit und Tilgung",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-8-wb7-beurteilen-von-gruenden-fuer-kredite",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Gründen für Kredite",
+          "unterziele": [
+            {
+              "id": "ma-hs-8-wb7-beurteilen-von-gruenden-fuer-kredite-u1",
+              "titel": "verschiedenen Kreditangeboten und Tilgungsplänen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-8-wb8",
+      "nummer": 8,
+      "stufe": "hs-8",
+      "titel": "Modellbau",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-hs-8-wb8-anwenden-der-kenntnisse-ueber-massstaebliches-ve",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über maßstäbliches Vergrößern und Verkleinern auf die Darstellung und den Bau vielfältiger geometrischer Modelle",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-9-lb1",
+      "nummer": 1,
+      "stufe": "hs-9",
+      "titel": "Rechtwinklige Dreiecke",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-hs-9-lb1-beherrschen-des-berechnens-von-seitenlaengen-und",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Berechnens von Seitenlängen und Innenwinkelgrößen rechtwinkliger Dreiecke",
+          "unterziele": [
+            {
+              "id": "ma-hs-9-lb1-beherrschen-des-berechnens-von-seitenlaengen-und-u1",
+              "titel": "Satz des Pythagoras"
+            },
+            {
+              "id": "ma-hs-9-lb1-beherrschen-des-berechnens-von-seitenlaengen-und-u2",
+              "titel": "Sinus eines Winkels im rechtwinkligen Dreieck"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-9-lb1-kennen-der-umkehrung-des-satzes-des-pythagoras",
+          "operator": "Kennen",
+          "titel": "Kennen der Umkehrung des Satzes des Pythagoras",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-9-lb1-bertragen-des-berechnens-von-seitenlaengen-und-i",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Berechnens von Seitenlängen und Innenwinkelgrößen auf das Lösen vielfältiger Sachaufgaben",
+          "unterziele": [
+            {
+              "id": "ma-hs-9-lb1-bertragen-des-berechnens-von-seitenlaengen-und-i-u1",
+              "titel": "gleichschenkliges Dreieck, Vieleck"
+            },
+            {
+              "id": "ma-hs-9-lb1-bertragen-des-berechnens-von-seitenlaengen-und-i-u2",
+              "titel": "Dachstuhl, Fachwerk, Spannseil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-9-lb2",
+      "nummer": 2,
+      "stufe": "hs-9",
+      "titel": "Körperdarstellung und Körperberechnung",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-hs-9-lb2-bertragen-von-verfahren-des-darstellens-von-koer",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Verfahren des Darstellens von Körpern auf Pyramide und Kreiskegel",
+          "unterziele": [
+            {
+              "id": "ma-hs-9-lb2-bertragen-von-verfahren-des-darstellens-von-koer-u1",
+              "titel": "Schrägbildskizze für Pyramide und Kreiskegel"
+            },
+            {
+              "id": "ma-hs-9-lb2-bertragen-von-verfahren-des-darstellens-von-koer-u2",
+              "titel": "Netz, Schrägbild und verschiedene Seitenansichten für gerade Pyramiden mit rechteckiger Grundfläche"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-9-lb2-beherrschen-des-berechnens",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Berechnens",
+          "unterziele": [
+            {
+              "id": "ma-hs-9-lb2-beherrschen-des-berechnens-u1",
+              "titel": "der Seitenhöhe, des Grund-, Mantel- und Oberflächeninhalts und des Volumens von Pyramiden mit quadratischer Grundfläche"
+            },
+            {
+              "id": "ma-hs-9-lb2-beherrschen-des-berechnens-u2",
+              "titel": "des Volumens von Kreiskegeln"
+            },
+            {
+              "id": "ma-hs-9-lb2-beherrschen-des-berechnens-u3",
+              "titel": "der Masse unter Einbeziehung der Dichte"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-9-lb2-anwenden-der-berechnungen-und-der-darstellungen",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Berechnungen und der Darstellungen auf zusammengesetzte Körper",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-9-lb3",
+      "nummer": 3,
+      "stufe": "hs-9",
+      "titel": "Funktionale Zusammenhänge",
+      "ustd": 24,
+      "lernziele": [
+        {
+          "id": "ma-hs-9-lb3-bertragen-der-kenntnisse-ueber-zuordnungen-auf-f",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über Zuordnungen auf Funktionen",
+          "unterziele": [
+            {
+              "id": "ma-hs-9-lb3-bertragen-der-kenntnisse-ueber-zuordnungen-auf-f-u1",
+              "titel": "Funktion als eindeutige Zuordnung"
+            },
+            {
+              "id": "ma-hs-9-lb3-bertragen-der-kenntnisse-ueber-zuordnungen-auf-f-u2",
+              "titel": "lineare Funktion als Funktion mit der Gleichung"
+            },
+            {
+              "id": "ma-hs-9-lb3-bertragen-der-kenntnisse-ueber-zuordnungen-auf-f-u3",
+              "titel": "Darstellungsformen linearer Funktionen"
+            },
+            {
+              "id": "ma-hs-9-lb3-bertragen-der-kenntnisse-ueber-zuordnungen-auf-f-u4",
+              "titel": "zeichnerisches Ermitteln der Schnittpunktkoordinaten zweier Graphen"
+            }
+          ]
+        },
+        {
+          "id": "ma-hs-9-lb3-einblick-gewinnen-in-die-rechnerische-ermittlung",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die rechnerische Ermittlung der Schnittpunktkoordinaten zweier Graphen linearer Funktionen",
+          "unterziele": [
+            {
+              "id": "ma-hs-9-lb3-einblick-gewinnen-in-die-rechnerische-ermittlung-u1",
+              "titel": "die Darstellung der Funktionen mit den Gleichungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-9-lb4",
+      "nummer": 4,
+      "stufe": "hs-9",
+      "titel": "Mathematik im Alltag",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "ma-hs-9-lb4-bertragen-der-schritte-des-problemloesens-auf-vi",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Schritte des Problemlösens auf vielfältige Sachverhalte",
+          "unterziele": [
+            {
+              "id": "ma-hs-9-lb4-bertragen-der-schritte-des-problemloesens-auf-vi-u1",
+              "titel": "Kalkulationen"
+            },
+            {
+              "id": "ma-hs-9-lb4-bertragen-der-schritte-des-problemloesens-auf-vi-u2",
+              "titel": "ebene und räumliche Geometrie"
+            },
+            {
+              "id": "ma-hs-9-lb4-bertragen-der-schritte-des-problemloesens-auf-vi-u3",
+              "titel": "funktionale Zusammenhänge"
+            },
+            {
+              "id": "ma-hs-9-lb4-bertragen-der-schritte-des-problemloesens-auf-vi-u4",
+              "titel": "Darstellen und Auswerten von Daten unter Nutzung von traditionellen und digitalen Medien"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-9-wb5",
+      "nummer": 5,
+      "stufe": "hs-9",
+      "titel": "Statistische Erhebungen",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-hs-9-wb5-anwenden-der-kenntnisse-ueber-kenngroessen-von-h",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Kenngrößen von Häufigkeitsverteilungen und über ihre Aussagekraft auf Beispiele aus der Umwelt, auch unter Verwendung der Tabellenkalkulation",
+          "unterziele": [
+            {
+              "id": "ma-hs-9-wb5-anwenden-der-kenntnisse-ueber-kenngroessen-von-h-u1",
+              "titel": "arithmetisches Mittel, Zentralwert, Modalwert"
+            },
+            {
+              "id": "ma-hs-9-wb5-anwenden-der-kenntnisse-ueber-kenngroessen-von-h-u2",
+              "titel": "Spannweite"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-9-wb6",
+      "nummer": 6,
+      "stufe": "hs-9",
+      "titel": "Optimierung",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-hs-9-wb6-anwenden-mathematischer-kenntnisse-auf-optimieru",
+          "operator": "Anwenden",
+          "titel": "Anwenden mathematischer Kenntnisse auf Optimierungsprobleme",
+          "unterziele": [
+            {
+              "id": "ma-hs-9-wb6-anwenden-mathematischer-kenntnisse-auf-optimieru-u1",
+              "titel": "flächengrößte Figur unter den umfangsgleichen Dreiecken, Vierecken, ..."
+            },
+            {
+              "id": "ma-hs-9-wb6-anwenden-mathematischer-kenntnisse-auf-optimieru-u2",
+              "titel": "kürzester Weg"
+            },
+            {
+              "id": "ma-hs-9-wb6-anwenden-mathematischer-kenntnisse-auf-optimieru-u3",
+              "titel": "Verpackungsprobleme"
+            },
+            {
+              "id": "ma-hs-9-wb6-anwenden-mathematischer-kenntnisse-auf-optimieru-u4",
+              "titel": "grafisches Lösen linearer Optimierungsprobleme"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-hs-9-wb7",
+      "nummer": 7,
+      "stufe": "hs-9",
+      "titel": "Technisches Zeichnen",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-hs-9-wb7-einblick-gewinnen-in-unterschiedliche-arten-tech",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in unterschiedliche Arten technischer Zeichnungen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-hs-9-wb7-beherrschen-der-darstellung-realer-gegenstaende",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Darstellung realer Gegenstände in mehreren Ansichten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-7-lb1",
+      "nummer": 1,
+      "stufe": "rs-7",
+      "titel": "Prozent- und Zinsrechnung",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-rs-7-lb1-bertragen-des-dreisatzes-auf-grundaufgaben-der-p",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Dreisatzes auf Grundaufgaben der Prozentrechnung",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb1-beherrschen-der-bequemen-prozentsaetze",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der bequemen Prozentsätze",
+          "unterziele": [
+            {
+              "id": "ma-rs-7-lb1-beherrschen-der-bequemen-prozentsaetze-u1",
+              "titel": "Darstellung im Kreisdiagramm"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-7-lb1-kennen-der-begriffe-prozent-prozentwert-prozents",
+          "operator": "Kennen",
+          "titel": "Kennen der Begriffe Prozent, Prozentwert, Prozentsatz und Grundwert",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb1-anwenden-der-prozentrechnung-auf-aufgaben-mit-vi",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Prozentrechnung auf Aufgaben mit vielfältigen Bezügen zu Umwelt und Wirtschaft, auch unter Nutzung der Tabellenkalkulation",
+          "unterziele": [
+            {
+              "id": "ma-rs-7-lb1-anwenden-der-prozentrechnung-auf-aufgaben-mit-vi-u1",
+              "titel": "Preiserhöhung, Preissenkung"
+            },
+            {
+              "id": "ma-rs-7-lb1-anwenden-der-prozentrechnung-auf-aufgaben-mit-vi-u2",
+              "titel": "Zinssatz, Zinsen, Kapital"
+            },
+            {
+              "id": "ma-rs-7-lb1-anwenden-der-prozentrechnung-auf-aufgaben-mit-vi-u3",
+              "titel": "Tageszins, Zinseszins"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-7-lb1-einblick-gewinnen-in-das-bewerten-verschiedener",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Bewerten verschiedener Lösungswege und des Einsatzes von Rechenhilfsmitteln",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-7-lb2",
+      "nummer": 2,
+      "stufe": "rs-7",
+      "titel": "Elemente der Stochastik",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "ma-rs-7-lb2-beherrschen-des-durchfuehrens-und-auswertens-von",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Durchführens und Auswertens von Zufallsversuchen",
+          "unterziele": [
+            {
+              "id": "ma-rs-7-lb2-beherrschen-des-durchfuehrens-und-auswertens-von-u1",
+              "titel": "Ergebnis, Ergebnismenge, Ereignis"
+            },
+            {
+              "id": "ma-rs-7-lb2-beherrschen-des-durchfuehrens-und-auswertens-von-u2",
+              "titel": "Urliste, Strichliste, absolute und relative Häufigkeit"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-7-lb2-einblick-gewinnen-in-die-stabilisierung-relative",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Stabilisierung relativer Häufigkeiten",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb2-kennen-des-begriffs-wahrscheinlichkeit",
+          "operator": "Kennen",
+          "titel": "Kennen des Begriffs Wahrscheinlichkeit",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb2-beurteilen-von-darstellungen-zu-statistischen-er",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Darstellungen zu statistischen Erhebungen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-7-lb3",
+      "nummer": 3,
+      "stufe": "rs-7",
+      "titel": "Rationale Zahlen und Gleichungen",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-rs-7-lb3-bertragen-des-veranschaulichens-sowie-des-vergle",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Veranschaulichens sowie des Vergleichens und Ordnens von gebrochenen Zahlen auf rationale Zahlen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb3-kennen-des-systematisierens-von-zahlbereichen",
+          "operator": "Kennen",
+          "titel": "Kennen des Systematisierens von Zahlbereichen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb3-anwenden-der-kenntnisse-auf-das-eintragen-und-ab",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse auf das Eintragen und Ablesen von Punktkoordinaten im Koordinatensystem",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb3-beherrschen-des-addierens-und-subtrahierens",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Addierens und Subtrahierens",
+          "unterziele": [
+            {
+              "id": "ma-rs-7-lb3-beherrschen-des-addierens-und-subtrahierens-u1",
+              "titel": "Multiplizierens, Dividierens und Potenzierens"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-7-lb3-bertragen-der-rechengesetze-einschliesslich-der",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Rechengesetze einschließlich der Vorrangregeln auf rationale Zahlen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb3-anwenden-des-kalkuelmaessigen-loesens-von-verhae",
+          "operator": "Anwenden",
+          "titel": "Anwenden des kalkülmäßigen Lösens von Verhältnisgleichungen und von Gleichungen auf das Umstellen von Formeln und das Lösen von Sachaufgaben",
+          "unterziele": [
+            {
+              "id": "ma-rs-7-lb3-anwenden-des-kalkuelmaessigen-loesens-von-verhae-u1",
+              "titel": "Variable, Variablengrundbereich, Term, Aussage, Lösung, Lösungsmenge"
+            },
+            {
+              "id": "ma-rs-7-lb3-anwenden-des-kalkuelmaessigen-loesens-von-verhae-u2",
+              "titel": "Termwertberechnungen"
+            },
+            {
+              "id": "ma-rs-7-lb3-anwenden-des-kalkuelmaessigen-loesens-von-verhae-u3",
+              "titel": "Aufstellen von Gleichungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-7-lb4",
+      "nummer": 4,
+      "stufe": "rs-7",
+      "titel": "Vielecke und Prismen",
+      "ustd": 32,
+      "lernziele": [
+        {
+          "id": "ma-rs-7-lb4-beherrschen-des-beschreibens-von-realobjekten-mi",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Beschreibens von Realobjekten mit Hilfe geometrischer Begriffe",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb4-beherrschen-der-konstruktion-sowie-der-flaecheni",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Konstruktion sowie der Flächeninhalts- und Umfangsberechnung von Parallelogramm, Drachenviereck, Trapez",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb4-beherrschen-der-flaecheninhalts-und-umfangsberec",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Flächeninhalts- und Umfangsberechnung von Vielecken",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-7-lb4-anwenden-der-kenntnisse-ueber-prismen-auf-das-ze",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Prismen auf das Zeichnen von Körpernetzen, Schrägbildern, senkrechten Zweitafelbildern und verschiedenen Seitenansichten",
+          "unterziele": [
+            {
+              "id": "ma-rs-7-lb4-anwenden-der-kenntnisse-ueber-prismen-auf-das-ze-u1",
+              "titel": "Berechnen von Oberflächeninhalten und Volumen"
+            },
+            {
+              "id": "ma-rs-7-lb4-anwenden-der-kenntnisse-ueber-prismen-auf-das-ze-u2",
+              "titel": "Berechnen von Massen unter Einbeziehung der Dichte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-7-wb5",
+      "nummer": 5,
+      "stufe": "rs-7",
+      "titel": "Technisches Zeichnen",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-7-wb5-einblick-gewinnen-in-das-lesen-technischer-zeich",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Lesen technischer Zeichnungen",
+          "unterziele": [
+            {
+              "id": "ma-rs-7-wb5-einblick-gewinnen-in-das-lesen-technischer-zeich-u1",
+              "titel": "Anfertigen einfacher Schnittdarstellungen"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-7-wb5-kennen-der-bemassung-fuer-werkstuecke",
+          "operator": "Kennen",
+          "titel": "Kennen der Bemaßung für Werkstücke",
+          "unterziele": [
+            {
+              "id": "ma-rs-7-wb5-kennen-der-bemassung-fuer-werkstuecke-u1",
+              "titel": "der maßstäblichen Darstellung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-7-wb6",
+      "nummer": 6,
+      "stufe": "rs-7",
+      "titel": "Unterhaltungsmathematik und Rechenverfahren",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-7-wb6-gestalten-eines-wettbewerbes-mit-aufgaben-die-an",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Wettbewerbes mit Aufgaben, die andere Methoden des Rechnens und Probleme der Unterhaltungsmathematik einbeziehen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-7-wb7",
+      "nummer": 7,
+      "stufe": "rs-7",
+      "titel": "Parkettierungen",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-7-wb7-kennen-der-parkettierung-als-lueckenlose-auslegu",
+          "operator": "Kennen",
+          "titel": "Kennen der Parkettierung als lückenlose Auslegung der Ebene mit unterschiedlichen bzw. untereinander deckungsgleichen Figuren",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-8-lb1",
+      "nummer": 1,
+      "stufe": "rs-8",
+      "titel": "Lineare Gleichungen",
+      "ustd": 16,
+      "lernziele": [
+        {
+          "id": "ma-rs-8-lb1-beherrschen-des-rechnens-mit-rationalen-zahlen-b",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Rechnens mit rationalen Zahlen beim Arbeiten mit Termen",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb1-beherrschen-des-rechnens-mit-rationalen-zahlen-b-u1",
+              "titel": "Termwertberechnung"
+            },
+            {
+              "id": "ma-rs-8-lb1-beherrschen-des-rechnens-mit-rationalen-zahlen-b-u2",
+              "titel": "Termumformungen"
+            },
+            {
+              "id": "ma-rs-8-lb1-beherrschen-des-rechnens-mit-rationalen-zahlen-b-u3",
+              "titel": "Einsetzen in Formeln"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-8-lb1-anwenden-der-termumformungen-beim-problemloesen",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Termumformungen beim Problemlösen",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb1-anwenden-der-termumformungen-beim-problemloesen-u1",
+              "titel": "kalkülmäßiges Lösen linearer Gleichungen"
+            },
+            {
+              "id": "ma-rs-8-lb1-anwenden-der-termumformungen-beim-problemloesen-u2",
+              "titel": "Umstellen von Formeln"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-8-lb2",
+      "nummer": 2,
+      "stufe": "rs-8",
+      "titel": "Lineare Funktionen und Gleichungssysteme",
+      "ustd": 26,
+      "lernziele": [
+        {
+          "id": "ma-rs-8-lb2-bertragen-der-kenntnisse-ueber-zuordnungen-auf-f",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über Zuordnungen auf Funktionen",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb2-bertragen-der-kenntnisse-ueber-zuordnungen-auf-f-u1",
+              "titel": "Darstellen unterschiedlicher funktionaler Zusammenhänge, auch unter Verwendung digitaler Medien"
+            },
+            {
+              "id": "ma-rs-8-lb2-bertragen-der-kenntnisse-ueber-zuordnungen-auf-f-u2",
+              "titel": "Funktion als eindeutige Zuordnung"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-8-lb2-kennen-der-begriffe-argument-funktionswert-defin",
+          "operator": "Kennen",
+          "titel": "Kennen der Begriffe Argument, Funktionswert, Definitionsbereich und Wertebereich",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-8-lb2-beherrschen-des-grafischen-darstellens-linearer",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des grafischen Darstellens linearer Funktionen unter Beachtung der Parameter m und n",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb2-beherrschen-des-grafischen-darstellens-linearer-u1",
+              "titel": "des zeichnerischen und rechnerischen Ermittelns von Nullstellen"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-8-lb2-anwenden-des-zeichnerischen-und-rechnerischen-lo",
+          "operator": "Anwenden",
+          "titel": "Anwenden des zeichnerischen und rechnerischen Lösens linearer Gleichungssysteme auf verschiedene Sachverhalte",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb2-anwenden-des-zeichnerischen-und-rechnerischen-lo-u1",
+              "titel": "Tarif- und Preisvergleiche"
+            },
+            {
+              "id": "ma-rs-8-lb2-anwenden-des-zeichnerischen-und-rechnerischen-lo-u2",
+              "titel": "Gleichungssysteme mit genau einer, mit keiner Lösung sowie mit unendlich vielen Lösungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-8-lb3",
+      "nummer": 3,
+      "stufe": "rs-8",
+      "titel": "Kreis und Kreiszylinder",
+      "ustd": 18,
+      "lernziele": [
+        {
+          "id": "ma-rs-8-lb3-einblick-gewinnen-in-die-gestaltung-regelmaessig",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Gestaltung regelmäßiger Kreisornamente",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-8-lb3-kennen-der-lagebeziehungen-von-kreis-und-gerade",
+          "operator": "Kennen",
+          "titel": "Kennen der Lagebeziehungen von Kreis und Gerade",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb3-kennen-der-lagebeziehungen-von-kreis-und-gerade-u1",
+              "titel": "eines Beweises zum Satz des Thales"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-8-lb3-anwenden-der-flaecheninhalts-und-umfangsberechnu",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Flächeninhalts- und Umfangsberechnung am Kreis auf vielfältige Sachverhalte",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb3-anwenden-der-flaecheninhalts-und-umfangsberechnu-u1",
+              "titel": "Kreiszahl"
+            },
+            {
+              "id": "ma-rs-8-lb3-anwenden-der-flaecheninhalts-und-umfangsberechnu-u2",
+              "titel": "Flächeninhaltsberechnung am Kreisring"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-8-lb3-bertragen-von-verfahren-des-darstellens-von-koer",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Verfahren des Darstellens von Körpern auf Kreis- und Hohlzylinder",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb3-bertragen-von-verfahren-des-darstellens-von-koer-u1",
+              "titel": "Netz und verschiedene Ansichten des Kreiszylinders"
+            },
+            {
+              "id": "ma-rs-8-lb3-bertragen-von-verfahren-des-darstellens-von-koer-u2",
+              "titel": "Schrägbildskizze des Kreis- und Hohlzylinders"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-8-lb3-bertragen-der-begriffe-grund-mantel-und-oberflae",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Begriffe Grund-, Mantel- und Oberfläche vom Prisma auf den Kreiszylinder",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-8-lb3-anwenden-des-berechnens-von-grund-mantel-und-obe",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Berechnens von Grund-, Mantel- und Oberflächeninhalten von Kreiszylindern sowie der Volumen- und Masseberechnung von Kreis- und Hohlzylindern auf vielfältige Sachverhalte",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-8-lb4",
+      "nummer": 4,
+      "stufe": "rs-8",
+      "titel": "Ähnlichkeit",
+      "ustd": 14,
+      "lernziele": [
+        {
+          "id": "ma-rs-8-lb4-anwenden-des-zentrischen-streckens-zum-massstaeb",
+          "operator": "Anwenden",
+          "titel": "Anwenden des zentrischen Streckens zum maßstäblichen Vergrößern und Verkleinern",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb4-anwenden-des-zentrischen-streckens-zum-massstaeb-u1",
+              "titel": "des Hauptähnlichkeitssatzes auf innermathematische Sachverhalte und zum Begründen"
+            },
+            {
+              "id": "ma-rs-8-lb4-anwenden-des-zentrischen-streckens-zum-massstaeb-u2",
+              "titel": "der Beziehungen für Längen, Flächen und Volumen bei zueinander ähnlichen Figuren"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-8-lb4-kennen-der-kongruenz-als-spezialfall-der-hnlichk",
+          "operator": "Kennen",
+          "titel": "Kennen der Kongruenz als Spezialfall der Ähnlichkeit",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-8-lb5",
+      "nummer": 5,
+      "stufe": "rs-8",
+      "titel": "Zufällige Ereignisse",
+      "ustd": 14,
+      "lernziele": [
+        {
+          "id": "ma-rs-8-lb5-einblick-gewinnen-in-die-simulation-von-zufallsv",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Simulation von Zufallsversuchen, auch mit Taschenrechner und anderen digitalen Medien",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-8-lb5-kennen-abhaengiger-und-unabhaengiger-ereignisse",
+          "operator": "Kennen",
+          "titel": "Kennen abhängiger und unabhängiger Ereignisse",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-8-lb5-bertragen-des-kombinatorischen-zaehlens-auf-das",
+          "operator": "Übertragen",
+          "titel": "Übertragen des kombinatorischen Zählens auf das Ermitteln von Wahrscheinlichkeiten",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-8-lb5-beherrschen-des-ermittelns-von-wahrscheinlichkei",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Ermittelns von Wahrscheinlichkeiten für Ergebnisse und Ereignisse bei mehrstufigen Zufallsversuchen mit Hilfe des Baumdiagramms und der Pfadregeln",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-8-lb6",
+      "nummer": 6,
+      "stufe": "rs-8",
+      "titel": "Mathematik im Alltag",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "ma-rs-8-lb6-bertragen-des-rechnens-mit-rationalen-zahlen-der",
+          "operator": "Übertragen",
+          "titel": "Übertragen des Rechnens mit rationalen Zahlen, der Prozent- und Zinsrechnung, funktionaler Zusammenhänge sowie der Berechnung von Flächeninhalten und Volumen, auch unter Verwendung digitaler Medien auf das Berechnen von Lebenshaltungskosten",
+          "unterziele": [
+            {
+              "id": "ma-rs-8-lb6-bertragen-des-rechnens-mit-rationalen-zahlen-der-u1",
+              "titel": "Berechnen von Baukosten"
+            },
+            {
+              "id": "ma-rs-8-lb6-bertragen-des-rechnens-mit-rationalen-zahlen-der-u2",
+              "titel": "Vergleichen von Angeboten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-8-wb7",
+      "nummer": 7,
+      "stufe": "rs-8",
+      "titel": "Das Fahrrad",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-8-wb7-beurteilen-der-kenndaten-von-fahrraedern",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Kenndaten von Fahrrädern",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-8-wb7-kennen-des-berechnens-von-wegstrecken-und-geschw",
+          "operator": "Kennen",
+          "titel": "Kennen des Berechnens von Wegstrecken und Geschwindigkeiten unter Verwendung von Übersetzungsverhältnissen, Radumfang und Trittfrequenz",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-8-wb7-gestalten-einer-praesentation",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Präsentation",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-8-wb8",
+      "nummer": 8,
+      "stufe": "rs-8",
+      "titel": "Modellbau",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-8-wb8-anwenden-der-kenntnisse-ueber-massstaebliches-ve",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über maßstäbliches Vergrößern und Verkleinern auf die Darstellung und den Bau vielfältiger Modelle",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-8-wb9",
+      "nummer": 9,
+      "stufe": "rs-8",
+      "titel": "Polyeder",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-8-wb9-gestalten-einer-praesentation-zu-polyedern-auch",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Präsentation zu Polyedern, auch unter Nutzung digitaler Medien",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-9-lb1",
+      "nummer": 1,
+      "stufe": "rs-9",
+      "titel": "Rechtwinklige Dreiecke",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-rs-9-lb1-beherrschen-des-berechnens-von-seitenlaengen-hoe",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Berechnens von Seitenlängen, Höhen und Innenwinkelgrößen rechtwinkliger Dreiecke",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb1-beherrschen-des-berechnens-von-seitenlaengen-hoe-u1",
+              "titel": "Satz des Pythagoras"
+            },
+            {
+              "id": "ma-rs-9-lb1-beherrschen-des-berechnens-von-seitenlaengen-hoe-u2",
+              "titel": "Sinus, Kosinus und Tangens eines Winkels im rechtwinkligen Dreieck"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-9-lb1-kennen-der-umkehrung-des-satzes-des-pythagoras",
+          "operator": "Kennen",
+          "titel": "Kennen der Umkehrung des Satzes des Pythagoras",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-9-lb1-anwenden-des-berechnens-von-seitenlaengen-und-in",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Berechnens von Seitenlängen und Innenwinkelgrößen auf das Lösen vielfältiger Sachaufgaben",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb1-anwenden-des-berechnens-von-seitenlaengen-und-in-u1",
+              "titel": "Dachstuhl, Fachwerk, Spannseil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-9-lb2",
+      "nummer": 2,
+      "stufe": "rs-9",
+      "titel": "Pyramiden, Kreiskegel, Kugel",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-rs-9-lb2-bertragen-von-verfahren-des-darstellens-von-koer",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Verfahren des Darstellens von Körpern auf Pyramiden und Kreiskegel",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb2-bertragen-von-verfahren-des-darstellens-von-koer-u1",
+              "titel": "Schrägbildskizze für Pyramide und Kreiskegel"
+            },
+            {
+              "id": "ma-rs-9-lb2-bertragen-von-verfahren-des-darstellens-von-koer-u2",
+              "titel": "Netz, Schrägbild und senkrechtes Zweitafelbild für gerade Pyramiden"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-9-lb2-beherrschen-des-berechnens",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Berechnens",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb2-beherrschen-des-berechnens-u1",
+              "titel": "der Kantenlänge, Körperhöhe und Seitenhöhe einer Pyramide"
+            },
+            {
+              "id": "ma-rs-9-lb2-beherrschen-des-berechnens-u2",
+              "titel": "der Mantellinie eines Kreiskegels"
+            },
+            {
+              "id": "ma-rs-9-lb2-beherrschen-des-berechnens-u3",
+              "titel": "des Mantel- und Oberflächeninhalts, des Volumens und der Masse von Pyramiden und Kreiskegeln"
+            },
+            {
+              "id": "ma-rs-9-lb2-beherrschen-des-berechnens-u4",
+              "titel": "des Oberflächeninhalts und Volumens der Kugel"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-9-lb2-anwenden-des-berechnens-und-des-darstellens-auf",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Berechnens und des Darstellens auf zusammengesetzte Körper",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb2-anwenden-des-berechnens-und-des-darstellens-auf-u1",
+              "titel": "Bauwerk, Werkstück, Behälter, Materialbedarf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-9-lb3",
+      "nummer": 3,
+      "stufe": "rs-9",
+      "titel": "Quadratische Funktionen und quadratische Gleichungen",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-rs-9-lb3-bertragen-der-kenntnisse-ueber-funktionen-auf-qu",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über Funktionen auf quadratische Funktionen",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb3-bertragen-der-kenntnisse-ueber-funktionen-auf-qu-u1",
+              "titel": "Definitionsbereich und Wertebereich"
+            },
+            {
+              "id": "ma-rs-9-lb3-bertragen-der-kenntnisse-ueber-funktionen-auf-qu-u2",
+              "titel": "Funktionsgleichung, Wertetabelle und Graph"
+            },
+            {
+              "id": "ma-rs-9-lb3-bertragen-der-kenntnisse-ueber-funktionen-auf-qu-u3",
+              "titel": "Ablesen von Nullstellen"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-9-lb3-einblick-gewinnen-in-das-monotonieverhalten-quad",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Monotonieverhalten quadratischer Funktionen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-9-lb3-beherrschen-der-zeichnerischen-und-rechnerischen",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der zeichnerischen und rechnerischen Bestimmung des Scheitelpunktes",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb3-beherrschen-der-zeichnerischen-und-rechnerischen-u1",
+              "titel": "Scheitelpunkt als Extrempunkt, Minimum, Maximum"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-9-lb3-anwenden-des-loesens-quadratischer-gleichungen-a",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Lösens quadratischer Gleichungen auf das Berechnen von",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb3-anwenden-des-loesens-quadratischer-gleichungen-a-u1",
+              "titel": "Nullstellen"
+            },
+            {
+              "id": "ma-rs-9-lb3-anwenden-des-loesens-quadratischer-gleichungen-a-u2",
+              "titel": "Schnittpunktkoordinaten"
+            },
+            {
+              "id": "ma-rs-9-lb3-anwenden-des-loesens-quadratischer-gleichungen-a-u3",
+              "titel": "Lösungen zu inner- und außermathematischen Problemen"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-9-lb3-kennen-des-prinzips-der-fallunterscheidung",
+          "operator": "Kennen",
+          "titel": "Kennen des Prinzips der Fallunterscheidung",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-9-lb4",
+      "nummer": 4,
+      "stufe": "rs-9",
+      "titel": "Beschreibende Statistik",
+      "ustd": 16,
+      "lernziele": [
+        {
+          "id": "ma-rs-9-lb4-sich-positionieren-zu-darstellungen-und-inhalten",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Darstellungen und Inhalten von Datenerhebungen",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb4-sich-positionieren-zu-darstellungen-und-inhalten-u1",
+              "titel": "Medien als Informationsquellen"
+            },
+            {
+              "id": "ma-rs-9-lb4-sich-positionieren-zu-darstellungen-und-inhalten-u2",
+              "titel": "Medien als Einflussfaktor auf Meinungen"
+            },
+            {
+              "id": "ma-rs-9-lb4-sich-positionieren-zu-darstellungen-und-inhalten-u3",
+              "titel": "Medien als Instrument bewusster Verfremdung von Wirklichkeit"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-9-lb4-anwenden-der-kenntnisse-ueber-haeufigkeitsvertei",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse über Häufigkeitsverteilungen und über ihre Aussagekraft auf Beispiele aus der Umwelt, auch unter Verwendung der Tabellenkalkulation",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-lb4-anwenden-der-kenntnisse-ueber-haeufigkeitsvertei-u1",
+              "titel": "arithmetisches Mittel, Zentralwert, Modalwert"
+            },
+            {
+              "id": "ma-rs-9-lb4-anwenden-der-kenntnisse-ueber-haeufigkeitsvertei-u2",
+              "titel": "Maximum, Minimum"
+            },
+            {
+              "id": "ma-rs-9-lb4-anwenden-der-kenntnisse-ueber-haeufigkeitsvertei-u3",
+              "titel": "Spannweite"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-9-lb4-gestalten-eines-projekts-zu-einer-statistischen",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Projekts zu einer statistischen Erhebung aus dem Lebensumfeld",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-9-wb5",
+      "nummer": 5,
+      "stufe": "rs-9",
+      "titel": "Goldener Schnitt",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-9-wb5-kennen-des-goldenen-schnittes-als-streckenverhae",
+          "operator": "Kennen",
+          "titel": "Kennen des Goldenen Schnittes als Streckenverhältnis",
+          "unterziele": [
+            {
+              "id": "ma-rs-9-wb5-kennen-des-goldenen-schnittes-als-streckenverhae-u1",
+              "titel": "Berechnen des Teilungsverhältnisses"
+            },
+            {
+              "id": "ma-rs-9-wb5-kennen-des-goldenen-schnittes-als-streckenverhae-u2",
+              "titel": "Entdecken des Vorkommens des Goldenen Schnittes in Architektur, Kunst und Natur"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-9-wb5-kennen-einer-konstruktion-zum-goldenen-schnitt",
+          "operator": "Kennen",
+          "titel": "Kennen einer Konstruktion zum Goldenen Schnitt",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-9-wb6",
+      "nummer": 6,
+      "stufe": "rs-9",
+      "titel": "Wahre Größe und Gestalt",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-9-wb6-anwenden-geometrischer-kenntnisse-auf-das-zeichn",
+          "operator": "Anwenden",
+          "titel": "Anwenden geometrischer Kenntnisse auf das zeichnerische Bestimmen der wahren Länge von Kanten und Diagonalen sowie der wahren Gestalt von Seiten- und Schnittflächen bei Körpern",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-9-wb7",
+      "nummer": 7,
+      "stufe": "rs-9",
+      "titel": "Sportfest",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-9-wb7-kennen-unterschiedlicher-wettkampfsysteme",
+          "operator": "Kennen",
+          "titel": "Kennen unterschiedlicher Wettkampfsysteme",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-10-lb1",
+      "nummer": 1,
+      "stufe": "rs-10",
+      "titel": "Dreiecke und Vierecke",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "ma-rs-10-lb1-kennen-des-systematisierens-der-dreiecke-und-vi",
+          "operator": "Kennen",
+          "titel": "Kennen des Systematisierens der Dreiecke und Vierecke",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-10-lb1-anwenden-trigonometrischer-beziehungen-auf-viel",
+          "operator": "Anwenden",
+          "titel": "Anwenden trigonometrischer Beziehungen auf vielfältige Sachverhalte",
+          "unterziele": [
+            {
+              "id": "ma-rs-10-lb1-anwenden-trigonometrischer-beziehungen-auf-viel-u1",
+              "titel": "Berechnen von Längen, Winkelgrößen und Flächeninhalten in beliebigen Dreiecken und Vielecken"
+            },
+            {
+              "id": "ma-rs-10-lb1-anwenden-trigonometrischer-beziehungen-auf-viel-u2",
+              "titel": "Sinussatz, Kosinussatz"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-10-lb2",
+      "nummer": 2,
+      "stufe": "rs-10",
+      "titel": "Funktionale Zusammenhänge",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "ma-rs-10-lb2-bertragen-der-kenntnisse-ueber-funktionen-auf-s",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über Funktionen auf Sachbezüge, speziell auch auf Wachstumsprozesse",
+          "unterziele": [
+            {
+              "id": "ma-rs-10-lb2-bertragen-der-kenntnisse-ueber-funktionen-auf-s-u1",
+              "titel": "Potenzfunktionen mit der Gleichung"
+            },
+            {
+              "id": "ma-rs-10-lb2-bertragen-der-kenntnisse-ueber-funktionen-auf-s-u2",
+              "titel": "Exponentialfunktionen mit der Gleichung"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-10-lb2-beherrschen-des-umgangs-mit-der-sinusfunktion-i",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Umgangs mit der Sinusfunktion in Verbindung mit Sachbezügen unter Verwendung des Grad- und Bogenmaßes",
+          "unterziele": [
+            {
+              "id": "ma-rs-10-lb2-beherrschen-des-umgangs-mit-der-sinusfunktion-i-u1",
+              "titel": "Bestimmen der Eigenschaften in Abhängigkeit von den Parametern a und b"
+            },
+            {
+              "id": "ma-rs-10-lb2-beherrschen-des-umgangs-mit-der-sinusfunktion-i-u2",
+              "titel": "Drehwinkel"
+            },
+            {
+              "id": "ma-rs-10-lb2-beherrschen-des-umgangs-mit-der-sinusfunktion-i-u3",
+              "titel": "Periodizität periodische Vorgänge"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-10-lb2-kennen-des-systematisierens-von-funktionen",
+          "operator": "Kennen",
+          "titel": "Kennen des Systematisierens von Funktionen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-10-lb3",
+      "nummer": 3,
+      "stufe": "rs-10",
+      "titel": "Zufallsgrößen",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "ma-rs-10-lb3-einblick-gewinnen-in-die-verwendung-von-zufalls",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Verwendung von Zufallsgrößen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-10-lb3-kennen-des-erwartungswertes-einer-zufallsgroess",
+          "operator": "Kennen",
+          "titel": "Kennen des Erwartungswertes einer Zufallsgröße als Kenngröße zur Beurteilung von Sachsituationen",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-10-lb3-kennen-der-simulation-von-zufallsversuchen-auch",
+          "operator": "Kennen",
+          "titel": "Kennen der Simulation von Zufallsversuchen, auch unter Nutzung digitaler Medien",
+          "unterziele": [
+            {
+              "id": "ma-rs-10-lb3-kennen-der-simulation-von-zufallsversuchen-auch-u1",
+              "titel": "Zufallszahlen, Zufallsgeräte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-10-lb4",
+      "nummer": 4,
+      "stufe": "rs-10",
+      "titel": "Mathematik im Alltag",
+      "ustd": 28,
+      "lernziele": [
+        {
+          "id": "ma-rs-10-lb4-sich-positionieren-zu-problemen-aus-umwelt-und",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Problemen aus Umwelt und Wirtschaft",
+          "unterziele": []
+        },
+        {
+          "id": "ma-rs-10-lb4-anwenden-der-schritte-des-problemloesens-auf-vi",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Schritte des Problemlösens auf vielfältige Sachverhalte",
+          "unterziele": [
+            {
+              "id": "ma-rs-10-lb4-anwenden-der-schritte-des-problemloesens-auf-vi-u1",
+              "titel": "Darstellen und Berechnen von Körpern einschließlich Pyramiden- und Kegelstumpf"
+            },
+            {
+              "id": "ma-rs-10-lb4-anwenden-der-schritte-des-problemloesens-auf-vi-u2",
+              "titel": "Herleiten von Formeln"
+            },
+            {
+              "id": "ma-rs-10-lb4-anwenden-der-schritte-des-problemloesens-auf-vi-u3",
+              "titel": "Bestimmen von Wahrscheinlichkeiten und Erwartungswerten"
+            },
+            {
+              "id": "ma-rs-10-lb4-anwenden-der-schritte-des-problemloesens-auf-vi-u4",
+              "titel": "funktionale Zusammenhänge"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-10-wb5",
+      "nummer": 5,
+      "stufe": "rs-10",
+      "titel": "Dynamisieren geometrischer Objekte",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-10-wb5-einblick-gewinnen-in-zentralperspektivische-dar",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in zentralperspektivische Darstellungen",
+          "unterziele": [
+            {
+              "id": "ma-rs-10-wb5-einblick-gewinnen-in-zentralperspektivische-dar-u1",
+              "titel": "Erzeugung von Ortskurven"
+            },
+            {
+              "id": "ma-rs-10-wb5-einblick-gewinnen-in-zentralperspektivische-dar-u2",
+              "titel": "Modularisierung geometrischer Konstruktionen durch Verwendung von Makros"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-10-wb5-gestalten-einer-praesentation",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Präsentation",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-10-wb6",
+      "nummer": 6,
+      "stufe": "rs-10",
+      "titel": "Optimierung",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-10-wb6-anwenden-mathematischer-kenntnisse-auf-optimier",
+          "operator": "Anwenden",
+          "titel": "Anwenden mathematischer Kenntnisse auf Optimierungsprobleme",
+          "unterziele": [
+            {
+              "id": "ma-rs-10-wb6-anwenden-mathematischer-kenntnisse-auf-optimier-u1",
+              "titel": "Funktionen"
+            },
+            {
+              "id": "ma-rs-10-wb6-anwenden-mathematischer-kenntnisse-auf-optimier-u2",
+              "titel": "lineare Ungleichungen"
+            }
+          ]
+        },
+        {
+          "id": "ma-rs-10-wb6-gestalten-einer-praesentation",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Präsentation",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ma-rs-10-wb7",
+      "nummer": 7,
+      "stufe": "rs-10",
+      "titel": "Vermessungsprobleme",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ma-rs-10-wb7-einblick-gewinnen-in-die-nutzung-von-hilfsmitte",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Nutzung von Hilfsmitteln zum Vermessen",
+          "unterziele": []
+        }
+      ]
+    }
+  ]
+}

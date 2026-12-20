@@ -1,0 +1,3443 @@
+{
+  "stufen": [
+    {
+      "id": "kl5-6",
+      "titel": "Klasse 5/6",
+      "klassen": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "hs-7-9",
+      "titel": "Klasse 7–9 (HS)",
+      "klassen": [
+        7,
+        8,
+        9
+      ],
+      "gang": "HS"
+    },
+    {
+      "id": "rs-7-8",
+      "titel": "Klasse 7/8 (RS)",
+      "klassen": [
+        7,
+        8
+      ],
+      "gang": "RS"
+    },
+    {
+      "id": "rs-9-10",
+      "titel": "Klasse 9/10 (RS)",
+      "klassen": [
+        9,
+        10
+      ],
+      "gang": "RS"
+    }
+  ],
+  "kompetenzen": [
+    {
+      "id": "entwickeln-sprachlicher-kompetenzen",
+      "stufe": "hs-7-9",
+      "position": 1,
+      "titel": "Entwickeln sprachlicher Kompetenzen",
+      "text": "Im Englischunterricht des Hauptschulbildungsganges werden bis zum Ende der Klassenstufe 9 elementare Formen der Sprachrezeption, Sprachproduktion und der Sprachmittlung entwickelt. Besonderes Augenmerk ist dabei auf Anwendungsorientierung sowie deutliche Berücksichtigung des weiteren Bildungsweges und des Berufslebens der Schüler zu legen.",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Mündliche kommunikative Fertigkeiten"
+        },
+        {
+          "ebene": 3,
+          "titel": "Hör und Hör-/Sehverstehen und Umgang mit Texten",
+          "text": "Die Schüler können",
+          "punkte": [
+            "sich auf unterschiedliche Sprecher und Hörsituationen einstellen",
+            "Kernaussagen einfacher und komplexer Äußerungen in gängigen Aussprachestandards verstehen, wenn deutlich gesprochen wird und es um vorhersehbare Alltagsangelegenheiten oder um Dinge von ganz unmittelbarer Bedeutung geht",
+            "visuelle Hilfen sowie Kontext, Mimik, Gestik, Stimmstärke und Intonation zum Verstehen nutzen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "An Gesprächen teilnehmen",
+          "text": "Die Schüler können",
+          "punkte": [
+            "an Gesprächen teilnehmen, die ihre Erfahrungswelt betreffen und zur Orientierung im Alltag dienen",
+            "in einfacher Form und unter Verwendung von Mimik und Gestik eigene Meinungen, Vorstellungen und Gefühle mitteilen und Fragen stellen",
+            "mit Hilfe von fertigen, memorierten Wendungen darum bitten, nicht verstandene Äußerungen zu erklären"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Zusammenhängendes Sprechen",
+          "text": "Die Schüler können",
+          "punkte": [
+            "unter Nutzung von sprachlichen und nichtsprachlichen Hilfen (z. B. Notizen, Grafiken, Bilder, Realien, Tabellen, Mimik, Gestik) in kurzer, einfach strukturierter Form erzählen, berichten und beschreiben",
+            "kurze, vorbereitete Präsentationen zu einem vertrauten Thema unter Nutzung traditioneller und digitaler Medien vortragen",
+            "ihre Meinung in einfacher Weise äußern und z. T. begründen und erklären"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Schriftliche kommunikative Fertigkeiten"
+        },
+        {
+          "ebene": 3,
+          "titel": "Leseverstehen und Umgang mit Texten",
+          "text": "Die Schüler",
+          "punkte": [
+            "kennen verschiedenartige Textsorten (s. Anhang) und nutzen sie z. T. selbstständig",
+            "können Inhalte einfacher Texte mit überwiegend bekannter Lexik erfassen",
+            "können konkrete, vorhersehbare Informationen in einfachen fiktionalen und nichtfiktionalen Texten auffinden und wiedergeben"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Schreiben",
+          "text": "Die Schüler können",
+          "punkte": [
+            "unter Nutzung sprachlicher Vorgaben einfache Texte zu ihren persönlichen Lebensumständen verfassen",
+            "in kurzen, einfachen Notizen Sachinformationen weitergeben",
+            "mit elementaren sprachlichen Mitteln kurze Beschreibungen von Ereignissen und Sachverhalten aus ihrer Erfahrungswelt geben",
+            "einfach strukturierte Geschichten verfassen"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Fähigkeit zur Sprachmittlung",
+          "text": "Die Schüler können",
+          "punkte": [
+            "in Alltagssituationen vermittelnd agieren (mündlich oder schriftlich)",
+            "einfache sprachliche Äußerungen und Texte sinngemäß von der einen in die andere Sprache übertragen"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Beherrschen sprachlicher Mittel und Sprachbewusstheit",
+          "text": "Der Schwerpunkt des Unterrichts im Hauptschulbildungsgang liegt auf der ausreichend korrekten Beherrschung der sprachlichen Mittel. Im Vordergrund steht stets die gelungene Kommunikation."
+        },
+        {
+          "ebene": 3,
+          "titel": "Wortschatz",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über einen elementaren Wortschatz, der es ihnen ermöglicht, in vertrauten Situationen zu ihnen bekannten Themenbereichen hinreichend situationsgerecht und verständlich zu formulieren. Die rezeptive Verfügbarkeit geht entscheidend über die produktive Anwendung hinaus",
+            "kennen Strukturierungsmöglichkeiten des Wortschatzes und können diese zur Erweiterung des individuellen Vokabulars anwenden",
+            "können phonetisch nachvollziehbar und hinreichend verständlich Wörter und Wendungen schriftlich wiedergeben"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Aussprache und Intonation",
+          "text": "Die Schüler",
+          "punkte": [
+            "können verschiedenartige englische Laute unterscheiden",
+            "nähern sich der authentischen Norm soweit, dass es auf Wortebene nicht zu Missverständnissen kommt",
+            "verwenden die richtige Intonation bei einzelnen Satzarten (z. B. Fragestellung)",
+            "kennen Möglichkeiten zur Erschließung und Wiederholung der Aussprache von Lexik und verwenden sie zur Erarbeitung unbekannter und nicht mehr erschließbarer Wörter"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Grammatik",
+          "text": "Die Schüler können",
+          "punkte": [
+            "ausgewählte Strukturen intentions- und situationsgerecht verwenden",
+            "Aussagen, Fragen und Aufforderungen in bejahter und verneinter Form verstehen und formulieren",
+            "Handlungen, Ereignisse und Sachverhalte als gegenwärtig, vergangen, zukünftig oder zeitlos erkennen und wiedergeben",
+            "grundlegende örtliche, zeitliche und logische Bezüge erkennen und herstellen, Zugehörigkeit benennen",
+            "Personen, Sachen oder Sachverhalte benennen und beschreiben",
+            "einfache Bedingungen formulieren",
+            "Gefühle, Meinungen, Vorlieben und Abneigungen äußern",
+            "Handlungen und Ereignisse mit Blick auf den Urheber erkennen/verstehen"
+          ]
+        }
+      ],
+      "nachweis": null
+    },
+    {
+      "id": "entwickeln-kultureller-kompetenzen",
+      "stufe": "hs-7-9",
+      "position": 2,
+      "titel": "Entwickeln kultureller Kompetenzen",
+      "text": "",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Soziokulturelles Wissen",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über grundlegendes Orientierungswissen bezüglich der Alltagskultur, sprachlicher und gesellschaftlicher Konventionen in ausgewählten englischsprachigen Ländern",
+            "kennen Stereotype und Klischees und setzen sich mit ihnen kritisch auseinander"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Interkulturelles Bewusstsein und interkulturelle Handlungsfähigkeit",
+          "text": "Die Schüler",
+          "punkte": [
+            "sind aufgeschlossen und bereit, sich mit anderen Kulturen auseinander zu setzen und sie mit der eigenen zu vergleichen",
+            "verfügen über eine kulturelle Sensibilität, die es ihnen erlaubt, das eigene kulturelle Wertesystem nicht als das allein gültige anzusehen",
+            "können sich in wichtigen Situationen kulturspezifisch angemessen verhalten"
+          ]
+        }
+      ],
+      "nachweis": null
+    },
+    {
+      "id": "entwickeln-von-kompetenzen-zum-erwerb-und-gebrauch-einer-fremdsprache",
+      "stufe": "hs-7-9",
+      "position": 3,
+      "titel": "Entwickeln von Kompetenzen zum Erwerb und Gebrauch einer Fremdsprache",
+      "text": "",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Methodenkompetenz",
+          "text": "Die Schüler",
+          "punkte": [
+            "sind fähig zur Selbsteinschätzung hinsichtlich ihrer sprachlichen Fähigkeiten und ihres individuellen Lernfortschritts",
+            "können Formen der Selbstbewertung und Selbstdarstellung anwenden",
+            "nehmen in Ansätzen die Bedeutung persönlich erfolgreicher Lernbedingungen und Lernweisen wahr und nutzen sie zum Teil zur Entwicklung und Optimierung eigener Lerntechniken und Lernstrategien",
+            "nutzen traditionelle und digitale Nachschlagewerke zu Wortschatz und Grammatik sowie Lernhilfen",
+            "können Lern- und Arbeitstechniken zur Wortschatzarbeit anwenden",
+            "können wesentliche Gedanken von Gehörtem oder Gelesenem in Stichwörtern festhalten",
+            "beherrschen elementare Techniken zur Texterschließung, -bearbeitung und -erstellung"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Medienkompetenz",
+          "text": "Die Schüler können",
+          "punkte": [
+            "multimediale Lernmittel und Lernhilfen nutzen",
+            "einfache Sachverhalte und Arbeitsergebnisse mit traditionellen und modernen Präsentationsmedien dokumentieren und präsentieren",
+            "das medienspezifische englische Vokabular verstehen und verarbeiten",
+            "im Internet recherchieren und die gewonnenen Informationen mit Hilfestellungen kritisch auswerten"
+          ]
+        }
+      ],
+      "nachweis": null
+    },
+    {
+      "id": "entwickeln-sprachlicher-kompetenzen",
+      "stufe": "kl5-6",
+      "position": 1,
+      "titel": "Entwickeln sprachlicher Kompetenzen",
+      "text": "",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Mündliche kommunikative Fertigkeiten"
+        },
+        {
+          "ebene": 3,
+          "titel": "Hör- und Hör-/Sehverstehen und Umgang mit Texten",
+          "text": "Die Schüler können",
+          "punkte": [
+            "einfache sprachliche Äußerungen und kürzere verschiedenartige Hörtexte bzw. Hör-/Sehtexte (s. Anhang) mit weitgehend bekanntem Sprachmaterial in normalem Sprechtempo verstehen",
+            "den Unterrichtsgesprächen folgen",
+            "Erläuterungen von Spielszenen, Spielen, situativen Handlungssequenzen, Aufgabenstellungen verstehen",
+            "authentische Materialien innerhalb der thematischen Lernbereiche nutzen",
+            "aus Texten, die sich auf ihre Erfahrungswelt beziehen, Global- und Detailinformationen entnehmen",
+            "Kontexthilfen wie Gestik, Mimik, Stimmstärke, Intonation und Visualisierungshilfen zum Verstehen nutzen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "An Gesprächen teilnehmen",
+          "text": "Die Schüler können",
+          "punkte": [
+            "an kurzen Gesprächen teilnehmen, die ihre unmittelbare Erfahrungswelt betreffen",
+            "Kontakte aufnehmen und beenden",
+            "Grundbefindlichkeiten ausdrücken",
+            "zustimmen und ablehnen",
+            "sich und andere vorstellen",
+            "Auskünfte geben und einholen",
+            "in einfacher Weise am Unterrichtsgespräch teilnehmen",
+            "Probleme in einfacher Form verbalisieren und auf Fragen und Anweisungen situationsangemessen und sprachlich richtig reagieren"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Zusammenhängendes Sprechen",
+          "text": "Die Schüler können",
+          "punkte": [
+            "in bekannten Situationen unter Nutzung von sprachlichen und nichtsprachlichen Hilfen erzählen, berichten und beschreiben"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Schriftliche kommunikative Fertigkeiten"
+        },
+        {
+          "ebene": 3,
+          "titel": "Leseverstehen und Umgang mit Texten",
+          "text": "Die Schüler können",
+          "punkte": [
+            "altersangemessene, verschiedenartige Textsorten traditioneller und digitaler Medien (s. Anhang) selbstständig lesen, die aus ihrer persönlichen Erfahrungswelt und ihren Neigungen basieren",
+            "Inhalte und Informationen aus einfachen Texten mit weitgehend bekanntem Sprachmaterial je nach Intention global (skimming) oder selektiv (scanning) entnehmen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Schreiben",
+          "text": "Die Schüler können",
+          "punkte": [
+            "Sachverhalte aus ihrer Erfahrungswelt strukturiert, formal und sprachlich richtig verfassen",
+            "vielfältige Textsorten nach Vorgaben in einfacher Form und weitgehend sprachlich korrekt verfassen"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Fähigkeit zur Sprachmittlung",
+          "text": "Die Schüler können in einfachen Alltagssituationen vermitteln."
+        },
+        {
+          "ebene": 2,
+          "titel": "Beherrschen sprachlicher Mittel und Sprachbewusstheit"
+        },
+        {
+          "ebene": 3,
+          "titel": "Wortschatz",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über einen elementaren Wortschatz, der es ihnen ermöglicht, in Alltagssituationen und zu ihnen bekannten Themenbereichen situationsgerecht, verständlich und weitgehend korrekt zu formulieren",
+            "können Wörter buchstabieren und kennen die Orthografie des produktiven Wortschatzes",
+            "können Sätze mit Konnektoren (and, but, that is why, so, first, then, after that, at last, in the end, because) zu einem treffenden und lebendigen Text verknüpfen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Aussprache und Intonation",
+          "text": "Die Schüler",
+          "punkte": [
+            "können verschiedenartige englische Laute unterscheiden (z. B. Vokale, Stimmhaftigkeit, Stimmlosigkeit, Kurzformen)",
+            "kennen die Laute der Received Pronunciation und wenden sie weitgehend korrekt an",
+            "kennen Intonationsgrundmuster auf Wortebene (Wortbetonungsmuster, Bindungen) und auf Satzebene (Bitten, Aufforderungen, Fragen, Mitteilungen, Feststellungen)",
+            "kennen Möglichkeiten zur Erschließung und Wiederholung der Aussprache von Lexik"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Grammatik",
+          "text": "Die Schüler können",
+          "punkte": [
+            "Sachverhalte, Handlungen und Ereignisse als gegenwärtig, vergangen, zukünftig oder möglich darstellen",
+            "Fragen, Antworten und Aufforderungen, (bejahte und verneinte) Aussagen den englischen Satzbildungsregeln entsprechend formulieren",
+            "Vergleiche anstellen",
+            "Aufforderungen, Bitten, Wünsche, Erlaubnis, Verbote und Fähigkeiten ausdrücken",
+            "Vorlieben und Abneigungen ausdrücken",
+            "Ort, Zeit und Gründe angeben",
+            "Zugehörigkeit, Mengen und Reihenfolge angeben"
+          ]
+        }
+      ],
+      "nachweis": null
+    },
+    {
+      "id": "entwickeln-kultureller-kompetenzen",
+      "stufe": "kl5-6",
+      "position": 2,
+      "titel": "Entwickeln kultureller Kompetenzen",
+      "text": "",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Soziokulturelles Wissen",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über Orientierungswissen bezüglich der Alltagskultur ausgewählter englischsprachiger Länder, insbesondere Großbritanniens (z. B. Lebensweise, Feste, Bräuche, Gegenden, Sehenswürdigkeiten)",
+            "gewinnen exemplarische und authentische Einblicke in andere Lebenswirklichkeiten und vergleichen diese mit ihren eigenen"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Interkulturelles Bewusstsein und interkulturelle Handlungsfähigkeit",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über Offenheit gegenüber anderen Lebensweisen",
+            "sind sich eigener und fremder Verhaltensweisen und Lebensformen bewusst",
+            "verfügen über eine kulturelle Sensibilität, die es ihnen erlaubt, das eigene kulturelle Wertesystem mit anderen zu vergleichen"
+          ]
+        }
+      ],
+      "nachweis": null
+    },
+    {
+      "id": "entwickeln-von-kompetenzen-zum-erwerb-und-gebrauch-einer-fremdsprache",
+      "stufe": "kl5-6",
+      "position": 3,
+      "titel": "Entwickeln von Kompetenzen zum Erwerb und Gebrauch einer Fremdsprache",
+      "text": "",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Methodenkompetenz",
+          "text": "Die Schüler",
+          "punkte": [
+            "sind unter Anleitung zunehmend fähig zur Selbsteinschätzung hinsichtlich der sprachlichen Fähigkeiten und des individuellen Fortschritts",
+            "erlernen Formen der Selbstbewertung und Selbstdarstellung (autonomes Lernen)",
+            "sind fähig zu selbstständiger Arbeit, Partner- und Teamarbeit",
+            "beherrschen erste Texterschließungsstrategien (z.B. pictures, titles, captions, keywords)",
+            "können zunehmend unbekannte Wörter aus dem Kontext erschließen",
+            "können Aussprache und Bedeutung von Wortschatz traditionell und digital nachschlagen",
+            "kennen verschiedene Möglichkeiten der Wortschatzsicherung (z.B. Vokabelkartei, Vokabelheft und Lernprogramme) und nutzen regelmäßig die für sie geeignete Form",
+            "beherrschen individuelle und partnerschaftliche Lerntechniken zum Wortschatz",
+            "können Wortschatz umwälzen und strukturieren (z. B. mind map, Hierarchisierungen, Wortfelder)",
+            "können grammatische Anhänge von Lehrwerken bzw. andere altersgemäße Nachschlagemöglichkeiten zur Grammatik nutzen",
+            "können zunehmend wesentliche Gedanken von gehörten oder gelesenen Texten durch Notieren von Stichwörtern festhalten (note taking)",
+            "beherrschen Strategien zum Nachfragen und zum Ausgleich von Defiziten"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Medienkompetenz",
+          "text": "Die Schüler können",
+          "punkte": [
+            "englischsprachige multimediale Lernmittel unter Anleitung nutzen",
+            "einfache Visualisierungstechniken anwenden",
+            "einfache Sachverhalte und Arbeitsergebnisse mit traditionellen und modernen Präsentationsmedien dokumentieren und präsentieren"
+          ]
+        }
+      ],
+      "nachweis": null
+    },
+    {
+      "id": "entwickeln-sprachlicher-kompetenzen",
+      "stufe": "rs-7-8",
+      "position": 1,
+      "titel": "Entwickeln sprachlicher Kompetenzen",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Mündliche kommunikative Fertigkeiten",
+          "punkte": []
+        },
+        {
+          "ebene": 3,
+          "titel": "Hör und Hör-/Sehverstehen und Umgang mit Texten",
+          "text": "Die Schüler können",
+          "punkte": [
+            "einfache und komplexere Äußerungen in gängigen Aussprachestandards mit bekanntem und zunehmend unbekanntem Sprachmaterial bei normalem Sprechtempo verstehen",
+            "durch intensive Hörerfahrung verschiedenartigen Hör- und Hör-/Sehtexten in verschiedenen Präsentationsformen Global- und Detailinformationen entnehmen, wenn es sich um vertraute Themen handelt",
+            "sich auf unterschiedliche Sprecher und vielfältige Hörsituationen einstellen",
+            "Gehörtes mit dem allgemeinen Vorwissen vergleichen und so aus partiell Verstandenem auf den Gesamtsinn schließen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "An Gesprächen teilnehmen",
+          "text": "Die Schüler können",
+          "punkte": [
+            "an Gesprächen teilnehmen, die überwiegend ihre Erfahrungswelt betreffen",
+            "Gesprächsstrategien anwenden und dabei Meinungen und Standpunkte gemäß ihres Kenntnisstandes und ihres Alters äußern, eigene Vorstellungen und Gefühle mitteilen, Kommunikationsprobleme überwinden und eigene Kommunikationsbedürfnisse verbalisieren",
+            "unter Verwendung zunehmend differenzierter Ausdrucksweisen spontan sprachlich reagieren",
+            "am Unterrichtsdiskurs und der Planung diverser Vorhaben teilnehmen und dabei Vorschläge machen, diese in einfacher Form begründen, einfache Kommentare abgeben, Bedenken äußern und Rückfragen stellen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Zusammenhängendes Sprechen",
+          "text": "Die Schüler können",
+          "punkte": [
+            "unter gezielter Nutzung von sprachlichen und nichtsprachlichen Hilfen (z. B. Texte, Notizen, Grafiken, Tabellen, Bilder, Realien, Mimik, Gestik) situations-, adressaten-, und intentionsgerecht erzählen, berichten und beschreiben und sich zunehmend differenzierter ausdrücken",
+            "Hauptgedanken rezipierter Texte darstellen",
+            "kurze, vorbereitete Präsentationen zu einem vertrauten Thema unter Nutzung traditioneller und digitaler Medien verständlich vortragen",
+            "ihre Meinung in einfacher Weise äußern, begründen oder erklären"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Schriftliche kommunikative Fertigkeiten",
+          "punkte": []
+        },
+        {
+          "ebene": 3,
+          "titel": "Leseverstehen und Umgang mit Texten",
+          "text": "Die Schüler kennen",
+          "punkte": [
+            "verschiedenartige traditionelle und digitale Textsorten (s. Anhang) und können sie auf ihren Gebrauchswert hin prüfen und zunehmend selbstständig nutzen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Leseverstehen und Umgang mit Texten",
+          "text": "Die Schüler können",
+          "punkte": [
+            "Inhalte und Informationen aus zunehmend komplexeren sowie authentischen Texten mit einem steigenden Anteil unbekannten Sprachmaterials je nach Intention global (skimming), selektiv (scanning) oder im Detail entnehmen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Schreiben",
+          "text": "Die Schüler können",
+          "punkte": [
+            "schriftliche Texte aus ihrer Interessen- und Erfahrungswelt strukturiert und weitgehend sprachlich korrekt verfassen",
+            "Texte unterschiedlicher Art und Absicht mit oder ansatzweise ohne Vorgaben adressaten-, wirkungs- und situationsgerecht verfassen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Fähigkeit zur Sprachmittlung",
+          "text": "Die Schüler können",
+          "punkte": [
+            "in Alltagssituationen vermitteln",
+            "persönliche Texte und einfache Sachtexte sowie Redeabsichten in zweisprachigen Situationen übertragen"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Beherrschen sprachlicher Mittel und Sprachbewusstheit",
+          "punkte": []
+        },
+        {
+          "ebene": 3,
+          "titel": "Wortschatz",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über einen Wortschatz, der es ihnen ermöglicht, in Alltagssituationen und zu ihnen bekannten Themenbereichen situationsgerecht, verständlich und weitgehend korrekt zu formulieren",
+            "verfügen über lexikalische Mittel der Satz- und Textverknüpfung",
+            "kennen Strukturierungsmöglichkeiten des Wortschatzes nach Wortfamilien, Synonymen, Antonymen, Wortfeldern",
+            "kennen Wortbildungsregeln und wenden diese an",
+            "können grundlegende Regeln der Orthografie anwenden"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Aussprache und Intonation",
+          "text": "Die Schüler können",
+          "punkte": [
+            "verschiedenartige englische Laute unterscheiden",
+            "das englische Lautsystem nach britischem oder amerikanischem Standard weitgehend korrekt artikulieren",
+            "die richtige Intonation bei verschiedenen Satzarten verwenden"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Aussprache und Intonation",
+          "text": "Die Schüler kennen",
+          "punkte": [
+            "Möglichkeiten der Erschließung von Aussprachevarianten unbekannter Lexik"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Grammatik",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über grundlegende grammatische Strukturen und Formen, die zur Verständigung in der Zielsprache erforderlich sind",
+            "können Sachverhalte, Handlungen und Ereignisse als gegenwärtig, vergangen, zukünftig oder möglich, mehrere Geschehnisse als gleichzeitig oder aufeinander folgend ausdrücken",
+            "können Personen, Sachen oder Sachverhalte benennen und beschreiben",
+            "können Personen, Sachen oder Sachverhalte hinsichtlich Anzahl und Zugehörigkeit benennen",
+            "können Handlungen und Ereignisse mit Blick auf den Urheber oder die von der Handlung betroffene Person oder Sache darstellen",
+            "können Annahmen, Hypothesen oder Bedingungen formulieren",
+            "können Gefühle und Meinungen äußern"
+          ]
+        }
+      ],
+      "nachweis": {}
+    },
+    {
+      "id": "entwickeln-kultureller-kompetenzen",
+      "stufe": "rs-7-8",
+      "position": 2,
+      "titel": "Entwickeln kultureller Kompetenzen",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Soziokulturelles Wissen",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über Orientierungswissen bezüglich der Alltagskultur, der sprachlichen und gesellschaftlichen Konventionen in englischsprachigen Ländern",
+            "kennen Stereotype und Klischees und setzen sich mit ihnen kritisch auseinander"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Interkulturelles Bewusstsein und interkulturelle Handlungsfähigkeit",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen zunehmend über kulturelle Sensibilität, interkulturelle Gesprächsfähigkeit und Offenheit gegenüber anderen Kulturen",
+            "sind sich eigener und fremder Verhaltensweisen, Lebensformen und Wertvorstellungen durch den Erwerb interkulturellen Orientierungswissens zunehmend bewusst",
+            "können sich in wichtigen Situationen kulturspezifisch angemessen verhalten",
+            "sind fähig, altersgemäß und angemessen im Rahmen der Themen der Lernbereiche zu kommunizieren",
+            "sind fähig zu internationaler Kommunikation und Kooperation in Alltagssituationen"
+          ]
+        }
+      ],
+      "nachweis": {}
+    },
+    {
+      "id": "entwickeln-von-kompetenzen-zum-erwerb-und-gebrauch-einer-fremdsprache",
+      "stufe": "rs-7-8",
+      "position": 3,
+      "titel": "Entwickeln von Kompetenzen zum Erwerb und Gebrauch einer Fremdsprache",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Methodenkompetenz",
+          "text": "Die Schüler",
+          "punkte": [
+            "entwickeln durch Sprachanwendung in Realsituationen und bei persönlichen Kontakten ein Bewusstsein für den hohen kommunikativen Wert des Englischen",
+            "sind fähig zur Selbsteinschätzung hinsichtlich ihrer sprachlichen Fähigkeiten und ihres individuellen Fortschritts",
+            "nehmen die Bedeutung persönlich erfolgreicher Lernbedingungen und Lernweisen wahr und nutzen sie zur Entwicklung und Optimierung eigener Lerntechniken und Lernerstrategien",
+            "nutzen traditionelle und digitale Medien zum Erschließen von Wortschatz und grammatischen Sachverhalten",
+            "können zum Wortschatzerwerb und zur Wortschatzerweiterung besondere Lern- und Arbeitstechniken (z. B. Umschreibungstechnik, Wortableitungen, Wortfelder, Wortfamilien, mind maps, Synonym, Antonym) anwenden",
+            "können wesentliche Gedanken von gehörten oder gelesenen Texten durch Notieren von Stichwörtern festhalten (note-taking)",
+            "können Stichpunkte für die inhaltliche Vorbereitung eigener fremdsprachlicher Gestaltungsvorhaben sammeln, gliedern, sichten und ordnen (note-making)",
+            "beherrschen Texterschließungsstrategien (z. B. key words, outlines, high-lighting)"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Medienkompetenz",
+          "text": "Die Schüler können",
+          "punkte": [
+            "multimediale Lernmittel und Lernhilfen selbstständig nutzen",
+            "elektronische Kommunikationsmittel effektiv nutzen",
+            "verschiedene Visualisierungstechniken anwenden",
+            "im Internet recherchieren und die gewonnenen Informationen mit Hilfestellungen kritisch auswerten",
+            "Sachverhalte und Arbeitsergebnisse mit traditionellen und digitalen Präsentationsmedien dokumentieren und präsentieren"
+          ]
+        }
+      ],
+      "nachweis": {}
+    },
+    {
+      "id": "entwickeln-sprachlicher-kompetenzen",
+      "stufe": "rs-9-10",
+      "position": 1,
+      "titel": "Entwickeln sprachlicher Kompetenzen",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Mündliche kommunikative Fertigkeiten",
+          "punkte": []
+        },
+        {
+          "ebene": 3,
+          "titel": "Hör und Hör-/Sehverstehen und Umgang mit Texten",
+          "text": "Die Schüler",
+          "punkte": [
+            "verstehen einfache und komplexere Äußerungen in gängigen Aussprachestandards und weiteren internationalen, nationalen und regionalen Varianten bei normalem Sprechtempo",
+            "können nach intensiver Hörerfahrung mit traditionellen und digitalen Medienarten Texte global verstehen und gezielt Detailinformationen entnehmen",
+            "können beim Zuhören erkennen, welche Standpunkte und Haltungen die Sprecher vertreten und dabei Tatsachen und Meinungen unterscheiden"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "An Gesprächen teilnehmen",
+          "text": "Die Schüler können",
+          "punkte": [
+            "die meisten Situationen, die im Zusammenhang mit Reisen auftreten, bewältigen und dabei Problemlösungen aushandeln",
+            "auch spontan an Gesprächen über vertraute Themen teilnehmen, diese initiieren, steuern, aufrechterhalten und beenden",
+            "Gesprächsstrategien anwenden und dabei Anweisungen, Bitten, Wünsche, Absichten und Erwartungen äußern, Fragen stellen und beantworten, Meinungen und Standpunkte vertreten und begründen und eigene Vorstellungen und Gefühle mitteilen",
+            "Vermutungen und Hypothesen diskutieren",
+            "in einem Interview konkrete Auskünfte geben",
+            "Höflichkeit, Rücksichtnahme und Behutsamkeit im Diskurs sprachlich angemessen umsetzen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Zusammenhängendes Sprechen",
+          "text": "Die Schüler können",
+          "punkte": [
+            "sich so äußern, dass Sinn und Mitteilungsabsicht erkannt und im Wesentlichen verstanden werden",
+            "unter Nutzung sprachlicher und nichtsprachlicher Hilfen situations- adressaten- und intentionsgerecht erzählen, berichten, darstellen, beschreiben und ihre Standpunkte begründen/erläutern",
+            "rezipierte Texte zusammenfassen",
+            "vorbereitet komplexe Sachverhalte und Arbeitsergebnisse unter Zuhilfenahme traditioneller und digitaler Medien präsentieren und dabei Grafiken, Tabellen, Diagramme, Collagen usw. verständlich erläutern"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Schriftliche kommunikative Fertigkeiten",
+          "punkte": []
+        },
+        {
+          "ebene": 3,
+          "titel": "Leseverstehen und Umgang mit Texten",
+          "text": "Die Schüler kennen",
+          "punkte": [
+            "vielfältige Arten von vorrangig authentischen Sach-, Gebrauchs- und literarischen Texten und können sie selbstständig nutzen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Leseverstehen und Umgang mit Texten",
+          "text": "Die Schüler können",
+          "punkte": [
+            "aus komplexeren traditionellen und digitalen Texten und Textensembles je nach Intention Inhalte und Informationen global (skimming), selektiv (scanning) oder im Detail entnehmen",
+            "adaptierten und nichtadaptierten Texten Hauptaussagen sowie Haltung und Standpunkt des Autors entnehmen und dabei zwischen Meinungen und Tatsachen unterscheiden",
+            "verschiedene Texte zum gleichen Thema auf ihren Informationsgehalt hin vergleichen und auf ihren Gebrauchswert prüfen",
+            "verschiedene Textsorten auf ihren Aufbau und ihre Funktionsweise hin untersuchen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Schreiben",
+          "text": "Die Schüler können",
+          "punkte": [
+            "Texte unterschiedlicher Art und Absicht nach Vorgaben oder auch frei adressaten-, situations- und intentionsgerecht verfassen",
+            "schriftliche Texte zu Themen aus ihrer Interessen- und Erfahrungswelt in berichtender, erzählender, beschreibender, argumentativer und wertender Form strukturiert und sprachlich weitgehend korrekt verfassen"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Fähigkeit zur Sprachmittlung",
+          "text": "Die Schüler können",
+          "punkte": [
+            "in Alltagssituationen sprachmittelnd agieren",
+            "persönliche und einfache Sach- und Gebrauchstexte sinngemäß übertragen"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Beherrschen sprachlicher Mittel und Sprachbewusstheit",
+          "punkte": []
+        },
+        {
+          "ebene": 3,
+          "titel": "Wortschatz",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über einen ausreichend großen Wortschatz zur sprachlichen Bewältigung kommunikativer Alltagssituationen sowie ihnen vertrauter Themen aus ihrem Interessen- und Erfahrungsbereich",
+            "verfügen über lexikalische Mittel der Satz- und Textverknüpfung",
+            "können grundlegende Regeln der englischen Orthografie anwenden"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Aussprache und Intonation",
+          "text": "Die Schüler",
+          "punkte": [
+            "können die verschiedenen englischen Laute unterscheiden und artikulieren, englische Wörter und Sätze kommunikationsgerecht äußern und grundlegende Intonationsmuster anwenden",
+            "kennen britische, amerikanische und ggf. weitere nationale und regionale Aussprachevarianten",
+            "beherrschen Möglichkeiten der Erschließung von Aussprachevarianten unbekannter Lexik"
+          ]
+        },
+        {
+          "ebene": 3,
+          "titel": "Grammatik",
+          "text": "Die Schüler können",
+          "punkte": [
+            "sich in vertrauten Situationen ausreichend korrekt verständigen",
+            "die Vor- und Nachzeitigkeit von Handlungen und Ereignissen zum Ausdruck bringen",
+            "können Handlungen und Ereignisse mit Blick auf den Urheber oder die von der Handlung betroffene Person oder Sache darstellen",
+            "Personen, Tiere, Dinge, Sachverhalte und situative Umstände näher beschreiben",
+            "Vergleiche anstellen",
+            "komplexere Sachverhalte mit zeitlichen, Ursache-Wirkung-, Grund-Folge- oder Bedingung-Folge-Beziehungen in Satzgefügen formulieren",
+            "Geschehen und Sachverhalte als real, in der Wirklichkeit möglich, nur in der Vorstellung denkbar, wahrscheinlich oder unmöglich kennzeichnen",
+            "sich in Gesprächen mitteilen bzw. auf das beziehen, was Dritte gesagt haben",
+            "Konstruktionen mit infiniten Verbformen erkennen und zur Vereinfachung bzw. Verkürzung von Satzgefügen einsetzen"
+          ]
+        }
+      ],
+      "nachweis": {}
+    },
+    {
+      "id": "entwickeln-kultureller-kompetenzen",
+      "stufe": "rs-9-10",
+      "position": 2,
+      "titel": "Entwickeln kultureller Kompetenzen",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Soziokulturelles Wissen",
+          "text": "Die Schüler",
+          "punkte": [
+            "verfügen über Erkenntnisse und Einsichten bezüglich landeskundlicher, politischer und sozialer Sachverhalte, Fragen und Probleme englischsprachiger Länder",
+            "wissen, dass es kulturelle Gemeinsamkeiten und Unterschiede zwischen Deutschland und anderen Ländern gibt, dass jedoch auch innerhalb jedes dieser Länder kulturelle Vielfalt herrscht und dass durch näheres Kennen lernen des jeweiligen Landes bzw. der anderen Kultur stereotype Auffassungen differenzierten Sichtweisen weichen und die eigene Kultur bewusster wahrgenommen wird"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Interkulturelles Bewusstsein und interkulturelle Handlungsfähigkeit",
+          "text": "Die Schüler",
+          "punkte": [
+            "haben eine kulturelle Sensibilität entwickelt, die es ihnen erlaubt, die eigene kulturelle Sichtweise und das eigene kulturelle Wertesystem nicht als das allein gültige anzusehen",
+            "können mit anderen Kulturen so verkehren, dass interkulturelle Missverständnisse oder Konfliktsituationen durch gegenseitiges Verständnis einvernehmlich geklärt werden können"
+          ]
+        }
+      ],
+      "nachweis": {}
+    },
+    {
+      "id": "entwickeln-von-kompetenzen-zum-erwerb-und-gebrauch-einer-fremdsprache",
+      "stufe": "rs-9-10",
+      "position": 3,
+      "titel": "Entwickeln von Kompetenzen zum Erwerb und Gebrauch einer Fremdsprache",
+      "abschnitte": [
+        {
+          "ebene": 2,
+          "titel": "Methodenkompetenz",
+          "text": "Die Schüler",
+          "punkte": [
+            "haben in erkennbarem Maße die Fähigkeit entwickelt, persönlich erfolgreiche Lernbedingungen und Lernweisen wahrzunehmen",
+            "sind fähig zur Selbsteinschätzung hinsichtlich der sprachlichen Fähigkeiten und des individuellen Fortschritts",
+            "nutzen diese zur Entwicklung und Optimierung eigener Lerntechniken und Lernerstrategien",
+            "können die Struktur und den Kontext unbekannter Wörter zur Erschließung ihrer Bedeutung und ihrer Wortart heranziehen",
+            "können traditionelle und digitale Nachschlagewerke selbstständig benutzen",
+            "verfügen über Techniken des Wortschatzerwerbs und der Wortschatzerweiterung",
+            "können Texten inhaltliche Zusammenhänge entnehmen und graphisch darstellen sowie Tabellen, Diagramme und schematische Übersichten zusammenhängend versprachlichen",
+            "beherrschen Techniken zur Texterschließung, -bearbeitung und -erstellung"
+          ]
+        },
+        {
+          "ebene": 2,
+          "titel": "Medienkompetenz",
+          "text": "Die Schüler können",
+          "punkte": [
+            "multimediale Lernmittel zur Übung und Festigung von Aussprache, Wortschatz, Strukturen und Formen sowie zur Schulung des Hör- und Leseverstehens ohne Anleitung verwenden",
+            "verfügen über Techniken der Nutzung englischsprachiger Quellen in gedruckter und elektronischer Form zur Informationsgewinnung",
+            "können Informationen, Sachverhalte und Arbeitsergebnisse unter Einbeziehung moderner Medien aufbereiten, kritisch bewerten, darstellen, präsentieren und weitergeben"
+          ]
+        }
+      ],
+      "nachweis": {}
+    }
+  ],
+  "lernbereiche": [
+    {
+      "id": "en-kl5-6-lb1-me-and-others",
+      "nummer": 1,
+      "stufe": "kl5-6",
+      "titel": "Me and others",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb1-einblick-gewinnen-in-familienleben",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Familienleben englischsprachiger Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb1-kennen-und-beherrschen-sprachlicher-mittel-zum",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Darstellen von Familien und deren Alltag",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb1-anwenden-sprachlicher-mittel-in-vorstellungs",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel in Vorstellungs- und Begegnungssituationen",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb1-einblick-gewinnen-in-das-alltagsleben",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Alltagsleben englischsprachiger Schüler",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb1-anwenden-sprachlicher-mittel-zum-darstellen-des",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zum Darstellen des eigenen Alltages",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb1-uebertragen-auf-andere-personen",
+          "operator": "Übertragen",
+          "titel": "Übertragen auf andere Personen",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb1-einblick-gewinnen-in-die-vorbereitung-und",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Vorbereitung und Durchführung von Familienfeierlichkeiten",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb1-einblick-gewinnen-in-die-vorbereitung-und-u1",
+              "titel": "Sitten und Bräuche in englischsprachigen Ländern"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb1-beherrschen-sprachlicher-mittel-zur-planung-und",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen sprachlicher Mittel zur Planung und Organisation eigener und schulischer Feiern/Feste",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb1-anwenden-sprachlicher-mittel-auf-persoenliche",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel auf persönliche und schulische Feiern/Feste",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb1-sich-positionieren-zu-unterschiedlichen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu unterschiedlichen Feierlichkeiten und deren Bedeutung",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-lb2-my-world",
+      "nummer": 2,
+      "stufe": "kl5-6",
+      "titel": "My world",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb2-einblick-gewinnen-in-lebensraeume-und",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Lebensräume und Wohnumwelten englischsprachiger Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb2-kennen-und-beherrschen-sprachlicher-mittel-zu",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Wohnort",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb2-kennen-und-beherrschen-sprachlicher-mittel-zu-u1",
+              "titel": "Haus/Wohnung"
+            },
+            {
+              "id": "en-kl5-6-lb2-kennen-und-beherrschen-sprachlicher-mittel-zu-u2",
+              "titel": "Einrichtung"
+            },
+            {
+              "id": "en-kl5-6-lb2-kennen-und-beherrschen-sprachlicher-mittel-zu-u3",
+              "titel": "Gebrauchsgegenständen"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb2-anwenden-sprachlicher-mittel-auf-den",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel auf den persönlichen Bereich",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb2-sich-positionieren-zu-sach-und-oder",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Sach- und/oder Wertvorstellungen im Bereich des Wohnens",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-lb3-life-on-earth",
+      "nummer": 3,
+      "stufe": "kl5-6",
+      "titel": "Life on earth",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb3-kennen-und-beherrschen-sprachlicher-mittel-zu",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Haustieren/Nutztieren",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb3-kennen-und-beherrschen-sprachlicher-mittel-zu-u1",
+              "titel": "Zootieren/Wildtieren"
+            },
+            {
+              "id": "en-kl5-6-lb3-kennen-und-beherrschen-sprachlicher-mittel-zu-u2",
+              "titel": "Aussehen, Lebensweise und Haltung"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb3-anwenden-sprachlicher-mittel",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb3-anwenden-sprachlicher-mittel-u1",
+              "titel": "auf den persönlichen Bereich"
+            },
+            {
+              "id": "en-kl5-6-lb3-anwenden-sprachlicher-mittel-u2",
+              "titel": "auf Herkunft und Lebensbedingungen von Tieren"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb3-sich-positionieren-zur-haltung-von-tieren",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Haltung von Tieren",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb3-kennen-und-beherrschen-sprachlicher-mittel-zu-2",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Monaten/Jahreszeiten",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb3-kennen-und-beherrschen-sprachlicher-mittel-zu-2-u1",
+              "titel": "Wetter"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb3-anwenden-sprachlicher-mittel-zur-darstellung",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung von Wetterbeobachtungen sowie einfacher Prognosen",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb3-kennen-und-beherrschen-sprachlicher-mittel-zu-3",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Pflanzengruppen und ausgewählten Arten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-lb4-education-and-work",
+      "nummer": 4,
+      "stufe": "kl5-6",
+      "titel": "Education and work",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb4-einblick-gewinnen-in-das-alltagsleben-von",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Alltagsleben von Schülern an Schulen im englischen Sprachraum",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb4-kennen-und-beherrschen-sprachlicher-mittel-zur",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung der eigenen Schule",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb4-sich-positionieren-zu-unterschieden-zwischen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Unterschieden zwischen deutschen Schulen und Schulen anderer Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb4-anwenden-sprachlicher-mittel-zur-darstellung",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung von Wunsch- bzw. Zukunftsvorstellungen",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb4-kennen-und-beherrschen-sprachlicher-mittel-zur-2",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung eines Schultages",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb4-anwenden-sprachlicher-mittel-zur-darstellung-2",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung des persönlichen Schultages",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-lb5-healthy-life",
+      "nummer": 5,
+      "stufe": "kl5-6",
+      "titel": "Healthy life",
+      "ustd": 22,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb5-einblick-gewinnen-in-die-lebensfuehrung-von",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Lebensführung von Familien in anderen Ländern",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb5-beherrschen-sprachlicher-mittel-zu-essen-und",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen sprachlicher Mittel zu Essen und Trinken",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb5-beherrschen-sprachlicher-mittel-zu-essen-und-u1",
+              "titel": "Kleidung"
+            },
+            {
+              "id": "en-kl5-6-lb5-beherrschen-sprachlicher-mittel-zu-essen-und-u2",
+              "titel": "Teile des Körpers"
+            },
+            {
+              "id": "en-kl5-6-lb5-beherrschen-sprachlicher-mittel-zu-essen-und-u3",
+              "titel": "sportlicher Betätigung in Zusammenarbeit mit SPO"
+            },
+            {
+              "id": "en-kl5-6-lb5-beherrschen-sprachlicher-mittel-zu-essen-und-u4",
+              "titel": "Hygiene"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb5-anwenden-sprachlicher-mittel-zur-beschreibung",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Beschreibung eigener Lebensgewohnheiten",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb5-anwenden-sprachlicher-mittel-zur-beschreibung-u1",
+              "titel": "Tagesrhythmus"
+            },
+            {
+              "id": "en-kl5-6-lb5-anwenden-sprachlicher-mittel-zur-beschreibung-u2",
+              "titel": "Ernährung"
+            },
+            {
+              "id": "en-kl5-6-lb5-anwenden-sprachlicher-mittel-zur-beschreibung-u3",
+              "titel": "zweckmäßige Kleidung"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb5-sich-positionieren-zu-eigenen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu eigenen Lebensgewohnheiten und denen anderer",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb5-kennen-und-beherrschen-sprachlicher-mittel-zu",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu gesundheitlichen Beschwerden",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb5-anwenden-sprachlicher-mittel-zur-darstellung",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung eigener gesundheitlicher Probleme und deren Vermeidung",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-lb6-me-as-a-consumer",
+      "nummer": 6,
+      "stufe": "kl5-6",
+      "titel": "Me as a consumer",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb6-einblick-gewinnen-in-einkaufsmoeglichkeiten-und",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Einkaufsmöglichkeiten und Einkaufsgewohnheiten in anderen Ländern",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb6-einblick-gewinnen-in-einkaufsmoeglichkeiten-und-u1",
+              "titel": "das Konsumverhalten heute und früher"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb6-kennen-und-beherrschen-sprachlicher-mittel-zu",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Kleidung",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb6-kennen-und-beherrschen-sprachlicher-mittel-zu-u1",
+              "titel": "Lebensmitteln"
+            },
+            {
+              "id": "en-kl5-6-lb6-kennen-und-beherrschen-sprachlicher-mittel-zu-u2",
+              "titel": "Waren des täglichen Bedarfs"
+            },
+            {
+              "id": "en-kl5-6-lb6-kennen-und-beherrschen-sprachlicher-mittel-zu-u3",
+              "titel": "Währungen englischsprachiger Länder"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb6-anwenden-sprachlicher-mittel-zum-fuehren",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zum Führen einfacher Einkaufsgespräche",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb6-anwenden-sprachlicher-mittel-zum-fuehren-u1",
+              "titel": "zur Orientierung in Kaufhäusern und Supermärkten"
+            },
+            {
+              "id": "en-kl5-6-lb6-anwenden-sprachlicher-mittel-zum-fuehren-u2",
+              "titel": "zur inhaltlichen Erschließung von Werbematerial"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb6-sich-positionieren-zu-umweltbewusstem",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu umweltbewusstem Konsumverhalten",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb6-sich-positionieren-zu-umweltbewusstem-u1",
+              "titel": "zu eigenen finanziellen Möglichkeiten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-lb7-media-and-arts",
+      "nummer": 7,
+      "stufe": "kl5-6",
+      "titel": "Media and arts",
+      "ustd": 30,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb7-einblick-gewinnen-in-medienangebote-und-den",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Medienangebote und den Umgang mit Medien in englischsprachigen Ländern",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb7-kennen-und-beherrschen-sprachlicher-mittel-zu",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Printmedien",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb7-kennen-und-beherrschen-sprachlicher-mittel-zu-u1",
+              "titel": "Fernsehen"
+            },
+            {
+              "id": "en-kl5-6-lb7-kennen-und-beherrschen-sprachlicher-mittel-zu-u2",
+              "titel": "Filmen/Kino"
+            },
+            {
+              "id": "en-kl5-6-lb7-kennen-und-beherrschen-sprachlicher-mittel-zu-u3",
+              "titel": "Computer/Internet/Smartphone"
+            },
+            {
+              "id": "en-kl5-6-lb7-kennen-und-beherrschen-sprachlicher-mittel-zu-u4",
+              "titel": "Musik"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb7-anwenden-sprachlicher-mittel-in-bezug-auf",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel in Bezug auf individuelle Mediennutzung",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb7-sich-positionieren-zur-individuellen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur individuellen Mediennutzung",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb7-kennen-und-beherrschen-sprachlicher-mittel-zum",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Telefonieren",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb7-anwenden-sprachlicher-mittel-auf-das-fuehren",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel auf das Führen von Telefongesprächen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-lb8-the-world-of-english",
+      "nummer": 8,
+      "stufe": "kl5-6",
+      "titel": "The world of English",
+      "ustd": 8,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb8-einblick-gewinnen-in-die-verbreitung-der",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Verbreitung der englischen Sprache in der Welt",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb8-einblick-gewinnen-in-die-verbreitung-der-u1",
+              "titel": "die Bedeutung der englischen Sprache in Europa"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb8-kennen-und-beherrschen-der-namen",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen der Namen englischsprachiger Länder",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb8-kennen-und-beherrschen-der-namen-u1",
+              "titel": "der Namen europäischer Länder und der Bezeichnungen der dort gesprochenen Sprachen"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb8-sich-positionieren-zur-bedeutung-des",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Bedeutung des Beherrschens von Fremdsprachen",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb8-einblick-gewinnen-in-sprachbezogene-nationale",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in sprachbezogene nationale Traditionen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-lb9-hobbies-and-leisure",
+      "nummer": 9,
+      "stufe": "kl5-6",
+      "titel": "Hobbies and leisure",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb9-einblick-gewinnen-in-moeglichkeiten-der",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Möglichkeiten der Freizeitgestaltung von Kindern in englischsprachigen Ländern",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb9-einblick-gewinnen-in-moeglichkeiten-der-u1",
+              "titel": "Hobbys"
+            },
+            {
+              "id": "en-kl5-6-lb9-einblick-gewinnen-in-moeglichkeiten-der-u2",
+              "titel": "sportliche Aktivitäten"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb9-kennen-und-beherrschen-sprachlicher-mittel-zur",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Freizeitgestaltung",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb9-anwenden-sprachlicher-mittel-auf-die",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel auf die persönliche Freizeitgestaltung",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb9-anwenden-sprachlicher-mittel-auf-die-u1",
+              "titel": "das Einholen und Austauschen von Informationen"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb9-sich-positionieren-zur-eigenen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur eigenen Freizeitgestaltung und der anderer",
+          "unterziele": [
+            {
+              "id": "en-kl5-6-lb9-sich-positionieren-zur-eigenen-u1",
+              "titel": "Freizeitgestaltung zu Hause und auf Reisen"
+            }
+          ]
+        },
+        {
+          "id": "en-kl5-6-lb9-kennen-und-beherrschen-sprachlicher-mittel-zum",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Thema Reisen und Verkehr",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-lb10-past-present-and-future",
+      "nummer": 10,
+      "stufe": "kl5-6",
+      "titel": "Past, present and future",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb10-einblick-gewinnen-in-ausgewaehlte-fest-und",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in ausgewählte Fest- und Feiertage englischsprachiger Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb10-kennen-sprachlicher-mittel-zur-darstellung-der",
+          "operator": "Kennen",
+          "titel": "Kennen sprachlicher Mittel zur Darstellung der ausgewählten Feiertage/Ereignisse",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb10-kennen-und-beherrschen-sprachlicher-mittel-zum",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Umgang mit Mythen und Legenden englischsprachiger Regionen und Länder",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-wahl1-medien-entdecken",
+      "nummer": 1,
+      "stufe": "kl5-6",
+      "titel": "Medien entdecken",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb1-einblick-gewinnen-in-das-arbeiten-mit",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Arbeiten mit Lernprogrammen",
+          "unterziele": []
+        },
+        {
+          "id": "en-kl5-6-lb1-kennen-und-beherrschen-des-umganges-mit",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen des Umganges mit Lernsoftware",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-wahl2-literatur-erleben",
+      "nummer": 2,
+      "stufe": "kl5-6",
+      "titel": "Literatur erleben",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb2-einblick-gewinnen-in-englischsprachige-literatur",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in englischsprachige Literatur",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-wahl3-die-welt-erkunden",
+      "nummer": 3,
+      "stufe": "kl5-6",
+      "titel": "Die Welt erkunden",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb3-gestalten-eines-sach-fach-moduls-in-verbindung",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Sach-Fach-Moduls in Verbindung mit anderen Fächern oder Wahlbereichen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-wahl4-sprache-betrachten",
+      "nummer": 4,
+      "stufe": "kl5-6",
+      "titel": "Sprache betrachten",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb4-einblick-gewinnen-in-kreative",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in kreative Gestaltungsmöglichkeiten mit Sprache",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-kl5-6-wahl5-menschen-begegnen",
+      "nummer": 5,
+      "stufe": "kl5-6",
+      "titel": "Menschen begegnen",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-kl5-6-lb5-gestalten-von-bi-und-multilateralem-austausch",
+          "operator": "Gestalten",
+          "titel": "Gestalten von bi- und multilateralem Austausch",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb1-me-and-others",
+      "nummer": 1,
+      "stufe": "hs-7-9",
+      "titel": "Me and others",
+      "ustd": 35,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb1-einblick-gewinnen-in-unterschiedliche",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in unterschiedliche Lebensentwürfe aus dem englischen Sprachraum",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Darstellen der Bedeutung von Freundschaft und Liebe im Leben",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-beherrschen-sprachlicher-mittel-zum",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen sprachlicher Mittel zum Darstellen der eigenen Lebensplanung",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-sich-positionieren-zu-lebenskonzepten",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Lebenskonzepten anderer",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-einblick-gewinnen-in-jugendkulturen",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Jugendkulturen unterschiedlicher Orte und Zeiten",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-kennen-und-beherrschen-sprachlicher-2",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Darstellen unterschiedlicher aktueller internationaler Jugendkulturen",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-sich-positionieren-zu-unterschiedlichen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu unterschiedlichen Jugendkulturen",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-einblick-gewinnen-in-interessen",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Interessen gleichaltriger Jugendlicher anderer Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-kennen-und-beherrschen-sprachlicher-3",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Einholen von Informationen über Jugendliche anderer Länder",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb1-kennen-und-beherrschen-sprachlicher-3-u1",
+              "titel": "Interessen, Neigungen, Vorlieben"
+            },
+            {
+              "id": "en-hs-7-9-lb1-kennen-und-beherrschen-sprachlicher-3-u2",
+              "titel": "Gewohnheiten"
+            },
+            {
+              "id": "en-hs-7-9-lb1-kennen-und-beherrschen-sprachlicher-3-u3",
+              "titel": "Probleme, Konflikte"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb1-anwenden-sprachlicher-mittel-zum-aufbau",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zum Aufbau und zur Pflege von zwischenmenschlichen Beziehungen",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-kennen-und-beherrschen-sprachlicher-4",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Stellungnahme in Konflikten und zu deren Bewältigung",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb1-sich-positionieren-zu-eigenen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu eigenen Problemsituationen und zu Konflikten anderer",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb2-my-world",
+      "nummer": 2,
+      "stufe": "hs-7-9",
+      "titel": "My world",
+      "ustd": 35,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb2-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum umfassenden Darstellen von Wohnort, Region, Deutschland/Herkunftsland",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb2-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Lebensbedingungen"
+            },
+            {
+              "id": "en-hs-7-9-lb2-kennen-und-beherrschen-sprachlicher-u2",
+              "titel": "Lebensweisen"
+            },
+            {
+              "id": "en-hs-7-9-lb2-kennen-und-beherrschen-sprachlicher-u3",
+              "titel": "Lebensumständen"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb2-anwenden-sprachlicher-mittel",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb2-anwenden-sprachlicher-mittel-u1",
+              "titel": "zur Orientierung in einer fremden Umgebung"
+            },
+            {
+              "id": "en-hs-7-9-lb2-anwenden-sprachlicher-mittel-u2",
+              "titel": "zum Erfassen von Funktionsbeschreibungen und Instruktionen"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb2-sich-positionieren-zu-angeboten-und",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Angeboten und Perspektiven für Jugendliche in ihrer unmittelbaren Umgebung",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb2-einblick-gewinnen-in-die-aspekte-des",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Aspekte des Zusammenlebens von Menschen unterschiedlicher Nationalitäten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb3-life-on-earth",
+      "nummer": 3,
+      "stufe": "hs-7-9",
+      "titel": "Life on earth",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb3-einblick-gewinnen-in-die-umweltsituation",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Umweltsituation englischsprachiger Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb3-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Umwelt",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb3-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Umweltproblemen"
+            },
+            {
+              "id": "en-hs-7-9-lb3-kennen-und-beherrschen-sprachlicher-u2",
+              "titel": "Umweltschutz"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb3-anwenden-sprachlicher-mittel",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb3-anwenden-sprachlicher-mittel-u1",
+              "titel": "auf das persönliche Umfeld"
+            },
+            {
+              "id": "en-hs-7-9-lb3-anwenden-sprachlicher-mittel-u2",
+              "titel": "auf Vorstellungen über die Zukunft"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb3-sich-positionieren-zu-auswirkungen-von",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Auswirkungen von Umweltbelastungen auf Pflanzen, Tiere und Menschen",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb3-sich-positionieren-zu-auswirkungen-von-u1",
+              "titel": "Zukunftsprognosen in den Medien und im persönlichen Umfeld"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb4-education-and-work",
+      "nummer": 4,
+      "stufe": "hs-7-9",
+      "titel": "Education and work",
+      "ustd": 35,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb4-einblick-gewinnen-in-ausgewaehlte-aspekte",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in ausgewählte Aspekte unterschiedlicher Schulsysteme englischsprachiger Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb4-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung von Schulsystemen",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb4-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung des eigenen Schulsystems",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb4-sich-positionieren-zu-vor-und-nachteilen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Vor- und Nachteilen der einzelnen Schulsysteme",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb4-einblick-gewinnen-in",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Arbeitsmöglichkeiten von Jugendlichen in englischsprachigen Ländern",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb4-sich-positionieren-zu-moeglichkeiten",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Möglichkeiten Jugendlicher Geld zu verdienen",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb4-kennen-und-beherrschen-sprachlicher-2",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Rezeption von Stellenangeboten",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb4-kennen-und-beherrschen-sprachlicher-3",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung der eigenen Fähigkeiten",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb4-kennen-und-beherrschen-sprachlicher-3-u1",
+              "titel": "von Arbeitsmöglichkeiten im eigenen Umfeld"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb4-anwenden-sprachlicher-mittel-auf-einfache",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel auf einfache (Online-) Bewerbungen",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb4-anwenden-sprachlicher-mittel-auf-einfache-u1",
+              "titel": "die Darstellung beruflicher Zukunftsaussichten"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb5-healthy-life",
+      "nummer": 5,
+      "stufe": "hs-7-9",
+      "titel": "Healthy life",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb5-einblick-gewinnen-in-verschiedene",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in verschiedene Ernährungsweisen und Esskulturen",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb5-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu gesunden/ungesunden Lebensmitteln",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb5-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Ernährung/Diäten"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb5-beherrschen-sprachlicher-mittel-zu",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen sprachlicher Mittel zu persönlichen sportlichen Aktivitäten",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb5-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung des Essverhaltens",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb5-anwenden-sprachlicher-mittel-zur-u1",
+              "titel": "von Vorlieben und Abneigungen bei der Freizeitgestaltung hinsichtlich einer gesunden Lebensweise"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb5-sich-positionieren-zu-unterschiedlichem",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu unterschiedlichem Essverhalten von Jugendlichen",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb5-sich-positionieren-zu-unterschiedlichem-u1",
+              "titel": "zur kulinarischen Vielfalt im eigenen Umfeld"
+            },
+            {
+              "id": "en-hs-7-9-lb5-sich-positionieren-zu-unterschiedlichem-u2",
+              "titel": "zum Zusammenhang von sportlicher Betätigung und gesunder Lebensweise"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb5-anwenden-sprachlicher-mittel-zur-2",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Bewältigung von Notfallsituationen",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb5-sich-positionieren-zu",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu gesundheitsbeeinträchtigenden Faktoren",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb6-me-as-a-consumer",
+      "nummer": 6,
+      "stufe": "hs-7-9",
+      "titel": "Me as a consumer",
+      "ustd": 35,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb6-einblick-gewinnen-in-das-konsumverhalten",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Konsumverhalten Jugendlicher",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb6-kennen-und-beherrschen-sprachlicher-mittel",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb6-kennen-und-beherrschen-sprachlicher-mittel-u1",
+              "titel": "zu Dienstleistungsgesprächen"
+            },
+            {
+              "id": "en-hs-7-9-lb6-kennen-und-beherrschen-sprachlicher-mittel-u2",
+              "titel": "zur Finanzierung von Freizeitangeboten"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb6-anwenden-sprachlicher-mittel",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb6-anwenden-sprachlicher-mittel-u1",
+              "titel": "auf das persönliche Umfeld"
+            },
+            {
+              "id": "en-hs-7-9-lb6-anwenden-sprachlicher-mittel-u2",
+              "titel": "zum Führen von Dienstleistungsgesprächen"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb6-beurteilen-verschiedener",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen verschiedener Einkaufsmöglichkeiten",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb6-sich-positionieren",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb6-sich-positionieren-u1",
+              "titel": "zu Preis-Leistungs-Verhältnissen"
+            },
+            {
+              "id": "en-hs-7-9-lb6-sich-positionieren-u2",
+              "titel": "zum persönlichen Kaufverhalten"
+            },
+            {
+              "id": "en-hs-7-9-lb6-sich-positionieren-u3",
+              "titel": "zum Kaufverhalten anderer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb7-media-and-arts",
+      "nummer": 7,
+      "stufe": "hs-7-9",
+      "titel": "Media and arts",
+      "ustd": 25,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb7-einblick-gewinnen-in-englischsprachige",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in englischsprachige Sendungen für Jugendliche",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb7-einblick-gewinnen-in-englischsprachige-u1",
+              "titel": "Informationsmaterialien"
+            },
+            {
+              "id": "en-hs-7-9-lb7-einblick-gewinnen-in-englischsprachige-u2",
+              "titel": "Jugendzeitschriften"
+            },
+            {
+              "id": "en-hs-7-9-lb7-einblick-gewinnen-in-englischsprachige-u3",
+              "titel": "Werbematerialien"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb7-einblick-gewinnen-in-die-kunst",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Kunst englischsprachiger Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb7-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb7-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Film und Fernsehen"
+            },
+            {
+              "id": "en-hs-7-9-lb7-kennen-und-beherrschen-sprachlicher-u2",
+              "titel": "Computer und Internet"
+            },
+            {
+              "id": "en-hs-7-9-lb7-kennen-und-beherrschen-sprachlicher-u3",
+              "titel": "Kunst und Musik"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb7-anwenden-sprachlicher-mittel-auf",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel auf",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb7-anwenden-sprachlicher-mittel-auf-u1",
+              "titel": "ausgewählte Filme und Sendungen"
+            },
+            {
+              "id": "en-hs-7-9-lb7-anwenden-sprachlicher-mittel-auf-u2",
+              "titel": "Computerspiele"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb7-beurteilen-verschiedener-sendungen",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen verschiedener Sendungen",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb7-beurteilen-verschiedener-sendungen-u1",
+              "titel": "Computerspiele"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb7-sich-positionieren",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb7-sich-positionieren-u1",
+              "titel": "zu eigener künstlerischer Betätigung"
+            },
+            {
+              "id": "en-hs-7-9-lb7-sich-positionieren-u2",
+              "titel": "zum Einfluss von Medien auf den Menschen"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb7-anwenden-sprachlicher-mittel-auf-das",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel auf das Hinterlassen und Übermitteln von Nachrichten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb8-the-world-of-english",
+      "nummer": 8,
+      "stufe": "hs-7-9",
+      "titel": "The world of English",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb8-einblick-gewinnen-in",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb8-einblick-gewinnen-in-u1",
+              "titel": "geographische Strukturen der englischsprachigen Welt"
+            },
+            {
+              "id": "en-hs-7-9-lb8-einblick-gewinnen-in-u2",
+              "titel": "regionale und soziale Varietäten der englischen Sprache"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb8-kennen-und-beherrschen-ausgewaehlter",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen ausgewählter Amerikanismen",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb8-kennen-und-beherrschen-ausgewaehlter-u1",
+              "titel": "ausgewählter Unterschiede zwischen BE und AE"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb8-beurteilen-des-einflusses-des",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen des Einflusses des Amerikanischen im eigenen Alltag",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb8-einblick-gewinnen-in-sprachbezogene",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in sprachbezogene nationale Traditionen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb9-hobbies-and-leisure",
+      "nummer": 9,
+      "stufe": "hs-7-9",
+      "titel": "Hobbies and leisure",
+      "ustd": 35,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb9-einblick-gewinnen-in",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in persönlichkeitsbildende Aspekte unterschiedlicher Formen der Freizeitgestaltung",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb9-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb9-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Freizeitgestaltung"
+            },
+            {
+              "id": "en-hs-7-9-lb9-kennen-und-beherrschen-sprachlicher-u2",
+              "titel": "Nutzung von Medien"
+            },
+            {
+              "id": "en-hs-7-9-lb9-kennen-und-beherrschen-sprachlicher-u3",
+              "titel": "Trendsportarten"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb9-anwenden-sprachlicher-mittel-beim",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel beim Einholen, Austauschen und Weitergeben von Informationen zu",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb9-anwenden-sprachlicher-mittel-beim-u1",
+              "titel": "Freizeitangeboten"
+            },
+            {
+              "id": "en-hs-7-9-lb9-anwenden-sprachlicher-mittel-beim-u2",
+              "titel": "Reisen und Verkehr"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb9-beurteilen-der-freizeitgestaltung",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Freizeitgestaltung Jugendlicher in Deutschland und ausgewählten Ländern",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb9-sich-positionieren-zu",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu",
+          "unterziele": [
+            {
+              "id": "en-hs-7-9-lb9-sich-positionieren-zu-u1",
+              "titel": "gefährlichen Hobbys"
+            },
+            {
+              "id": "en-hs-7-9-lb9-sich-positionieren-zu-u2",
+              "titel": "sinnvoller Freizeitgestaltung"
+            },
+            {
+              "id": "en-hs-7-9-lb9-sich-positionieren-zu-u3",
+              "titel": "Finanzierungsmöglichkeiten"
+            },
+            {
+              "id": "en-hs-7-9-lb9-sich-positionieren-zu-u4",
+              "titel": "Umweltverträglichkeit"
+            }
+          ]
+        },
+        {
+          "id": "en-hs-7-9-lb9-gestalten-einer-praesentation-zu-nutzung",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Präsentation zu Nutzung und Erweiterung bestehender Freizeitangebote",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-lb10-past-present-and-future",
+      "nummer": 10,
+      "stufe": "hs-7-9",
+      "titel": "Past, present and future",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb10-einblick-gewinnen-in-grundlegende",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in grundlegende historische Aspekte englischsprachiger Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb10-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung historischer Ereignisse und/oder Personen",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb10-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur exemplarischen Darstellung historischer Ereignisse und/oder Personen der eigenen Region/des eigenen Landes",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb10-sich-positionieren-zu-ausgewaehlten",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu ausgewählten Aspekten",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb10-kennen-und-beherrschen-sprachlicher-2",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Möglichkeiten zukünftiger Entwicklungen",
+          "unterziele": []
+        },
+        {
+          "id": "en-hs-7-9-lb10-anwenden-sprachlicher-mittel-auf-die",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel auf die Darstellung eigener Zukunftsvorstellungen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-wahl1-medien-entdecken",
+      "nummer": 1,
+      "stufe": "hs-7-9",
+      "titel": "Medien entdecken",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb1-anwenden-von-sprachwissen-auf-den-umgang",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Sprachwissen auf den Umgang mit Medien",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-wahl2-literatur-erleben",
+      "nummer": 2,
+      "stufe": "hs-7-9",
+      "titel": "Literatur erleben",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb2-einblick-gewinnen-in-englischsprachige",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in englischsprachige Literatur",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-wahl3-die-welt-erkunden",
+      "nummer": 3,
+      "stufe": "hs-7-9",
+      "titel": "Die Welt erkunden",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb3-gestalten-eines-sach-fach-moduls-in",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Sach-Fach-Moduls in Verbindung mit anderen Fächern",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-wahl4-sprache-betrachten",
+      "nummer": 4,
+      "stufe": "hs-7-9",
+      "titel": "Sprache betrachten",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb4-anwenden-von-sprachwissen-auf",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Sprachwissen auf sprachvergleichende Betrachtungen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-hs-7-9-wahl5-menschen-begegnen",
+      "nummer": 5,
+      "stufe": "hs-7-9",
+      "titel": "Menschen begegnen",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-hs-7-9-lb5-gestalten-von-bi-und-multilateralem",
+          "operator": "Gestalten",
+          "titel": "Gestalten von bi- und multilateralem Austausch",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb1-me-and-others",
+      "nummer": 1,
+      "stufe": "rs-7-8",
+      "titel": "Me and others",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb1-einblick-gewinnen-in-unterschiedliche",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in unterschiedliche Lebensentwürfe aus dem englischen Sprachraum",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb1-kennen-sprachlicher-mittel-zur",
+          "operator": "Kennen",
+          "titel": "Kennen sprachlicher Mittel zur Darstellung von Vorstellungen die Partnerwahl betreffend",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb1-beherrschen-sprachlicher-mittel-zur",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen sprachlicher Mittel zur Darstellung der eigenen Lebensplanung",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb1-sich-positionieren-zu-lebenskonzepten",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Lebenskonzepten anderer",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb1-einblick-gewinnen-in-die-lebensweise",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Lebensweise gleichaltriger Jugendlicher in anderen Ländern",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb1-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Einholen von Informationen über Jugendliche anderer Länder",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb1-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Interessen, Neigungen, Vorlieben"
+            },
+            {
+              "id": "en-rs-7-8-lb1-kennen-und-beherrschen-sprachlicher-u2",
+              "titel": "Gewohnheiten"
+            },
+            {
+              "id": "en-rs-7-8-lb1-kennen-und-beherrschen-sprachlicher-u3",
+              "titel": "Probleme, Konflikte"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb1-anwenden-sprachlicher-mittel-zum-aufbau",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zum Aufbau und zur Pflege von zwischenmenschlichen Beziehungen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb1-kennen-sprachlicher-mittel-zu",
+          "operator": "Kennen",
+          "titel": "Kennen sprachlicher Mittel zu Konfliktsituationen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb2-my-world",
+      "nummer": 2,
+      "stufe": "rs-7-8",
+      "titel": "My world",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb2-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur umfassenden Darstellung von Lebensbedingungen",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb2-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Lebensweisen"
+            },
+            {
+              "id": "en-rs-7-8-lb2-kennen-und-beherrschen-sprachlicher-u2",
+              "titel": "Lebensumständen"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb2-anwenden-sprachlicher-mittel",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb2-anwenden-sprachlicher-mittel-u1",
+              "titel": "zur Orientierung in einer fremden Umgebung"
+            },
+            {
+              "id": "en-rs-7-8-lb2-anwenden-sprachlicher-mittel-u2",
+              "titel": "zum Erfassen von Funktionsbeschreibungen und Instruktionen"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb2-beurteilen-regionaler-gegebenheiten",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen regionaler Gegebenheiten",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb2-sich-positionieren-zu-angeboten-und",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Angeboten und Perspektiven für Jugendliche in ihrer unmittelbaren Umgebung",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb2-einblick-gewinnen-in-aspekte-des",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Aspekte des Zusammenlebens von Menschen unterschiedlicher Nationalitäten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb3-life-on-earth",
+      "nummer": 3,
+      "stufe": "rs-7-8",
+      "titel": "Life on earth",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb3-einblick-gewinnen-in-die-umweltsituation",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Umweltsituation in englischsprachigen Ländern",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb3-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Umwelt",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb3-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Umweltproblemen"
+            },
+            {
+              "id": "en-rs-7-8-lb3-kennen-und-beherrschen-sprachlicher-u2",
+              "titel": "Umweltschutz"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb3-anwenden-sprachlicher-mittel",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb3-anwenden-sprachlicher-mittel-u1",
+              "titel": "auf das persönliche Umfeld und die Region"
+            },
+            {
+              "id": "en-rs-7-8-lb3-anwenden-sprachlicher-mittel-u2",
+              "titel": "zur Darstellung von Umweltproblemen und deren Auswirkungen"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb3-sich-positionieren-zu-eigenem",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu eigenem Umweltverhalten",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb3-sich-positionieren-zu-eigenem-u1",
+              "titel": "dem Umweltverhalten anderer"
+            },
+            {
+              "id": "en-rs-7-8-lb3-sich-positionieren-zu-eigenem-u2",
+              "titel": "nationalen und internationalen Lösungsansätzen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb4-education-and-work",
+      "nummer": 4,
+      "stufe": "rs-7-8",
+      "titel": "Education and work",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb4-einblick-gewinnen-in-die",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die unterschiedlichen Schulsysteme englischsprachiger und/oder anderer Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb4-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung von Schulsystemen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb4-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung des sächsischen Schulsystems",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb4-sich-positionieren-zu-vor-und-nachteilen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Vor- und Nachteilen der einzelnen Schulsysteme",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb4-einblick-gewinnen-in-rechtliche",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in rechtliche Rahmenbedingungen und Arbeitsmöglichkeiten Jugendlicher im englischsprachigen Raum",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb4-einblick-gewinnen-in-rechtliche-u1",
+              "titel": "Motivationen dieser Jugendlichen"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb4-kennen-und-beherrschen-sprachlicher-2",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung eigener Motivationen",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb4-kennen-und-beherrschen-sprachlicher-2-u1",
+              "titel": "Möglichkeiten"
+            },
+            {
+              "id": "en-rs-7-8-lb4-kennen-und-beherrschen-sprachlicher-2-u2",
+              "titel": "Fähigkeiten"
+            },
+            {
+              "id": "en-rs-7-8-lb4-kennen-und-beherrschen-sprachlicher-2-u3",
+              "titel": "Arbeitserfahrungen"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb4-sich-positionieren-zur-arbeit-von",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Arbeit von Jugendlichen im Schulalter",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb5-healthy-life",
+      "nummer": 5,
+      "stufe": "rs-7-8",
+      "titel": "Healthy life",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb5-einblick-gewinnen-in-verschiedene",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in verschiedene Ernährungsweisen und Esskulturen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb5-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Nahrungsmittelzusammensetzung",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb5-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Ernährung/Diäten"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb5-beherrschen-sprachlicher-mittel-zu",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen sprachlicher Mittel zu persönlichen sportlichen Aktivitäten",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb5-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung des Essverhaltens",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb5-anwenden-sprachlicher-mittel-zur-u1",
+              "titel": "von Vorlieben und Abneigungen bei der Freizeitgestaltung hinsichtlich einer gesunden Lebensweise"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb5-sich-positionieren-zum-unterschiedlichen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zum unterschiedlichen Essverhalten von Jugendlichen",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb5-sich-positionieren-zum-unterschiedlichen-u1",
+              "titel": "zur kulinarischen Vielfalt im eigenen Umfeld"
+            },
+            {
+              "id": "en-rs-7-8-lb5-sich-positionieren-zum-unterschiedlichen-u2",
+              "titel": "zum Zusammenhang von sportlicher Betätigung und gesunder Lebensweise"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb5-anwenden-sprachlicher-mittel-zur-2",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Bewältigung einer Notfallsituation",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb5-sich-positionieren-zu",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu gesundheitsbeeinträchtigenden Faktoren",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb6-me-as-a-consumer",
+      "nummer": 6,
+      "stufe": "rs-7-8",
+      "titel": "Me as a consumer",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb6-einblick-gewinnen-in-das-konsumverhalten",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Konsumverhalten Jugendlicher",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb6-kennen-und-beherrschen-sprachlicher-mittel",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb6-kennen-und-beherrschen-sprachlicher-mittel-u1",
+              "titel": "zu Dienstleistungsgesprächen"
+            },
+            {
+              "id": "en-rs-7-8-lb6-kennen-und-beherrschen-sprachlicher-mittel-u2",
+              "titel": "zur Finanzierung von Freizeitangeboten"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb6-anwenden-sprachlicher-mittel",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb6-anwenden-sprachlicher-mittel-u1",
+              "titel": "auf das persönliche Umfeld"
+            },
+            {
+              "id": "en-rs-7-8-lb6-anwenden-sprachlicher-mittel-u2",
+              "titel": "zum Führen von Dienstleistungsgesprächen"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb6-beurteilen-verschiedener",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen verschiedener Einkaufsmöglichkeiten",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb6-sich-positionieren",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb6-sich-positionieren-u1",
+              "titel": "zum Preis-Leistungs-Verhältnis"
+            },
+            {
+              "id": "en-rs-7-8-lb6-sich-positionieren-u2",
+              "titel": "zum persönlichen Kaufverhalten"
+            },
+            {
+              "id": "en-rs-7-8-lb6-sich-positionieren-u3",
+              "titel": "zum Kaufverhalten anderer"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb7-media-and-arts",
+      "nummer": 7,
+      "stufe": "rs-7-8",
+      "titel": "Media and arts",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb7-einblick-gewinnen-in-englischsprachige",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in englischsprachige Sendungen für Jugendliche",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb7-einblick-gewinnen-in-englischsprachige-u1",
+              "titel": "Informationsmaterialien"
+            },
+            {
+              "id": "en-rs-7-8-lb7-einblick-gewinnen-in-englischsprachige-u2",
+              "titel": "Jugendzeitschriften"
+            },
+            {
+              "id": "en-rs-7-8-lb7-einblick-gewinnen-in-englischsprachige-u3",
+              "titel": "Werbematerialien"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb7-einblick-gewinnen-in-die-kunst",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Kunst englischsprachiger Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb7-kennen-und-beherrschen-sprachlicher-mittel",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb7-kennen-und-beherrschen-sprachlicher-mittel-u1",
+              "titel": "zu Film und Fernsehen"
+            },
+            {
+              "id": "en-rs-7-8-lb7-kennen-und-beherrschen-sprachlicher-mittel-u2",
+              "titel": "zu Computer und Internet"
+            },
+            {
+              "id": "en-rs-7-8-lb7-kennen-und-beherrschen-sprachlicher-mittel-u3",
+              "titel": "Kunst und Musik"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb7-anwenden-sprachlicher-mittel",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb7-anwenden-sprachlicher-mittel-u1",
+              "titel": "auf ausgewählte Filme und Sendungen"
+            },
+            {
+              "id": "en-rs-7-8-lb7-anwenden-sprachlicher-mittel-u2",
+              "titel": "auf Computerspiele"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb7-beurteilen-verschiedener-fernsehsendungen",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen verschiedener Fernsehsendungen",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb7-beurteilen-verschiedener-fernsehsendungen-u1",
+              "titel": "Computerspiele"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb7-sich-positionieren",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb7-sich-positionieren-u1",
+              "titel": "zu eigener künstlerischer Betätigung"
+            },
+            {
+              "id": "en-rs-7-8-lb7-sich-positionieren-u2",
+              "titel": "zum Einfluss von Medien auf den Menschen"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb7-anwenden-sprachlicher-mittel-auf-das",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel auf das Hinterlassen von Nachrichten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb8-the-world-of-english",
+      "nummer": 8,
+      "stufe": "rs-7-8",
+      "titel": "The world of English",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb8-einblick-gewinnen-in-geographische",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in geographische Strukturen englischsprachiger Länder",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb8-einblick-gewinnen-in-geographische-u1",
+              "titel": "regionale und soziale Varietäten der englischen Sprache"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb8-kennen-und-beherrschen-stilistischer",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen stilistischer Varietäten der englischen Sprache",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb8-sich-positionieren-zum-gebrauch",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zum Gebrauch stilistischer Varietäten",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb8-kennen-und-beherrschen-ausgewaehlter",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen ausgewählter Amerikanismen",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb8-kennen-und-beherrschen-ausgewaehlter-u1",
+              "titel": "ausgewählter Unterschiede zwischen BE und AE"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb8-beurteilen-der-rolle-des-amerikanischen",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Rolle des Amerikanischen im eigenen Alltag",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb8-einblick-gewinnen-in-sprachbezogene",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in sprachbezogene nationale Traditionen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb9-hobbies-and-leisure",
+      "nummer": 9,
+      "stufe": "rs-7-8",
+      "titel": "Hobbies and leisure",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb9-einblick-gewinnen-in",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in persönlichkeitsbildende Aspekte unterschiedlicher Formen der Freizeitgestaltung",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb9-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb9-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Freizeitgestaltung"
+            },
+            {
+              "id": "en-rs-7-8-lb9-kennen-und-beherrschen-sprachlicher-u2",
+              "titel": "Nutzung von Medien"
+            },
+            {
+              "id": "en-rs-7-8-lb9-kennen-und-beherrschen-sprachlicher-u3",
+              "titel": "Trendsportarten"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb9-anwenden-sprachlicher-mittel-beim",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel beim Einholen, Austauschen und Weitergeben von Informationen zu",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb9-anwenden-sprachlicher-mittel-beim-u1",
+              "titel": "Freizeitangeboten"
+            },
+            {
+              "id": "en-rs-7-8-lb9-anwenden-sprachlicher-mittel-beim-u2",
+              "titel": "Reisen und Verkehr"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-7-8-lb9-beurteilen-der-freizeitgestaltung",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Freizeitgestaltung Jugendlicher in Deutschland und ausgewählten Ländern",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb9-sich-positionieren-zu",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu",
+          "unterziele": [
+            {
+              "id": "en-rs-7-8-lb9-sich-positionieren-zu-u1",
+              "titel": "gefährlichen Hobbys"
+            },
+            {
+              "id": "en-rs-7-8-lb9-sich-positionieren-zu-u2",
+              "titel": "sinnvoller Freizeitgestaltung"
+            },
+            {
+              "id": "en-rs-7-8-lb9-sich-positionieren-zu-u3",
+              "titel": "Finanzierungsmöglichkeiten"
+            },
+            {
+              "id": "en-rs-7-8-lb9-sich-positionieren-zu-u4",
+              "titel": "Umweltverträglichkeit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-lb10-past-present-and-future",
+      "nummer": 10,
+      "stufe": "rs-7-8",
+      "titel": "Past, present and future",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb10-einblick-gewinnen-in-ausgewaehlte",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in ausgewählte historische Aspekte englischsprachiger Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb10-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung historischer Ereignisse und/oder Personen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb10-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur exemplarischen Darstellung historischer Ereignisse und/oder Personen der eigenen Region/des eigenen Landes",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-7-8-lb10-sich-positionieren-zu-ausgewaehlten",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu ausgewählten Aspekten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-wahl1-medien-entdecken",
+      "nummer": 1,
+      "stufe": "rs-7-8",
+      "titel": "Medien entdecken",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb1-anwenden-von-sprachwissen-auf-den-umgang",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Sprachwissen auf den Umgang mit Medien",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-wahl2-literatur-erleben",
+      "nummer": 2,
+      "stufe": "rs-7-8",
+      "titel": "Literatur erleben",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb2-einblick-gewinnen-in-englischsprachige",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in englischsprachige Literatur",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-wahl3-die-welt-erkunden",
+      "nummer": 3,
+      "stufe": "rs-7-8",
+      "titel": "Die Welt erkunden",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb3-gestalten-eines-sach-fach-moduls-in",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Sach-Fach-Moduls in Verbindung mit anderen Fächern oder Wahlbereichen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-wahl4-sprache-betrachten",
+      "nummer": 4,
+      "stufe": "rs-7-8",
+      "titel": "Sprache betrachten",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb4-anwenden-von-sprachwissen-auf",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Sprachwissen auf sprachvergleichende Betrachtungen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-7-8-wahl5-menschen-begegnen",
+      "nummer": 5,
+      "stufe": "rs-7-8",
+      "titel": "Menschen begegnen",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-7-8-lb5-gestalten-von-bi-und-multilateralem",
+          "operator": "Gestalten",
+          "titel": "Gestalten von bi- und multilateralem Austausch",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb1-me-and-others",
+      "nummer": 1,
+      "stufe": "rs-9-10",
+      "titel": "Me and others",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb1-einblick-gewinnen-in-typische",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in typische Konfliktsituationen Jugendlicher",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Stellungnahme in Konflikten und zu deren Bewältigung",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-sich-positionieren-zu-eigenen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu eigenen Problemsituationen und Konflikten anderer",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-einblick-gewinnen-in-jugendkulturen",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Jugendkulturen unterschiedlicher Orte und Zeiten",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-kennen-und-beherrschen-sprachlicher-2",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Darstellen unterschiedlicher aktueller internationaler Jugendkulturen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-sich-positionieren-zu-unterschiedlichen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu unterschiedlichen Jugendkulturen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-gestalten-einer-multimedialen",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer multimedialen Präsentation zu unterschiedlichen Jugendkulturen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-einblick-gewinnen-in-lebensziele",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Lebensziele Jugendlicher anderer Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-kennen-und-beherrschen-sprachlicher-3",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum umfassenden Darstellen der eigenen Lebensplanung",
+          "unterziele": [
+            {
+              "id": "en-rs-9-10-lb1-kennen-und-beherrschen-sprachlicher-3-u1",
+              "titel": "Familie/Partnerschaft"
+            },
+            {
+              "id": "en-rs-9-10-lb1-kennen-und-beherrschen-sprachlicher-3-u2",
+              "titel": "persönliche und berufliche Ziele"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-9-10-lb1-sich-positionieren-zur-bedeutung",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur Bedeutung zwischenmenschlicher Beziehungen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-einblick-gewinnen-in-die-bedeutung",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Bedeutung ehrenamtlicher und karitativer Tätigkeiten in englischsprachigen Ländern",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-anwenden-sprachlicher-mittel-zum",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zum Darstellen eigener Möglichkeiten ehrenamtlicher bzw. karitativer Tätigkeit",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb1-gestalten-eines-karitativen-projekts",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines karitativen Projekts",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb2-my-world",
+      "nummer": 2,
+      "stufe": "rs-9-10",
+      "titel": "My world",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb2-sich-positionieren-zu-werten-rechten-und",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Werten, Rechten und Pflichten als aktiv gestaltendes Mitglied der Gesellschaft",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb3-life-on-earth",
+      "nummer": 3,
+      "stufe": "rs-9-10",
+      "titel": "Life on earth",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb3-einblick-gewinnen-in-ausgewaehlte",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in ausgewählte Naturkatastrophen",
+          "unterziele": [
+            {
+              "id": "en-rs-9-10-lb3-einblick-gewinnen-in-ausgewaehlte-u1",
+              "titel": "die Arbeit von Umweltorganisationen"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-9-10-lb3-sich-positionieren-zu-ursachen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Ursachen/Prävention von Naturkatastrophen",
+          "unterziele": [
+            {
+              "id": "en-rs-9-10-lb3-sich-positionieren-zu-ursachen-u1",
+              "titel": "Zielen, Aufgaben und Formen der Arbeit von Umweltorganisationen"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-9-10-lb3-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu neuen Technologien",
+          "unterziele": [
+            {
+              "id": "en-rs-9-10-lb3-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "deren Einfluss auf das Leben"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-9-10-lb3-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung von Zukunftsvisionen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb3-gestalten-einer-problemdiskussion-zu",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Problemdiskussion zu ausgewählten Aspekten des Lernbereiches",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb4-education-and-work",
+      "nummer": 4,
+      "stufe": "rs-9-10",
+      "titel": "Education and work",
+      "ustd": 20,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb4-einblick-gewinnen-in-internationale",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in internationale Möglichkeiten der Ausbildung für Jugendliche",
+          "unterziele": [
+            {
+              "id": "en-rs-9-10-lb4-einblick-gewinnen-in-internationale-u1",
+              "titel": "internationale Erwartungen und Gepflogenheiten in Bewerbungsverfahren"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-9-10-lb4-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Einholen von Angeboten",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb4-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung der eigenen Person in Bewerbungssituationen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb4-gestalten-von-bewerbungsunterlagen",
+          "operator": "Gestalten",
+          "titel": "Gestalten von Bewerbungsunterlagen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb4-einblick-gewinnen-in-probleme-des",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Probleme des Arbeitsmarktes englischsprachiger und/oder europäischer Länder",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb4-anwenden-sprachlicher-mittel-zur-2",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung eigener beruflicher Zukunftsvorstellungen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb4-sich-positionieren-zu-einer-sich",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu einer sich verändernden Arbeitswelt",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb5-healthy-life",
+      "nummer": 5,
+      "stufe": "rs-9-10",
+      "titel": "Healthy life",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb5-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zu Drogen und Abhängigkeit",
+          "unterziele": [
+            {
+              "id": "en-rs-9-10-lb5-kennen-und-beherrschen-sprachlicher-u1",
+              "titel": "Prävention"
+            },
+            {
+              "id": "en-rs-9-10-lb5-kennen-und-beherrschen-sprachlicher-u2",
+              "titel": "Folgen des Drogenmissbrauchs"
+            },
+            {
+              "id": "en-rs-9-10-lb5-kennen-und-beherrschen-sprachlicher-u3",
+              "titel": "Umgang mit Krankheit"
+            }
+          ]
+        },
+        {
+          "id": "en-rs-9-10-lb5-anwenden-sprachlicher-mittel-zum",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zum Vergleich mit der Situation in anderen Ländern",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb5-sich-positionieren-zu-alternativen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu alternativen Lebenskonzepten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb6-me-as-a-consumer",
+      "nummer": 6,
+      "stufe": "rs-9-10",
+      "titel": "Me as a consumer",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb6-einblick-gewinnen-in-den-umgang-mit",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in den Umgang mit Finanzen und deren Einfluss auf das Leben Jugendlicher",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb6-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Umgang mit Finanzen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb6-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung der persönlichen Präferenzen beim Umgang mit Finanzen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb6-sich-positionieren-zu-moeglichen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu möglichen Ursachen finanzieller Probleme",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb7-media-and-arts",
+      "nummer": 7,
+      "stufe": "rs-9-10",
+      "titel": "Media and arts",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb7-einblick-gewinnen-in-werbestrategien",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Werbestrategien",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb7-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zum Analysieren von audiovisuellem und visuellem Werbematerial",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb7-anwenden-sprachlicher-mittel-zur",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel zur Darstellung des Einflusses von Medien auf persönliche Lebenskonzepte",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb7-sich-positionieren-zu-persoenlichen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu persönlichen Konsequenzen o. g. Einflüsse",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb7-gestalten-von-werbematerial",
+          "operator": "Gestalten",
+          "titel": "Gestalten von Werbematerial",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb8-the-world-of-english",
+      "nummer": 8,
+      "stufe": "rs-9-10",
+      "titel": "The world of English",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb8-einblick-gewinnen-in-einfluesse-anderer",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Einflüsse anderer Sprachen auf das Englische",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb8-einblick-gewinnen-in-die-entwicklung-des",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Entwicklung des Englischen als Weltsprache",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb8-einblick-gewinnen-in-die-einfluesse-des",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Einflüsse des Englischen auf andere Sprachen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb8-sich-positionieren-zur-heutigen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur heutigen Bedeutung des Englischen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb8-einblick-gewinnen-in-sprachbezogene",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in sprachbezogene nationale Traditionen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb9-hobbies-and-leisure",
+      "nummer": 9,
+      "stufe": "rs-9-10",
+      "titel": "Hobbies and leisure",
+      "ustd": 15,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb9-gestalten-eines-konzeptionsvorschlages",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Konzeptionsvorschlages zur Nutzung und Erweiterung bestehender Freizeitangebote",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-lb10-past-present-and-future",
+      "nummer": 10,
+      "stufe": "rs-9-10",
+      "titel": "Past, present and future",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb10-kennen-und-beherrschen-sprachlicher",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel zur Darstellung möglicher künftiger Entwicklungen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb10-anwenden-sprachlicher-mittel-in-bezug",
+          "operator": "Anwenden",
+          "titel": "Anwenden sprachlicher Mittel in Bezug auf die eigenen Zukunftsvorstellungen im Zusammenhang mit gesamtgesellschaftlichen Entwicklungen",
+          "unterziele": []
+        },
+        {
+          "id": "en-rs-9-10-lb10-sich-positionieren-zu-chancen-und",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Chancen und Gefahren zukünftiger Entwicklungen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-wahl1-medien-entdecken",
+      "nummer": 1,
+      "stufe": "rs-9-10",
+      "titel": "Medien entdecken",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb1-gestalten-von-unterrichtsmaterialien",
+          "operator": "Gestalten",
+          "titel": "Gestalten von Unterrichtsmaterialien",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-wahl2-literatur-erleben",
+      "nummer": 2,
+      "stufe": "rs-9-10",
+      "titel": "Literatur erleben",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb2-einblick-gewinnen-in-englischsprachige",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in englischsprachige Literatur",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-wahl3-die-welt-erkunden",
+      "nummer": 3,
+      "stufe": "rs-9-10",
+      "titel": "Die Welt erkunden",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb3-gestalten-eines-sach-fach-moduls-in",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Sach-Fach-Moduls in Verbindung mit anderen Fächern",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-wahl4-sprache-betrachten",
+      "nummer": 4,
+      "stufe": "rs-9-10",
+      "titel": "Sprache betrachten",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb4-kennen-und-beherrschen-sprachlicher-2",
+          "operator": "Kennen und Beherrschen",
+          "titel": "Kennen und Beherrschen sprachlicher Mittel in besonderen Verwendungssituationen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "en-rs-9-10-wahl5-menschen-begegnen",
+      "nummer": 5,
+      "stufe": "rs-9-10",
+      "titel": "Menschen begegnen",
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "en-rs-9-10-lb5-gestalten-von-bi-und-multilateralem",
+          "operator": "Gestalten",
+          "titel": "Gestalten von bi- und multilateralem Austausch",
+          "unterziele": []
+        }
+      ]
+    }
+  ]
+}

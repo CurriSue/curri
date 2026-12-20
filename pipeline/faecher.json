@@ -1,0 +1,54 @@
+[
+  {
+    "id": "informatik",
+    "titel": "Informatik",
+    "schulart": "Oberschule Sachsen",
+    "icon": "code",
+    "aktiv": true
+  },
+  {
+    "id": "mathematik",
+    "titel": "Mathematik",
+    "schulart": "Oberschule Sachsen",
+    "icon": "math",
+    "aktiv": true
+  },
+  {
+    "id": "deutsch",
+    "titel": "Deutsch",
+    "schulart": "Oberschule Sachsen",
+    "icon": "book"
+  },
+  {
+    "id": "englisch",
+    "titel": "Englisch",
+    "schulart": "Oberschule Sachsen",
+    "icon": "languages"
+  },
+  {
+    "id": "physik",
+    "titel": "Physik",
+    "schulart": "Oberschule Sachsen",
+    "icon": "atom"
+  },
+  {
+    "id": "biologie",
+    "titel": "Biologie",
+    "schulart": "Oberschule Sachsen",
+    "icon": "leaf",
+    "aktiv": true
+  },
+  {
+    "id": "geographie",
+    "titel": "Geographie",
+    "schulart": "Oberschule Sachsen",
+    "icon": "globe"
+  },
+  {
+    "id": "geschichte",
+    "titel": "Geschichte",
+    "schulart": "Oberschule Sachsen",
+    "icon": "landmark",
+    "aktiv": true
+  }
+]

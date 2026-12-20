@@ -1,0 +1,1415 @@
+{
+  "stufen": [
+    {
+      "id": "5",
+      "titel": "Klasse 5",
+      "klassen": [
+        5
+      ]
+    },
+    {
+      "id": "6",
+      "titel": "Klasse 6",
+      "klassen": [
+        6
+      ]
+    },
+    {
+      "id": "7",
+      "titel": "Klasse 7",
+      "klassen": [
+        7
+      ]
+    },
+    {
+      "id": "8",
+      "titel": "Klasse 8",
+      "klassen": [
+        8
+      ]
+    },
+    {
+      "id": "9",
+      "titel": "Klasse 9",
+      "klassen": [
+        9
+      ]
+    },
+    {
+      "id": "10",
+      "titel": "Klasse 10",
+      "klassen": [
+        10
+      ]
+    }
+  ],
+  "kompetenzen": [
+    {
+      "id": "ges-5-entwickeln-eines-verstaendnisses-fuer-zeittypische-bedingungen-und-veraenderungsprozesse-in-vergangenheit-und-gegenwart",
+      "stufe": "5",
+      "position": 1,
+      "titel": "Entwickeln eines Verständnisses für zeittypische Bedingungen und Veränderungsprozesse in Vergangenheit und Gegenwart",
+      "text": "Die Schüler erwerben Wissen über sich verändernde Arbeits- und Lebensformen der Menschen in der Ur- und Frühgeschichte. Sie lernen Ägypten als eine frühe Hochkultur kennen und erarbeiten sich Aspekte der Lebenswelt im antiken Griechenland.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ges-5-erlernen-fachspezifischer-arbeitsmethoden",
+      "stufe": "5",
+      "position": 2,
+      "titel": "Erlernen fachspezifischer Arbeitsmethoden",
+      "text": "Die Schüler gewinnen einen Einblick in die Arbeit von Archäologen und die Bedeutung gegenständlicher Quellen. Sie kennen den Quellenbegriff und wissen um die Vielfalt von Quellen. Sie sind anhand einfacher Beispiele in der Lage, Ereignisse und Sachverhalte zeitlich einzuordnen. Die Schüler erfahren, wie sie sich mit Hilfe von traditionellen und digitalen Medien über die Vergangenheit informieren können.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ges-5-einsicht-in-die-bedeutung-von-geschichte-fuer-das-eigene-leben",
+      "stufe": "5",
+      "position": 3,
+      "titel": "Einsicht in die Bedeutung von Geschichte für das eigene Leben",
+      "text": "Die Schüler lernen, dass ihre Heimat zu verschiedenen Zeiten besiedelt wurde. Am Beispiel des antiken Griechenlands erfahren sie, dass historisches Geschehen ihre Lebenswelt beeinflusst. Die Schüler lernen, dass die frühen Menschen aufbauend auf ihren Erfahrungen ihr Leben verändert haben.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ges-5-entwickeln-der-faehigkeit-begruendete-urteile-ueber-vergangenes-ueber-geschichtsdarstellungen-und-ueber-geschichtsbezuege-der-gegenwart-zu-faellen",
+      "stufe": "5",
+      "position": 4,
+      "titel": "Entwickeln der Fähigkeit, begründete Urteile über Vergangenes, über Geschichtsdarstellungen und über Geschichtsbezüge der Gegenwart zu fällen",
+      "text": "Den Schülern wird bewusst, dass der Mensch als eigenständiges Individuum nur in der Gemeinschaft überleben kann. Sie lernen, Fragen zur Vergangenheit und zu Geschichtsdarstellungen zu stellen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ges-5-entwickeln-der-bereitschaft-zur-mitgestaltung-der-freiheitlich-demokratischen-grundordnung",
+      "stufe": "5",
+      "position": 5,
+      "titel": "Entwickeln der Bereitschaft zur Mitgestaltung der freiheitlich-demokratischen Grundordnung",
+      "text": "Die Schüler erarbeiten sich anhand des antiken Griechenlands eine Vorstellung von Demokratie und politischer Willensbildung.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 5 nach."
+    },
+    {
+      "id": "ges-6-entwickeln-eines-verstaendnisses-fuer-zeittypische-bedingungen-und-veraenderungsprozesse-in-vergangenheit-und-gegenwart",
+      "stufe": "6",
+      "position": 1,
+      "titel": "Entwickeln eines Verständnisses für zeittypische Bedingungen und Veränderungsprozesse in Vergangenheit und Gegenwart",
+      "text": "Die Schüler entwickeln Vorstellungen über Leben, Staatsformen und zivilisatorische Leistungen im antiken Rom. Sie lernen eine mittelalterliche Stadt als ein Beispiel für das Alltagsleben im Mittelalter kennen. Sie erkennen, dass Kirche und Religion eine bestimmende Rolle gespielt haben.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ges-6-erlernen-fachspezifischer-arbeitsmethoden",
+      "stufe": "6",
+      "position": 2,
+      "titel": "Erlernen fachspezifischer Arbeitsmethoden",
+      "text": "Die Schüler erkennen die Bedeutung von Geschichtskarten für die Lokalisierung historischer Ereignisse und können sich Karteninhalte erschließen. Sie erweitern ihre Fähigkeiten zum zeitlichen Einordnen und sind in der Lage, Sachverhalte in angemessener fachlicher Begrifflichkeit wiederzugeben. Die Schüler erkennen, dass Darstellungen über römische Geschichte Unterschiede aufweisen können.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ges-6-einsicht-in-die-bedeutung-von-geschichte-fuer-das-eigene-leben",
+      "stufe": "6",
+      "position": 3,
+      "titel": "Einsicht in die Bedeutung von Geschichte für das eigene Leben",
+      "text": "Die Schüler erkennen Bezüge zwischen dem antiken Rom und der Gegenwart und verstehen religiöses Leben und kirchliche Traditionen als eine Wurzel heutiger europäischer Kulturen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ges-6-entwickeln-der-faehigkeit-begruendete-urteile-ueber-vergangenes-ueber-geschichtsdarstellungen-und-ueber-geschichtsbezuege-der-gegenwart-zu-faellen",
+      "stufe": "6",
+      "position": 4,
+      "titel": "Entwickeln der Fähigkeit, begründete Urteile über Vergangenes, über Geschichtsdarstellungen und über Geschichtsbezüge der Gegenwart zu fällen",
+      "text": "Die Schüler erkennen an einfachen Beispielen, dass historische Auffassungen an die jeweilige Zeit und den Standort der Betrachtenden gebunden sind. Sie lernen autoritäre Machtstrukturen kennen und verstehen, dass diese gegen die Freiheitsrechte anderer gesichert werden.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ges-6-entwickeln-der-bereitschaft-zur-mitgestaltung-der-freiheitlich-demokratischen-grundordnung",
+      "stufe": "6",
+      "position": 5,
+      "titel": "Entwickeln der Bereitschaft zur Mitgestaltung der freiheitlich-demokratischen Grundordnung",
+      "text": "Die Schüler entwickeln ihr Demokratieverständnis in Auseinandersetzung mit der römischen Antike weiter. Sie erarbeiten sich ein Bewusstsein für den Wert von Religionsfreiheit und religiöser Toleranz.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 6 nach."
+    },
+    {
+      "id": "ges-7-entwickeln-eines-verstaendnisses-fuer-zeittypische-bedingungen-und-veraenderungsprozesse-in-vergangenheit-und-gegenwart",
+      "stufe": "7",
+      "position": 1,
+      "titel": "Entwickeln eines Verständnisses für zeittypische Bedingungen und Veränderungsprozesse in Vergangenheit und Gegenwart",
+      "text": "Die Schüler lernen, dass es in der europäischen Neuzeit in der Folge von neuartigen Denkweisen und humanistischen Idealen sowie von geographischen Entdeckungen und wissenschaftlich-technischen Entwicklungen vielfältige Veränderungen im Zusammenleben der Menschen gab. Sie erkennen darin Grundlagen moderner europäischer Gesellschaften.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 nach."
+    },
+    {
+      "id": "ges-7-erlernen-fachspezifischer-arbeitsmethoden",
+      "stufe": "7",
+      "position": 2,
+      "titel": "Erlernen fachspezifischer Arbeitsmethoden",
+      "text": "Die Schüler analysieren verschiedene Bildquellen aus traditionellen und digitalen Medien zu einem Thema. Sie erfassen Ereignisse und Personen in diachroner und synchroner Betrachtungsweise. Die Schüler beherrschen das zeitliche Einordnen anhand von Jahreszahlen. Sie sind in der Lage, Sachverhalte und Prozesse mit Fachbegriffen zu bezeichnen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 nach."
+    },
+    {
+      "id": "ges-7-einsicht-in-die-bedeutung-von-geschichte-fuer-das-eigene-leben",
+      "stufe": "7",
+      "position": 3,
+      "titel": "Einsicht in die Bedeutung von Geschichte für das eigene Leben",
+      "text": "Die Schüler lernen, dass Ereignisse aus der Vergangenheit bis zum heutigen Tag nachwirken können. Sie erleben, dass ihre Heimat in die Veränderungsprozesse eingebunden war.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 nach."
+    },
+    {
+      "id": "ges-7-entwickeln-der-faehigkeit-begruendete-urteile-ueber-vergangenes-ueber-geschichtsdarstellungen-und-ueber-geschichtsbezuege-der-gegenwart-zu-faellen",
+      "stufe": "7",
+      "position": 4,
+      "titel": "Entwickeln der Fähigkeit, begründete Urteile über Vergangenes, über Geschichtsdarstellungen und über Geschichtsbezüge der Gegenwart zu fällen",
+      "text": "Die Schüler wissen, dass unterschiedliche Kulturen verschiedene religiöse, politische und kulturelle Werte entwickelt haben. Zu historischen Ereignissen und Personen kennen sie verschiedene Sichtweisen. Die Schüler vergleichen diese mit heutigen Vorstellungen und bilden sich eine begründete Meinung.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 nach."
+    },
+    {
+      "id": "ges-7-entwickeln-der-bereitschaft-zur-mitgestaltung-der-freiheitlich-demokratischen-grundordnung",
+      "stufe": "7",
+      "position": 5,
+      "titel": "Entwickeln der Bereitschaft zur Mitgestaltung der freiheitlich-demokratischen Grundordnung",
+      "text": "Die Schüler erarbeiten sich ein Verständnis von Menschen- und Bürgerrechten am Beispiel von Absolutismus, Aufklärung und der Französischen Revolution.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 7 nach."
+    },
+    {
+      "id": "ges-8-entwickeln-eines-verstaendnisses-fuer-zeittypische-bedingungen-und-veraenderungsprozesse-in-vergangenheit-und-gegenwart",
+      "stufe": "8",
+      "position": 1,
+      "titel": "Entwickeln eines Verständnisses für zeittypische Bedingungen und Veränderungsprozesse in Vergangenheit und Gegenwart",
+      "text": "Die Schüler erwerben Wissen über das Zeitalter der Weltkriege und dessen Auswirkungen für Europa. Sie erfassen epochentypische Merkmale. Die Schüler erkennen, dass es Wechselwirkungen zwischen historischen Entwicklungen, Ereignissen und Erfahrungen gibt.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 nach."
+    },
+    {
+      "id": "ges-8-erlernen-fachspezifischer-arbeitsmethoden",
+      "stufe": "8",
+      "position": 2,
+      "titel": "Erlernen fachspezifischer Arbeitsmethoden",
+      "text": "Die Schüler lernen Möglichkeiten und Grenzen der Arbeit mit schriftlichen Quellen kennen. Sie kennen Dokumentarfilme als gedeutete Vergangenheit und als Mischform unterschiedlicher historischer Quellen. Sie lernen, Geschichte aus Bildquellen zu rekonstruieren. Die Schüler nutzen bewusst Fachbegriffe.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 nach."
+    },
+    {
+      "id": "ges-8-einsicht-in-die-bedeutung-von-geschichte-fuer-das-eigene-leben",
+      "stufe": "8",
+      "position": 3,
+      "titel": "Einsicht in die Bedeutung von Geschichte für das eigene Leben",
+      "text": "Die Schüler erkennen in der Auseinandersetzung mit Kriegsverbrechen und Völkermord, dass es einen Zusammenhang zwischen Vergangenheitsdeutung, Gegenwartsverständnis und Zukunftserwartung gibt. Sie erkennen, dass Propaganda eine Möglichkeit der Beeinflussung und Manipulation der Menschen ist.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 nach."
+    },
+    {
+      "id": "ges-8-entwickeln-der-faehigkeit-begruendete-urteile-ueber-vergangenes-ueber-geschichtsdarstellungen-und-ueber-geschichtsbezuege-der-gegenwart-zu-faellen",
+      "stufe": "8",
+      "position": 4,
+      "titel": "Entwickeln der Fähigkeit, begründete Urteile über Vergangenes, über Geschichtsdarstellungen und über Geschichtsbezüge der Gegenwart zu fällen",
+      "text": "Die Schüler sind in der Lage, bei Kriegsgründen zwischen Anlass und Ursachen zu unterscheiden. Sie bewerten Kriegsverbrechen und Völkermord auf der Grundlage der Freiheits- und Menschenrechte und können Auswirkungen politischer Ideologien im historischen Kontext verstehen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 nach."
+    },
+    {
+      "id": "ges-8-entwickeln-der-bereitschaft-zur-mitgestaltung-der-freiheitlich-demokratischen-grundordnung",
+      "stufe": "8",
+      "position": 5,
+      "titel": "Entwickeln der Bereitschaft zur Mitgestaltung der freiheitlich-demokratischen Grundordnung",
+      "text": "Die Schüler lernen den Gegensatz von Demokratie und Diktatur kennen. Sie leiten daraus eine Bereitschaft ab, an der Gestaltung der freiheitlich-demokratischen Grundordnung mitzuwirken.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 8 nach."
+    },
+    {
+      "id": "ges-9-entwickeln-eines-verstaendnisses-fuer-zeittypische-bedingungen-und-veraenderungsprozesse-in-vergangenheit-und-gegenwart",
+      "stufe": "9",
+      "position": 1,
+      "titel": "Entwickeln eines Verständnisses für zeittypische Bedingungen und Veränderungsprozesse in Vergangenheit und Gegenwart",
+      "text": "Die Schüler lernen Grundzüge der Entwicklung der beiden deutschen Staaten kennen. Die Schüler eignen sich dabei Wissen zu Konfrontation und Einigung in Europa nach dem Zweiten Weltkrieg an. Sie verstehen, dass für den Fortgang der Geschichte das Verhältnis Europas zu den Vereinigten Staaten bedeutsam ist. Am Beispiel eines aktuellen Konfliktes begreifen die Schüler heutige Problemlagen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 nach."
+    },
+    {
+      "id": "ges-9-erlernen-fachspezifischer-arbeitsmethoden",
+      "stufe": "9",
+      "position": 2,
+      "titel": "Erlernen fachspezifischer Arbeitsmethoden",
+      "text": "Die Schüler lernen Möglichkeiten und Grenzen der Nutzung von Spielfilmen als Informationsquelle über die Vergangenheit kennen. Sie gewinnen Einblick in die Methode der Zeitzeugenbefragung. Mit verschiedenen traditionellen und digitalen Medien können sich die Schüler historische Sachverhalte erarbeiten.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 nach."
+    },
+    {
+      "id": "ges-9-einsicht-in-die-bedeutung-von-geschichte-fuer-das-eigene-leben",
+      "stufe": "9",
+      "position": 3,
+      "titel": "Einsicht in die Bedeutung von Geschichte für das eigene Leben",
+      "text": "Die Schüler erkennen historische Hintergründe gegenwärtiger Konfliktlagen und aktueller politischer Entscheidungen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 nach."
+    },
+    {
+      "id": "ges-9-entwickeln-der-faehigkeit-begruendete-urteile-ueber-vergangenes-ueber-geschichtsdarstellungen-und-ueber-geschichtsbezuege-der-gegenwart-zu-faellen",
+      "stufe": "9",
+      "position": 4,
+      "titel": "Entwickeln der Fähigkeit, begründete Urteile über Vergangenes, über Geschichtsdarstellungen und über Geschichtsbezüge der Gegenwart zu fällen",
+      "text": "Die Schüler beurteilen Problemlösungsversuche in aktuellen Krisensituationen in ihrer Bedeutung für Europa. Sie können aus der Gegenwart heraus Entwicklungen der Vergangenheit kritisch betrachten und bewerten.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 nach."
+    },
+    {
+      "id": "ges-9-entwickeln-der-bereitschaft-zur-mitgestaltung-der-freiheitlich-demokratischen-grundordnung",
+      "stufe": "9",
+      "position": 5,
+      "titel": "Entwickeln der Bereitschaft zur Mitgestaltung der freiheitlich-demokratischen Grundordnung",
+      "text": "Die Schüler vertiefen ihr Wissen über Ausgrenzung und Unterdrückung in Diktaturen. Sie erweitern ihr Verständnis für Möglichkeiten demokratischer Mitbestimmung.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 9 nach."
+    },
+    {
+      "id": "ges-10-entwickeln-eines-verstaendnisses-fuer-zeittypische-bedingungen-und-veraenderungsprozesse-in-vergangenheit-und-gegenwart",
+      "stufe": "10",
+      "position": 1,
+      "titel": "Entwickeln eines Verständnisses für zeittypische Bedingungen und Veränderungsprozesse in Vergangenheit und Gegenwart",
+      "text": "Die Schüler erwerben Wissen über die Sozialisierung Jugendlicher im geteilten Deutschland. Sie erfahren, dass es zu allen Zeiten Formen der Wanderungsbewegung gab, die die heutige Gesellschaft beeinflussen und kennen deren Ursachen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 nach."
+    },
+    {
+      "id": "ges-10-erlernen-fachspezifischer-arbeitsmethoden",
+      "stufe": "10",
+      "position": 2,
+      "titel": "Erlernen fachspezifischer Arbeitsmethoden",
+      "text": "Die Schüler verfügen über ein weitgehend gesichertes methodisches Instrumentarium, mit dem sie zunehmend selbstständig verschiedene Aspekte der Vergangenheit aus traditionellen sowie digitalen Quellen und Medien rekonstruieren. Sie erkennen Dokumentar- und Spielfilme als aus der Vergangenheit rekonstruierte Geschichte und erhalten eine vertiefende Anleitung zu deren Dekonstruktion.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 nach."
+    },
+    {
+      "id": "ges-10-einsicht-in-die-bedeutung-von-geschichte-fuer-das-eigene-leben",
+      "stufe": "10",
+      "position": 3,
+      "titel": "Einsicht in die Bedeutung von Geschichte für das eigene Leben",
+      "text": "Die Schüler erkennen Geschichte als Konstrukt der Vergangenheit, mit deren Hilfe Ziele und Vorstellungen vermittelt werden. Sie greifen Erfahrungen der Vergangenheit auf, um sie mit gegenwärtigen zu vergleichen. Die Schüler nutzen daraus gewonnene Kenntnisse begründet für eigene Interessen, Entscheidungen und Überzeugungen.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 nach."
+    },
+    {
+      "id": "ges-10-entwickeln-der-faehigkeit-begruendete-urteile-ueber-vergangenes-ueber-geschichtsdarstellungen-und-ueber-geschichtsbezuege-der-gegenwart-zu-faellen",
+      "stufe": "10",
+      "position": 4,
+      "titel": "Entwickeln der Fähigkeit, begründete Urteile über Vergangenes, über Geschichtsdarstellungen und über Geschichtsbezüge der Gegenwart zu fällen",
+      "text": "Die Schüler setzen sich mit dem Wirken historischer Persönlichkeiten und deren Einfluss auf die Geschichte auseinander und erkennen, dass eine Persönlichkeit aus verschiedenen Perspektiven beurteilt werden kann. Sie deuten die Darstellung historischer Persönlichkeiten in künstlerischen und wissenschaftlichen Werken.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 nach."
+    },
+    {
+      "id": "ges-10-entwickeln-der-bereitschaft-zur-mitgestaltung-der-freiheitlich-demokratischen-grundordnung",
+      "stufe": "10",
+      "position": 5,
+      "titel": "Entwickeln der Bereitschaft zur Mitgestaltung der freiheitlich-demokratischen Grundordnung",
+      "text": "Die Schüler vertiefen ihr Wissen zu unterschiedlich geprägten Wertesystemen und erweitern ihr Verständnis der Vorzüge einer freiheitlichen und demokratischen Staatsordnung.",
+      "nachweis": "Die Schüler weisen die Kompetenz in den Lernbereichen der Klassenstufe 10 nach."
+    }
+  ],
+  "lernbereiche": [
+    {
+      "id": "ges-5-lb1",
+      "nummer": 1,
+      "stufe": "5",
+      "titel": "Alltägliche Begegnungen mit Geschichte",
+      "ustd": 4,
+      "lernziele": [
+        {
+          "id": "ges-5-lb1-einblick-gewinnen-in-verschiedene-medien-die-infor",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in verschiedene Medien, die Informationen über Vergangenheit enthalten",
+          "unterziele": []
+        },
+        {
+          "id": "ges-5-lb1-kennen-des-quellenbegriffes-und-der-vielfalt-histo",
+          "operator": "Kennen",
+          "titel": "Kennen des Quellenbegriffes und der Vielfalt historischer Quellen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-5-lb2",
+      "nummer": 2,
+      "stufe": "5",
+      "titel": "Längsschnitt: Auf den Spuren der frühen Menschen",
+      "ustd": 14,
+      "lernziele": [
+        {
+          "id": "ges-5-lb2-kennen-von-unterschieden-in-der-lebensweise-fruehe",
+          "operator": "Kennen",
+          "titel": "Kennen von Unterschieden in der Lebensweise früher Menschen",
+          "unterziele": [
+            {
+              "id": "ges-5-lb2-kennen-von-unterschieden-in-der-lebensweise-fruehe-u1",
+              "titel": "Vergleich einiger Aspekte der Lebensweise der Menschen von der Altsteinzeit bis zur Eisenzeit"
+            },
+            {
+              "id": "ges-5-lb2-kennen-von-unterschieden-in-der-lebensweise-fruehe-u2",
+              "titel": "Entstehung und Entwicklung der Arbeitsteilung"
+            }
+          ]
+        },
+        {
+          "id": "ges-5-lb2-kennen-verschiedener-aspekte-einer-hochkultur-am-b",
+          "operator": "Kennen",
+          "titel": "Kennen verschiedener Aspekte einer Hochkultur am Beispiel Ägyptens",
+          "unterziele": []
+        },
+        {
+          "id": "ges-5-lb2-kennen-verschiedener-formen-des-zeitlichen-einordn",
+          "operator": "Kennen",
+          "titel": "Kennen verschiedener Formen des zeitlichen Einordnens",
+          "unterziele": [
+            {
+              "id": "ges-5-lb2-kennen-verschiedener-formen-des-zeitlichen-einordn-u1",
+              "titel": "Zeitleiste"
+            },
+            {
+              "id": "ges-5-lb2-kennen-verschiedener-formen-des-zeitlichen-einordn-u2",
+              "titel": "Ordnen von Bildern"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ges-5-lb3",
+      "nummer": 3,
+      "stufe": "5",
+      "titel": "Griechenland als Wurzel der europäischen Kultur",
+      "ustd": 7,
+      "lernziele": [
+        {
+          "id": "ges-5-lb3-kennen-von-gemeinsamkeiten-des-lebens-im-antiken-g",
+          "operator": "Kennen",
+          "titel": "Kennen von Gemeinsamkeiten des Lebens im antiken Griechenland und unserer Zeit",
+          "unterziele": [
+            {
+              "id": "ges-5-lb3-kennen-von-gemeinsamkeiten-des-lebens-im-antiken-g-u1",
+              "titel": "Kunst, Kultur, Religion, Wortschatz"
+            },
+            {
+              "id": "ges-5-lb3-kennen-von-gemeinsamkeiten-des-lebens-im-antiken-g-u2",
+              "titel": "um 500 v.Chr. Herausbildung der Demokratie"
+            }
+          ]
+        },
+        {
+          "id": "ges-5-lb3-einblick-gewinnen-in-die-arbeit-von-archaeologen-u",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Arbeit von Archäologen und in den Umgang mit gegenständlichen Quellen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-5-wb4",
+      "nummer": 4,
+      "stufe": "5",
+      "titel": "Regional- bzw. Heimatgeschichte",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ges-5-wb4-einblick-gewinnen-in-einen-aspekt-der-regional-und",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in einen Aspekt der Regional- und Heimatgeschichte",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-6-lb1",
+      "nummer": 1,
+      "stufe": "6",
+      "titel": "Rom auf dem Weg zur Weltmacht",
+      "ustd": 11,
+      "lernziele": [
+        {
+          "id": "ges-6-lb1-einblick-gewinnen-in-wichtige-stationen-der-entste",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in wichtige Stationen der Entstehung des römischen Imperiums",
+          "unterziele": []
+        },
+        {
+          "id": "ges-6-lb1-kennen-verschiedener-gesichtspunkte-des-alltagsleb",
+          "operator": "Kennen",
+          "titel": "Kennen verschiedener Gesichtspunkte des Alltagslebens im römischen Kaiserreich zu Beginn unserer Zeitrechnung unter Kaiser Augustus",
+          "unterziele": []
+        },
+        {
+          "id": "ges-6-lb1-sich-positionieren-zu-darstellungen-roemischer-ges",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Darstellungen römischer Geschichte in Massenmedien",
+          "unterziele": []
+        },
+        {
+          "id": "ges-6-lb1-kennen-der-arbeit-mit-traditionellen-und-digitalen",
+          "operator": "Kennen",
+          "titel": "Kennen der Arbeit mit traditionellen und digitalen Geschichtskarten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-6-lb2",
+      "nummer": 2,
+      "stufe": "6",
+      "titel": "Die römische Zivilisation und ihre prägenden Wirkungen für Europa",
+      "ustd": 12,
+      "lernziele": [
+        {
+          "id": "ges-6-lb2-einblick-gewinnen-in-den-bergangsprozess-von-der-r",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in den Übergangsprozess von der römischen Antike zum europäischen Mittelalter",
+          "unterziele": [
+            {
+              "id": "ges-6-lb2-einblick-gewinnen-in-den-bergangsprozess-von-der-r-u1",
+              "titel": "Aspekte der prägenden Wirkung der römischen Zivilisation"
+            },
+            {
+              "id": "ges-6-lb2-einblick-gewinnen-in-den-bergangsprozess-von-der-r-u2",
+              "titel": "Kulturaustausch in Germanien"
+            }
+          ]
+        },
+        {
+          "id": "ges-6-lb2-einblick-gewinnen-in-die-entstehung-der-mittelalte",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Entstehung der mittelalterlichen Reichsstruktur",
+          "unterziele": [
+            {
+              "id": "ges-6-lb2-einblick-gewinnen-in-die-entstehung-der-mittelalte-u1",
+              "titel": "Frankenreich"
+            },
+            {
+              "id": "ges-6-lb2-einblick-gewinnen-in-die-entstehung-der-mittelalte-u2",
+              "titel": "Staatenbildung auf dem Boden des Frankenreichs"
+            }
+          ]
+        },
+        {
+          "id": "ges-6-lb2-bertragen-von-informationen-aus-geschichtskarten-z",
+          "operator": "Übertragen",
+          "titel": "Übertragen von Informationen aus Geschichtskarten zur Rekonstruktion einfacher historischer Entwicklungen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-6-lb3",
+      "nummer": 3,
+      "stufe": "6",
+      "titel": "Fallbeispiel: Die Stadt im europäischen Mittelalter",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-6-lb3-kennen-von-aspekten-des-lebens-in-einer-mittelalte",
+          "operator": "Kennen",
+          "titel": "Kennen von Aspekten des Lebens in einer mittelalterlichen Stadt",
+          "unterziele": [
+            {
+              "id": "ges-6-lb3-kennen-von-aspekten-des-lebens-in-einer-mittelalte-u1",
+              "titel": "Stadtansichten und Stadtplan"
+            },
+            {
+              "id": "ges-6-lb3-kennen-von-aspekten-des-lebens-in-einer-mittelalte-u2",
+              "titel": "Bevölkerungsstruktur und Alltag"
+            },
+            {
+              "id": "ges-6-lb3-kennen-von-aspekten-des-lebens-in-einer-mittelalte-u3",
+              "titel": "Städtebünde und ihre Bedeutung"
+            }
+          ]
+        },
+        {
+          "id": "ges-6-lb3-beherrschen-der-arbeit-mit-traditionellen-und-digi",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Arbeit mit traditionellen und digitalen Geschichtskarten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-6-lb4",
+      "nummer": 4,
+      "stufe": "6",
+      "titel": "Querschnitt: Zusammentreffen der Religionen im europäischen Mittelalter",
+      "ustd": 7,
+      "lernziele": [
+        {
+          "id": "ges-6-lb4-einblick-gewinnen-in-verschiedene-formen-religioes",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in verschiedene Formen religiösen Lebens",
+          "unterziele": []
+        },
+        {
+          "id": "ges-6-lb4-sich-positionieren-zum-zusammentreffen-der-religio",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zum Zusammentreffen der Religionen",
+          "unterziele": [
+            {
+              "id": "ges-6-lb4-sich-positionieren-zum-zusammentreffen-der-religio-u1",
+              "titel": "Kreuzzüge als Zusammenstoß von Kulturen"
+            }
+          ]
+        },
+        {
+          "id": "ges-6-lb4-einblick-gewinnen-in-das-zusammenleben-der-kulture",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Zusammenleben der Kulturen in Südspanien",
+          "unterziele": []
+        },
+        {
+          "id": "ges-6-lb4-anwenden-von-verfahren-zur-auswertung-von-traditio",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Verfahren zur Auswertung von traditionellen und digitalen Geschichtskarten",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-6-lb5",
+      "nummer": 5,
+      "stufe": "6",
+      "titel": "Längsschnitt: Freiheit und Unfreiheit in der Geschichte",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-6-lb5-kennen-von-formen-der-freiheit-und-unfreiheit-in-a",
+          "operator": "Kennen",
+          "titel": "Kennen von Formen der Freiheit und Unfreiheit in Antike, Mittelalter und Gegenwart",
+          "unterziele": [
+            {
+              "id": "ges-6-lb5-kennen-von-formen-der-freiheit-und-unfreiheit-in-a-u1",
+              "titel": "Freie und Sklaven"
+            },
+            {
+              "id": "ges-6-lb5-kennen-von-formen-der-freiheit-und-unfreiheit-in-a-u2",
+              "titel": "freie und abhängige Bauern"
+            },
+            {
+              "id": "ges-6-lb5-kennen-von-formen-der-freiheit-und-unfreiheit-in-a-u3",
+              "titel": "zeitgeschichtliches Beispiel"
+            }
+          ]
+        },
+        {
+          "id": "ges-6-lb5-einblick-gewinnen-in-formen-des-aufbegehrens-gegen",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Formen des Aufbegehrens gegen die Unfreiheit",
+          "unterziele": []
+        },
+        {
+          "id": "ges-6-lb5-beherrschen-von-vorstellungen-von-zeit-und-zeitver",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen von Vorstellungen von Zeit und Zeitverlauf",
+          "unterziele": [
+            {
+              "id": "ges-6-lb5-beherrschen-von-vorstellungen-von-zeit-und-zeitver-u1",
+              "titel": "Kalender, Zeitrechnung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ges-6-wb6",
+      "nummer": 6,
+      "stufe": "6",
+      "titel": "Regional- bzw. Heimatgeschichte",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ges-6-wb6-einblick-gewinnen-in-verschiedene-aspekte-der-regi",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in verschiedene Aspekte der Regional- und Heimatgeschichte",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-7-lb1",
+      "nummer": 1,
+      "stufe": "7",
+      "titel": "Entdeckung und Eroberung der Welt für Europa",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-7-lb1-kennen-von-entdeckungsfahrten-der-europaeer",
+          "operator": "Kennen",
+          "titel": "Kennen von Entdeckungsfahrten der Europäer",
+          "unterziele": [
+            {
+              "id": "ges-7-lb1-kennen-von-entdeckungsfahrten-der-europaeer-u1",
+              "titel": "Kolumbus 1492"
+            },
+            {
+              "id": "ges-7-lb1-kennen-von-entdeckungsfahrten-der-europaeer-u2",
+              "titel": "Weltumsegelung Magellan"
+            }
+          ]
+        },
+        {
+          "id": "ges-7-lb1-sich-positionieren-zum-umgang-der-eroberer-mit-den",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zum Umgang der Eroberer mit den Ureinwohnern",
+          "unterziele": [
+            {
+              "id": "ges-7-lb1-sich-positionieren-zum-umgang-der-eroberer-mit-den-u1",
+              "titel": "Zerstörung einer indianischen Hochkultur"
+            },
+            {
+              "id": "ges-7-lb1-sich-positionieren-zum-umgang-der-eroberer-mit-den-u2",
+              "titel": "Sklaverei und Dreieckshandel"
+            },
+            {
+              "id": "ges-7-lb1-sich-positionieren-zum-umgang-der-eroberer-mit-den-u3",
+              "titel": "Rechtfertigung der europäischen Kolonialmächte"
+            }
+          ]
+        },
+        {
+          "id": "ges-7-lb1-einblick-gewinnen-in-die-oekologischen-veraenderun",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die ökologischen Veränderungen in der alten und neuen Welt",
+          "unterziele": []
+        },
+        {
+          "id": "ges-7-lb1-kennen-des-umgangs-mit-bildquellen",
+          "operator": "Kennen",
+          "titel": "Kennen des Umgangs mit Bildquellen",
+          "unterziele": [
+            {
+              "id": "ges-7-lb1-kennen-des-umgangs-mit-bildquellen-u1",
+              "titel": "zeitgenössische Darstellungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ges-7-lb2",
+      "nummer": 2,
+      "stufe": "7",
+      "titel": "Das Europa der Reformationszeit",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-7-lb2-kennen-grundlegender-sichtweisen-zu-beginn-der-neu",
+          "operator": "Kennen",
+          "titel": "Kennen grundlegender Sichtweisen zu Beginn der Neuzeit im Vergleich zum Mittelalter",
+          "unterziele": [
+            {
+              "id": "ges-7-lb2-kennen-grundlegender-sichtweisen-zu-beginn-der-neu-u1",
+              "titel": "Kopernikus und Leonardo da Vinci"
+            },
+            {
+              "id": "ges-7-lb2-kennen-grundlegender-sichtweisen-zu-beginn-der-neu-u2",
+              "titel": "Martin Luther"
+            },
+            {
+              "id": "ges-7-lb2-kennen-grundlegender-sichtweisen-zu-beginn-der-neu-u3",
+              "titel": "Sachsen als Kernland der Reformation"
+            }
+          ]
+        },
+        {
+          "id": "ges-7-lb2-bertragen-der-leistung-gutenbergs-auf-die-medienen",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Leistung Gutenbergs auf die Medienentwicklung der Gegenwart",
+          "unterziele": []
+        },
+        {
+          "id": "ges-7-lb2-einblick-gewinnen-in-die-folgen-der-reformation",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Folgen der Reformation",
+          "unterziele": []
+        },
+        {
+          "id": "ges-7-lb2-anwenden-von-kenntnissen-zur-auswertung-von-bildqu",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Kenntnissen zur Auswertung von Bildquellen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-7-lb3",
+      "nummer": 3,
+      "stufe": "7",
+      "titel": "Revolution und Reform im Europa der Neuzeit",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-7-lb3-kennen-unterschiedlicher-reaktionen-auf-den-absolu",
+          "operator": "Kennen",
+          "titel": "Kennen unterschiedlicher Reaktionen auf den Absolutismus",
+          "unterziele": [
+            {
+              "id": "ges-7-lb3-kennen-unterschiedlicher-reaktionen-auf-den-absolu-u1",
+              "titel": "Frankreich unter Ludwig XIV."
+            },
+            {
+              "id": "ges-7-lb3-kennen-unterschiedlicher-reaktionen-auf-den-absolu-u2",
+              "titel": "Reformversuche der Aufklärung"
+            },
+            {
+              "id": "ges-7-lb3-kennen-unterschiedlicher-reaktionen-auf-den-absolu-u3",
+              "titel": "Französische Revolution 1789 - 1794"
+            }
+          ]
+        },
+        {
+          "id": "ges-7-lb3-bertragen-der-kenntnisse-zum-umgang-mit-bildquelle",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zum Umgang mit Bildquellen auf Herrscherporträts",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-7-lb4",
+      "nummer": 4,
+      "stufe": "7",
+      "titel": "Deutsche Staaten und Europa im 19. Jahrhundert",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-7-lb4-einblick-gewinnen-in-die-politische-und-territoria",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die politische und territoriale Neuordnung Europas und Deutschlands im 19. Jahrhundert",
+          "unterziele": [
+            {
+              "id": "ges-7-lb4-einblick-gewinnen-in-die-politische-und-territoria-u1",
+              "titel": "Ordnung Europas durch Napoleon und den Wiener Kongress"
+            },
+            {
+              "id": "ges-7-lb4-einblick-gewinnen-in-die-politische-und-territoria-u2",
+              "titel": "Europäische Revolution 1848/49"
+            }
+          ]
+        },
+        {
+          "id": "ges-7-lb4-kennen-von-aspekten-der-deutschen-reichsgruendung",
+          "operator": "Kennen",
+          "titel": "Kennen von Aspekten der deutschen Reichsgründung 1871",
+          "unterziele": []
+        },
+        {
+          "id": "ges-7-lb4-bertragen-der-kenntnisse-zum-umgang-mit-bildquelle",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zum Umgang mit Bildquellen auf Karikaturen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-7-lb5",
+      "nummer": 5,
+      "stufe": "7",
+      "titel": "Längsschnitt: Fortschritt und Stagnation in Wirtschaft und Gesellschaft",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-7-lb5-einblick-gewinnen-in-den-umgang-mit-krankheiten-un",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in den Umgang mit Krankheiten und Seuchen in Mittelalter und Neuzeit",
+          "unterziele": [
+            {
+              "id": "ges-7-lb5-einblick-gewinnen-in-den-umgang-mit-krankheiten-un-u1",
+              "titel": "mittelalterliche Erklärungsversuche"
+            },
+            {
+              "id": "ges-7-lb5-einblick-gewinnen-in-den-umgang-mit-krankheiten-un-u2",
+              "titel": "medizinische Entdeckungen und Erfindungen und deren Auswirkungen"
+            }
+          ]
+        },
+        {
+          "id": "ges-7-lb5-einblick-gewinnen-in-die-zeit-der-industrialisieru",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Zeit der Industrialisierung",
+          "unterziele": []
+        },
+        {
+          "id": "ges-7-lb5-kennen-von-aspekten-der-sozialen-frage-und-einiger",
+          "operator": "Kennen",
+          "titel": "Kennen von Aspekten der sozialen Frage und einiger Lösungsversuche",
+          "unterziele": []
+        },
+        {
+          "id": "ges-7-lb5-beherrschen-des-umgangs-mit-bildquellen-aus-der-ze",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen des Umgangs mit Bildquellen aus der Zeit der Industriellen Revolution",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-7-wb6",
+      "nummer": 6,
+      "stufe": "7",
+      "titel": "Regional- bzw. Heimatgeschichte",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ges-7-wb6-kennen-von-aspekten-der-regional-und-heimatgeschic",
+          "operator": "Kennen",
+          "titel": "Kennen von Aspekten der Regional- und Heimatgeschichte",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-8-lb1",
+      "nummer": 1,
+      "stufe": "8",
+      "titel": "Krieg und Kriegserfahrung der Völker Europas",
+      "ustd": 8,
+      "lernziele": [
+        {
+          "id": "ges-8-lb1-kennen-von-anlass-und-ursachen-des-ersten-weltkrie",
+          "operator": "Kennen",
+          "titel": "Kennen von Anlass und Ursachen des Ersten Weltkrieges 1914 - 1918",
+          "unterziele": [
+            {
+              "id": "ges-8-lb1-kennen-von-anlass-und-ursachen-des-ersten-weltkrie-u1",
+              "titel": "Imperialismus, Militarismus, Nationalismus, Rassismus"
+            },
+            {
+              "id": "ges-8-lb1-kennen-von-anlass-und-ursachen-des-ersten-weltkrie-u2",
+              "titel": "Kriegserfahrung"
+            }
+          ]
+        },
+        {
+          "id": "ges-8-lb1-sich-positionieren-zu-reaktionen-der-menschen-in-d",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Reaktionen der Menschen in der Zeit um den Ersten Weltkrieg am Beispiel des Expressionismus",
+          "unterziele": []
+        },
+        {
+          "id": "ges-8-lb1-kennen-von-verfahren-zur-rekonstruktion-von-geschi",
+          "operator": "Kennen",
+          "titel": "Kennen von Verfahren zur Rekonstruktion von Geschichte aus Bildquellen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-8-lb2",
+      "nummer": 2,
+      "stufe": "8",
+      "titel": "Wege aus dem Krieg – Europa im Umbruch",
+      "ustd": 8,
+      "lernziele": [
+        {
+          "id": "ges-8-lb2-bertragen-der-kenntnisse-ueber-kriegserfahrungen-a",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über Kriegserfahrungen auf die Veränderungen nach dem Krieg",
+          "unterziele": [
+            {
+              "id": "ges-8-lb2-bertragen-der-kenntnisse-ueber-kriegserfahrungen-a-u1",
+              "titel": "Revolution 1917 in Russland"
+            },
+            {
+              "id": "ges-8-lb2-bertragen-der-kenntnisse-ueber-kriegserfahrungen-a-u2",
+              "titel": "Revolution 1918 in Deutschland"
+            }
+          ]
+        },
+        {
+          "id": "ges-8-lb2-kennen-wichtiger-bestimmungen-des-versailler-vertr",
+          "operator": "Kennen",
+          "titel": "Kennen wichtiger Bestimmungen des Versailler Vertrages von 1919 und nationalstaatliche Gründungen",
+          "unterziele": []
+        },
+        {
+          "id": "ges-8-lb2-anwenden-der-kenntnisse-im-umgang-mit-bild-und-ton",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse im Umgang mit Bild- und Tonquellen auf Dokumentarfilme",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-8-lb3",
+      "nummer": 3,
+      "stufe": "8",
+      "titel": "Querschnitt: Demokratie und Diktatur in Europa",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-8-lb3-einblick-gewinnen-in-wesentliche-etappen-der-entwi",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in wesentliche Etappen der Entwicklung der Weimarer Republik und der Sowjetunion zwischen den Weltkriegen",
+          "unterziele": []
+        },
+        {
+          "id": "ges-8-lb3-kennen-von-unterschieden-zwischen-demokratien-und",
+          "operator": "Kennen",
+          "titel": "Kennen von Unterschieden zwischen Demokratien und Diktaturen in der Zeit zwischen den Weltkriegen am Beispiel der Weimarer Republik und der Sowjetunion",
+          "unterziele": [
+            {
+              "id": "ges-8-lb3-kennen-von-unterschieden-zwischen-demokratien-und-u1",
+              "titel": "Mitbestimmung des Volkes"
+            },
+            {
+              "id": "ges-8-lb3-kennen-von-unterschieden-zwischen-demokratien-und-u2",
+              "titel": "Umgang mit politischen Gegnern"
+            }
+          ]
+        },
+        {
+          "id": "ges-8-lb3-kennen-von-moeglichkeiten-und-grenzen-der-quellenk",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten und Grenzen der Quellenkritik",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-8-lb4",
+      "nummer": 4,
+      "stufe": "8",
+      "titel": "Herrschaft und Alltag im Nationalsozialismus",
+      "ustd": 14,
+      "lernziele": [
+        {
+          "id": "ges-8-lb4-kennen-von-herrschaftsstrukturen-der-nationalsozia",
+          "operator": "Kennen",
+          "titel": "Kennen von Herrschaftsstrukturen der nationalsozialistischen Diktatur unter Hitler 1933 - 1945",
+          "unterziele": [
+            {
+              "id": "ges-8-lb4-kennen-von-herrschaftsstrukturen-der-nationalsozia-u1",
+              "titel": "nationalsozialistische Ideologie"
+            },
+            {
+              "id": "ges-8-lb4-kennen-von-herrschaftsstrukturen-der-nationalsozia-u2",
+              "titel": "Machtübernahme"
+            },
+            {
+              "id": "ges-8-lb4-kennen-von-herrschaftsstrukturen-der-nationalsozia-u3",
+              "titel": "Führerstaat"
+            },
+            {
+              "id": "ges-8-lb4-kennen-von-herrschaftsstrukturen-der-nationalsozia-u4",
+              "titel": "Ausgrenzung, Entrechtung und Verfolgung"
+            }
+          ]
+        },
+        {
+          "id": "ges-8-lb4-einblick-gewinnen-in-den-verlauf-des-zweiten-weltk",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in den Verlauf des Zweiten Weltkrieges",
+          "unterziele": []
+        },
+        {
+          "id": "ges-8-lb4-kennen-von-formen-des-widerstandes",
+          "operator": "Kennen",
+          "titel": "Kennen von Formen des Widerstandes",
+          "unterziele": []
+        },
+        {
+          "id": "ges-8-lb4-beurteilen-des-alltagslebens-von-kindern-und-jugen",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen des Alltagslebens von Kindern und Jugendlichen im NS-Staat",
+          "unterziele": []
+        },
+        {
+          "id": "ges-8-lb4-sich-positionieren-zu-formen-von-propaganda",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Formen von Propaganda",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-8-lb5",
+      "nummer": 5,
+      "stufe": "8",
+      "titel": "Völkermord und Kriegsverbrechen",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-8-lb5-kennen-der-einmaligkeit-der-shoa-des-holocaust",
+          "operator": "Kennen",
+          "titel": "Kennen der Einmaligkeit der Shoa/des Holocaust",
+          "unterziele": [
+            {
+              "id": "ges-8-lb5-kennen-der-einmaligkeit-der-shoa-des-holocaust-u1",
+              "titel": "Prozess der Ausgrenzung, Entrechtung und Verfolgung der Juden"
+            },
+            {
+              "id": "ges-8-lb5-kennen-der-einmaligkeit-der-shoa-des-holocaust-u2",
+              "titel": "Wannsee-Konferenz 1942"
+            },
+            {
+              "id": "ges-8-lb5-kennen-der-einmaligkeit-der-shoa-des-holocaust-u3",
+              "titel": "Massenerschießungen, Vernichtungslager, Todesmärsche"
+            }
+          ]
+        },
+        {
+          "id": "ges-8-lb5-kennen-von-moeglichkeiten-juristischer-aufarbeitun",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten juristischer Aufarbeitung von Kriegsverbrechen und Völkermord",
+          "unterziele": [
+            {
+              "id": "ges-8-lb5-kennen-von-moeglichkeiten-juristischer-aufarbeitun-u1",
+              "titel": "Kriegsverbrechen und Verbrechen gegen die Menschlichkeit im Zweiten Weltkrieg 1939 - 1945"
+            },
+            {
+              "id": "ges-8-lb5-kennen-von-moeglichkeiten-juristischer-aufarbeitun-u2",
+              "titel": "Nürnberger Prozesse"
+            },
+            {
+              "id": "ges-8-lb5-kennen-von-moeglichkeiten-juristischer-aufarbeitun-u3",
+              "titel": "UN-Strafgerichtshof für Verbrechen gegen Frieden und Menschenrechte in Den Haag"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ges-8-wb6",
+      "nummer": 6,
+      "stufe": "8",
+      "titel": "Regional- bzw. Heimatgeschichte",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ges-8-wb6-bertragen-der-kenntnisse-auf-aspekte-der-regional",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse auf Aspekte der Regional- und Heimatgeschichte",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-9-lb1",
+      "nummer": 1,
+      "stufe": "9",
+      "titel": "Die Mauer – ein Symbol für die Teilung Deutschlands, Europas und der Welt",
+      "ustd": 17,
+      "lernziele": [
+        {
+          "id": "ges-9-lb1-kennen-von-grundzuegen-der-teilung-deutschlands-na",
+          "operator": "Kennen",
+          "titel": "Kennen von Grundzügen der Teilung Deutschlands nach dem Zweiten Weltkrieg",
+          "unterziele": [
+            {
+              "id": "ges-9-lb1-kennen-von-grundzuegen-der-teilung-deutschlands-na-u1",
+              "titel": "Potsdamer Konferenz 1945"
+            },
+            {
+              "id": "ges-9-lb1-kennen-von-grundzuegen-der-teilung-deutschlands-na-u2",
+              "titel": "Gründung der beiden deutschen Staaten 1949"
+            },
+            {
+              "id": "ges-9-lb1-kennen-von-grundzuegen-der-teilung-deutschlands-na-u3",
+              "titel": "Volksaufstand am 17. Juni 1953"
+            },
+            {
+              "id": "ges-9-lb1-kennen-von-grundzuegen-der-teilung-deutschlands-na-u4",
+              "titel": "Mauerbau am 13. August 1961"
+            }
+          ]
+        },
+        {
+          "id": "ges-9-lb1-kennen-des-alltags-in-ost-und-west",
+          "operator": "Kennen",
+          "titel": "Kennen des Alltags in Ost und West",
+          "unterziele": []
+        },
+        {
+          "id": "ges-9-lb1-bertragen-der-kenntnisse-von-der-politischen-teilu",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse von der politischen Teilung Deutschlands auf Europa oder ein außereuropäisches Beispiel",
+          "unterziele": []
+        },
+        {
+          "id": "ges-9-lb1-kennen-von-moeglichkeiten-und-grenzen-der-nutzung",
+          "operator": "Kennen",
+          "titel": "Kennen von Möglichkeiten und Grenzen der Nutzung von Spielfilmen als Informationsquelle über die Vergangenheit",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-9-lb2",
+      "nummer": 2,
+      "stufe": "9",
+      "titel": "Längsschnitt: Europa im Aufbruch",
+      "ustd": 13,
+      "lernziele": [
+        {
+          "id": "ges-9-lb2-kennen-des-prozesses-der-europaeischen-integration",
+          "operator": "Kennen",
+          "titel": "Kennen des Prozesses der europäischen Integration in Grundzügen",
+          "unterziele": [
+            {
+              "id": "ges-9-lb2-kennen-des-prozesses-der-europaeischen-integration-u1",
+              "titel": "Aussöhnung und Annäherung nach dem Zweiten Weltkrieg"
+            },
+            {
+              "id": "ges-9-lb2-kennen-des-prozesses-der-europaeischen-integration-u2",
+              "titel": "Reformversuche und Zusammenbruch des Ostblocks"
+            }
+          ]
+        },
+        {
+          "id": "ges-9-lb2-einblick-gewinnen-in-wesentliche-etappen-der-europ",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in wesentliche Etappen der Europäischen Union",
+          "unterziele": []
+        },
+        {
+          "id": "ges-9-lb2-sich-positionieren-zur-deutschen-wiedervereinigung",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur deutschen Wiedervereinigung",
+          "unterziele": [
+            {
+              "id": "ges-9-lb2-sich-positionieren-zur-deutschen-wiedervereinigung-u1",
+              "titel": "friedliche Revolution in der DDR 1989"
+            },
+            {
+              "id": "ges-9-lb2-sich-positionieren-zur-deutschen-wiedervereinigung-u2",
+              "titel": "Deutsche Einheit 3. Oktober 1990"
+            }
+          ]
+        },
+        {
+          "id": "ges-9-lb2-einblick-gewinnen-in-die-methode-der-zeitzeugenbef",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Methode der Zeitzeugenbefragung",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-9-lb3",
+      "nummer": 3,
+      "stufe": "9",
+      "titel": "USA und Europa",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-9-lb3-kennen-ausgewaehlter-aspekte-des-aufstiegs-der-usa",
+          "operator": "Kennen",
+          "titel": "Kennen ausgewählter Aspekte des Aufstiegs der USA zur Weltmacht im 20. Jahrhundert und des gegenwärtigen Verhältnisses zu Europa",
+          "unterziele": []
+        },
+        {
+          "id": "ges-9-lb3-sich-positionieren-zu-praegenden-wirkungen-us-amer",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu prägenden Wirkungen US-amerikanischer Wertevorstellungen auf Europa",
+          "unterziele": []
+        },
+        {
+          "id": "ges-9-lb3-bertragen-der-kenntnisse-ueber-die-nutzung-von-spi",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über die Nutzung von Spielfilmen als historische Quelle im Hinblick auf den Einfluss US-amerikanischer Wertevorstellungen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-9-lb4",
+      "nummer": 4,
+      "stufe": "9",
+      "titel": "Fallbeispiel: Historische Wurzeln eines aktuellen Konflikts",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-9-lb4-kennen-von-loesungsversuchen-zu-einem-aktuellen-ko",
+          "operator": "Kennen",
+          "titel": "Kennen von Lösungsversuchen zu einem aktuellen Konflikt",
+          "unterziele": [
+            {
+              "id": "ges-9-lb4-kennen-von-loesungsversuchen-zu-einem-aktuellen-ko-u1",
+              "titel": "historische Wurzeln"
+            },
+            {
+              "id": "ges-9-lb4-kennen-von-loesungsversuchen-zu-einem-aktuellen-ko-u2",
+              "titel": "Rolle Europas"
+            },
+            {
+              "id": "ges-9-lb4-kennen-von-loesungsversuchen-zu-einem-aktuellen-ko-u3",
+              "titel": "Rolle der Vereinten Nationen"
+            }
+          ]
+        },
+        {
+          "id": "ges-9-lb4-beurteilen-zeitgeschichtlicher-ereignisse-in-tradi",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen zeitgeschichtlicher Ereignisse in traditionellen und digitalen Medien",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-9-wb5",
+      "nummer": 5,
+      "stufe": "9",
+      "titel": "Regional bzw. Heimatgeschichte",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ges-9-wb5-anwenden-von-kenntnissen-auf-aspekte-der-regional",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Kenntnissen auf Aspekte der Regional- und Heimatgeschichte",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-10-lb1",
+      "nummer": 1,
+      "stufe": "10",
+      "titel": "Querschnitt: Ost und West – Jugend im geteilten Deutschland",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-10-lb1-anwenden-von-kenntnissen-der-politischen-geschich",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Kenntnissen der politischen Geschichte auf das Leben junger Menschen im geteilten Deutschland",
+          "unterziele": [
+            {
+              "id": "ges-10-lb1-anwenden-von-kenntnissen-der-politischen-geschich-u1",
+              "titel": "Rolle von Jungen und Mädchen"
+            },
+            {
+              "id": "ges-10-lb1-anwenden-von-kenntnissen-der-politischen-geschich-u2",
+              "titel": "Schulalltag"
+            },
+            {
+              "id": "ges-10-lb1-anwenden-von-kenntnissen-der-politischen-geschich-u3",
+              "titel": "Probleme der Identitätsfindung"
+            }
+          ]
+        },
+        {
+          "id": "ges-10-lb1-kennen-der-methode-der-zeitzeugenbefragung",
+          "operator": "Kennen",
+          "titel": "Kennen der Methode der Zeitzeugenbefragung",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-10-lb2",
+      "nummer": 2,
+      "stufe": "10",
+      "titel": "Längsschnitt: Migration und Integration – Flucht und Vertreibung in der Geschichte",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-10-lb2-sich-positionieren-zu-migrationsursachen-und-inte",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Migrationsursachen und Integrationsbemühungen",
+          "unterziele": [
+            {
+              "id": "ges-10-lb2-sich-positionieren-zu-migrationsursachen-und-inte-u1",
+              "titel": "Auswanderung von Deutschen/Sorben nach Amerika im 19. Jahrhundert"
+            },
+            {
+              "id": "ges-10-lb2-sich-positionieren-zu-migrationsursachen-und-inte-u2",
+              "titel": "Flucht und Vertreibung im Gefolge des Zweiten Weltkrieges"
+            },
+            {
+              "id": "ges-10-lb2-sich-positionieren-zu-migrationsursachen-und-inte-u3",
+              "titel": "aktuelles Beispiel"
+            }
+          ]
+        },
+        {
+          "id": "ges-10-lb2-anwenden-der-vergleichenden-arbeit-mit-verschiede",
+          "operator": "Anwenden",
+          "titel": "Anwenden der vergleichenden Arbeit mit verschiedenen Quellen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-10-lb3",
+      "nummer": 3,
+      "stufe": "10",
+      "titel": "Fallbeispiel: Held oder Tyrann – Die Rolle der Persönlichkeit in der Geschichte",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-10-lb3-sich-positionieren-zu-urteilen-ueber-eine-histori",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Urteilen über eine historische Persönlichkeit",
+          "unterziele": [
+            {
+              "id": "ges-10-lb3-sich-positionieren-zu-urteilen-ueber-eine-histori-u1",
+              "titel": "Einfluss der Persönlichkeit auf das gesellschaftliche Leben"
+            },
+            {
+              "id": "ges-10-lb3-sich-positionieren-zu-urteilen-ueber-eine-histori-u2",
+              "titel": "Rollenverhalten und -verständnis als Mann/Frau"
+            },
+            {
+              "id": "ges-10-lb3-sich-positionieren-zu-urteilen-ueber-eine-histori-u3",
+              "titel": "Bewertungsmaßstäbe von Urteilenden"
+            }
+          ]
+        },
+        {
+          "id": "ges-10-lb3-beurteilen-der-darstellung-von-vergangenheit-in-d",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Darstellung von Vergangenheit in Dokumentarfilm/Spielfilm",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-10-lb4",
+      "nummer": 4,
+      "stufe": "10",
+      "titel": "Fallbeispiel: Wahrheit und Manipulation – Instrumentalisierung der Vergangenheit",
+      "ustd": 10,
+      "lernziele": [
+        {
+          "id": "ges-10-lb4-kennen-von-beispielen-der-manipulation-und-instru",
+          "operator": "Kennen",
+          "titel": "Kennen von Beispielen der Manipulation und Instrumentalisierung von Geschichte",
+          "unterziele": [
+            {
+              "id": "ges-10-lb4-kennen-von-beispielen-der-manipulation-und-instru-u1",
+              "titel": "Dolchstoßlegende"
+            },
+            {
+              "id": "ges-10-lb4-kennen-von-beispielen-der-manipulation-und-instru-u2",
+              "titel": "ein weiteres Beispiel"
+            }
+          ]
+        },
+        {
+          "id": "ges-10-lb4-sich-positionieren-zum-verhaeltnis-von-vergangenh",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zum Verhältnis von Vergangenheit und Geschichte",
+          "unterziele": [
+            {
+              "id": "ges-10-lb4-sich-positionieren-zum-verhaeltnis-von-vergangenh-u1",
+              "titel": "Geschichte als Konstrukt"
+            },
+            {
+              "id": "ges-10-lb4-sich-positionieren-zum-verhaeltnis-von-vergangenh-u2",
+              "titel": "Möglichkeiten und Grenzen der Erforschung der Vergangenheit"
+            }
+          ]
+        },
+        {
+          "id": "ges-10-lb4-anwenden-von-kenntnissen-zur-quellenkritik",
+          "operator": "Anwenden",
+          "titel": "Anwenden von Kenntnissen zur Quellenkritik",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "ges-10-wb5",
+      "nummer": 5,
+      "stufe": "10",
+      "titel": "Regional- bzw. Heimatgeschichte",
+      "ustd": 0,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "ges-10-wb5-beurteilen-von-aspekten-der-regional-und-heimatge",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Aspekten der Regional- und Heimatgeschichte",
+          "unterziele": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2129 @@
+{
+  "stufen": [
+    {
+      "id": "5",
+      "titel": "Klasse 5",
+      "klassen": [
+        5
+      ]
+    },
+    {
+      "id": "6",
+      "titel": "Klasse 6",
+      "klassen": [
+        6
+      ]
+    },
+    {
+      "id": "7",
+      "titel": "Klasse 7",
+      "klassen": [
+        7
+      ]
+    },
+    {
+      "id": "8",
+      "titel": "Klasse 8",
+      "klassen": [
+        8
+      ]
+    },
+    {
+      "id": "9",
+      "titel": "Klasse 9",
+      "klassen": [
+        9
+      ]
+    },
+    {
+      "id": "10",
+      "titel": "Klasse 10",
+      "klassen": [
+        10
+      ]
+    }
+  ],
+  "kompetenzen": [
+    {
+      "id": "geo-5-erkennen-von-raumstrukturen-und-prozessen",
+      "stufe": "5",
+      "position": 1,
+      "titel": "Erkennen von Raumstrukturen und -prozessen",
+      "text": "Über die Beschreibung von Merkmalen verschiedener Landschaften unterschiedlichen Maßstabs eignen sich die Schüler Wissen zu ausgewählten Naturfaktoren an und erkennen Raumstrukturen. Sie erfassen einfache Zusammenhänge zwischen Klima und Vegetation sowie zwischen geologischem Bau und Relief. Die Schüler können Merkmale und Entwicklungen von Ballungsgebieten am Beispiel des Ruhrgebietes beschreiben.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-5-entwickeln-von-raumbezogener-handlungskompetenz",
+      "stufe": "5",
+      "position": 2,
+      "titel": "Entwickeln von raumbezogener Handlungskompetenz",
+      "text": "Über die Diskussion zur Nutzung von Räumen gewinnen die Schüler Grundeinstellungen zum Umgang mit der Natur und leiten Schlussfolgerungen für das eigene Handeln ab. Am Beispiel des Tourismus, des Bergbaus und seiner Folgelandschaften lernen sie Eingriffe des Menschen in den Naturhaushalt zu bewerten. Die Schüler entwickeln Interesse für ihren Heimatraum. Sie akzeptieren die Lebensweise verschiedener Völker der Erde und entwickeln dabei auch das Verständnis für ihre eigene Lebensweise weiter.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-5-erwerben-topographischen-orientierungswissens-und-raeu",
+      "stufe": "5",
+      "position": 3,
+      "titel": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+      "text": "Die Schüler kennen die Gliederung der Erde in Kontinente und Ozeane. Sie gebrauchen den Äquator und die Himmelsrichtungen als Orientierungsgrundlage. Die Schüler kennen die politisch-administrative und die naturräumliche Gliederung Deutschlands und erwerben ein topographisches Grundwissen.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-5-aneignen-geographischer-denk-und-arbeitsweisen-sowie-e",
+      "stufe": "5",
+      "position": 4,
+      "titel": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+      "text": "Die Schüler beschreiben die Lage geographischer Objekte und Räume vorwiegend nach Himmelsrichtungen und stellen einfache Lagebeziehungen her. Sie erlernen Fähigkeiten im Umgang mit dem Schulatlas und können seine Suchinstrumente benutzen. Die Schüler sind in der Lage, thematische und physische Karten mittels traditioneller und digitaler Medien zu lesen. Dabei erlernen sie den Umgang mit der Maßstabsleiste und das Messen von Entfernungen. Die Schüler können einfache kartographische Skizzen und Profilskizzen zeichnen. Sie lesen Temperatur- und Niederschlagswerte aus Klimadarstellungen ab. Die Schüler gewinnen über konkrete Aufgabenstellungen Informationen aus einfachen Sachtexten, Bildern, Tabellen und Diagrammen. Sie sind in der Lage, geographische Erkundungen durchzuführen, sich im Gelände mit Karte, Kompass und digitalen Hilfsmitteln zu orientieren und einfache Kartierungen anzufertigen. Dabei lernen sie den Ablauf einer Fachexkursion kennen. Die Schüler beginnen ein System geographischer Fachbegriffe zu entwickeln.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-6-erkennen-von-raumstrukturen-und-prozessen",
+      "stufe": "6",
+      "position": 1,
+      "titel": "Erkennen von Raumstrukturen und -prozessen",
+      "text": "Über die Begegnung mit ausgewählten Verkehrsprojekten erlangen die Schüler Kenntnisse zum Verkehrsnetz Europas und lernen dabei seine Bedeutsamkeit für den Kontinent und den Heimatraum kennen. Sie erfassen ausgewählte Naturfaktoren in ihrer Auswirkung auf Raum und Mensch und erkennen deren Einfluss auf die wirtschaftliche Nutzung. Die Schüler erkennen typische Raumstrukturen und Prozesse von wirtschaftlich unterschiedlich genutzten Räumen am Beispiel der Holzwirtschaft Nordeuropas, altindustrieller Wirtschaftsgebiete und Metropolen. Sie erweitern ihr Wissen über die Wirkung exogener Kräfte bei der Herausbildung der Oberflächenformen und erklären die Tätigkeit des Inlandeises an Raumbeispielen.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-6-entwickeln-von-raumbezogener-handlungskompetenz",
+      "stufe": "6",
+      "position": 2,
+      "titel": "Entwickeln von raumbezogener Handlungskompetenz",
+      "text": "Die Schüler wenden ihr Wissen zu Auswirkungen des Tourismus und des Kohlebergbaus auf Raumbeispiele Europas an und entwickeln ihre Grundeinstellungen zum verantwortungsvollen Umgang mit der Natur weiter. Dabei setzen sie sich mit Strukturen, Entwicklungen und Folgewirkungen auseinander. Am Beispiel des Massentourismus bewerten die Schüler Eingriffe des Menschen in den Naturhaushalt. Die Schüler ordnen ihre Kenntnisse zum Heimatraum in Raumstrukturen Europas ein. Sie erhalten einen Einblick in die kulturelle Vielfalt Europas und gewinnen an Sozialkompetenz, um Verständnis für andere Kulturen und deren Individualität zu entwickeln.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-6-erwerben-topographischen-orientierungswissens-und-raeu",
+      "stufe": "6",
+      "position": 3,
+      "titel": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+      "text": "Die Schüler erhalten einen Überblick zur staatlichen sowie naturräumlichen Gliederung Europas und erwerben dadurch topographisches Wissen. Dabei nehmen sie Einblick in unterschiedliche Gliederungsund Abgrenzungsmöglichkeiten des Kontinents. Auf der Grundlage der Beleuchtungszonen lernen sie die Abfolge der Klimazonen (nach Neef) und der Vegetationszonen Europas als ein weiteres räumliches Orientierungsraster kennen.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-6-aneignen-geographischer-denk-und-arbeitsweisen-sowie-e",
+      "stufe": "6",
+      "position": 4,
+      "titel": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+      "text": "Die Schüler vertiefen ihre Fähigkeiten zur Lagebeschreibung. Sie erlernen das Arbeiten mit Satellitenbildern. Ihre Kenntnisse zu Profilskizzen, zum Lesen von Karten, Tabellen und Diagrammen wenden die Schüler auf neue Sachverhalte an. Sie lernen den Aufbau von Klimadiagrammen kennen, lesen Temperatur- und Niederschlagsmerkmale ab und beschreiben deren Verlauf. Die Schüler entwickeln ihre sprachlichen Fähigkeiten weiter, indem sie Zusammenhänge erklären und Kausalketten aufstellen. Sie erweitern ihren geographischen Fachwortschatz.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-7-erkennen-von-raumstrukturen-und-prozessen",
+      "stufe": "7",
+      "position": 1,
+      "titel": "Erkennen von Raumstrukturen und -prozessen",
+      "text": "Die Schüler erfassen Zusammenhänge zwischen Klima- und Vegetationsmerkmalen in den Tropen und können diese erklären. Über den Vergleich mit den Alpen sind sie in der Lage, die Höhenstufung der Vegetation in den Tropen als eine Abweichung von der zonalen Gliederung zu verstehen. Die Schüler erkennen Raumnutzungsprobleme am Beispiel der Sahelzone und der Monowirtschaft Afrikas. Sie erfassen Besonderheiten der Raumstruktur ausgewählter Länder. Die Schüler analysieren die an die Natur angepasste Nutzung und die Übernutzung von Räumen durch den Menschen. Sie lernen die Funktionen des Weltmeeres kennen.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-7-entwickeln-von-raumbezogener-handlungskompetenz",
+      "stufe": "7",
+      "position": 2,
+      "titel": "Entwickeln von raumbezogener Handlungskompetenz",
+      "text": "Am Beispiel der Desertifikation bewerten die Schüler die sich ergebenden Auswirkungen in regionaler Dimension. Sie setzen sich mit der globalen Gefährdung des Weltmeeres durch den Menschen auseinander. Durch das Kennenlernen verschiedener Kulturen verstehen sie die unterschiedlichen Lebensweisen der dort lebenden Völker und entwickeln ein tieferes Verständnis für deren Leben in unserer Heimat. Am Beispiel Südafrikas lernen die Schüler kennen, wie sich wechselnde politische Entwicklungen auf die Raumstruktur auswirken.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-7-erwerben-topographischen-orientierungswissens-und-raeu",
+      "stufe": "7",
+      "position": 3,
+      "titel": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+      "text": "Die Schüler erweitern ihr topographisches Grundwissen über die Welt um die Kontinente Afrika, Australien und Antarktika. Bei der Betrachtung der Tropen nutzen die Schüler ihre bereits erworbenen Kenntnisse zu den Beleuchtungszonen. Somit wird das zonale Ordnungsraster zu Klima und Vegetation vervollständigt und abgeschlossen. Die Schüler kennen die Gliederung des Weltmeeres.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-7-aneignen-geographischer-denk-und-arbeitsweisen-sowie-e",
+      "stufe": "7",
+      "position": 4,
+      "titel": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+      "text": "Die in den Klassenstufen 5 und 6 eingeführten Arbeitsweisen werden durch die Schüler angewandt, weiter gefestigt und der Grad der Selbstständigkeit wird erhöht. Sie entwickeln ihre Kenntnisse zur Arbeit mit Klimadiagrammen weiter und überführen bisher quantitative Aussagen in qualitative Formulierungen. Die Schüler sind in der Lage, thematische Karten gleichen Maßstabs miteinander zu vergleichen. Die Ermittlung von Entfernungen erfolgt zunehmend unter Anwendung des Maßstabsverhältnisses. Unter Einbeziehung von Karikaturen erkennen die Schüler geographische Probleme und Zusammenhänge. Sie nutzen das experimentelle Arbeiten und das Auswerten von Satellitenbildern zunehmend zum Erkenntnisgewinn. Die Schüler kennen und wenden die Fachbegriffe an und ordnen diese in Begriffssysteme ein. In Diskussionen und bei der Vorstellung von Arbeitsergebnissen erlangen die Schüler größere Sicherheit in der freien Rede.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-8-erkennen-von-raumstrukturen-und-prozessen",
+      "stufe": "8",
+      "position": 1,
+      "titel": "Erkennen von Raumstrukturen und -prozessen",
+      "text": "Die Schüler erkennen, dass die heutigen Reliefeinheiten das Ergebnis des langwierigen Wirkens endogener und exogener Kräfte sind. Sie analysieren das Wirken formenbildender Kräfte bei der exemplarischen Betrachtung von Vorgängen an den Plattenrändern. Sie erfassen die Bedeutung von Standortfaktoren für die Standortwahl am Beispiel der Wirtschaft der USA. Die Schüler diskutieren Möglichkeiten der Erschließung Amazoniens und die sich daraus ergebenden Folgen.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-8-entwickeln-von-raumbezogener-handlungskompetenz",
+      "stufe": "8",
+      "position": 2,
+      "titel": "Entwickeln von raumbezogener Handlungskompetenz",
+      "text": "Über die Charakteristik Amerikas als Einwanderungskontinent und die Erkenntnis der Notwendigkeit des Zusammenlebens verschiedener Völker erkennen die Schüler die Gleichwertigkeit verschiedener Kulturen an. Auf dieser Grundlage entwickeln sie Toleranz und Achtung. Die Schüler beurteilen die Nachhaltigkeit von Raumentwicklungsprozessen am Beispiel Amazoniens.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-8-erwerben-topographischen-orientierungswissens-und-raeu",
+      "stufe": "8",
+      "position": 3,
+      "titel": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+      "text": "Die Schüler vervollkommnen ihr topographisches Grundwissen über die Welt um den Doppelkontinent Amerika. Die Schüler erhalten einen Überblick zur Gliederung der Erde in Platten. Sie kennen die Einteilung der Erde in Zeitzonen als Ordnungsraster und erweitern ihre Kenntnisse zum Gradnetz der Erde.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-8-aneignen-geographischer-denk-und-arbeitsweisen-sowie-e",
+      "stufe": "8",
+      "position": 4,
+      "titel": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+      "text": "Auf der Grundlage der Kenntnisse zum Gradnetz nehmen die Schüler Lagebeschreibungen vor. Sie können mithilfe der Zeitzonen Zeitunterschiede ermitteln. Sie wenden verschiedene Darstellungsformen bei der Analyse von Räumen sicher an. Zunehmend selbstständig nutzen die Schüler digitale Medien zur Informationsbeschaffung und -verarbeitung und erweitern ihre Fähigkeiten beim Auswerten von Sachtexten, Diagrammen und Bildern. Die Schüler entwickeln ihre sprachlichen Fähigkeiten weiter, indem sie komplexere geographische Zusammenhänge erklären. Sie erweitern den Fachwortschatz und können die Fachbegriffe in Begriffssysteme einordnen.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-9-erkennen-von-raumstrukturen-und-prozessen",
+      "stufe": "9",
+      "position": 1,
+      "titel": "Erkennen von Raumstrukturen und -prozessen",
+      "text": "Die Schüler wenden ihre Kenntnisse zu Merkmalen von Klima und Vegetation auf Zonen und einzelne Gebiete in Asien an. Sie erfassen die Bedeutung des tropischen Monsuns für das Leben der Menschen. Die Schüler lernen ausgewählte Wirtschaftsräume unterschiedlicher Dimension Asiens kennen, die sich durch starke dynamische Wirtschaftsprozesse verändern. Dabei setzen sie sich mit wirtschaftlichen Prozessen der Vergangenheit und Gegenwart sowie deren ökonomischen, sozialen und ökologischen Auswirkungen auf Regionen unterschiedlicher Größe auseinander.\n\nAls Beispiel für die Notwendigkeit der Bewältigung globaler Probleme erkennen die Schüler Ursachen für das rasche Bevölkerungswachstum in China. Die Schüler kennen die Anbaubedingungen von Reis, verstehen seine Bedeutung für die Ernährungssicherung der wachsenden Bevölkerung und die damit verbundene Notwendigkeit des intensiven Anbaus.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-9-entwickeln-von-raumbezogener-handlungskompetenz",
+      "stufe": "9",
+      "position": 2,
+      "titel": "Entwickeln von raumbezogener Handlungskompetenz",
+      "text": "Die Schüler setzen sich mit Lösungsansätzen zur Regulierung der Bevölkerungsentwicklung in China und Indien auseinander. Den Schülern gelingt es zunehmend, die Bewertung von Eingriffen in die Natur sowie nachhaltige Entwicklung von Räumen selbstständig und differenziert vorzunehmen. Die Schüler kommen zur Einsicht, dass globale Probleme globaler Lösungen bedürfen.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-9-erwerben-topographischen-orientierungswissens-und-raeu",
+      "stufe": "9",
+      "position": 3,
+      "titel": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+      "text": "Die Schüler komplettieren ihr topographisches Wissen über die Welt um den Kontinent Asien und kennen seine Gliederung in Kulturerdteile. Sie erkennen die zonale Nord-Süd-Abfolge der Klimazonen in Asien wieder. Die Schüler erfassen, dass die Verteilung der Bevölkerung auf der Erde auch vom Verlauf der Trocken- und Kältegrenze abhängig ist. Sie kennen Merkmale von Industrie- und Entwicklungsländern.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-9-aneignen-geographischer-denk-und-arbeitsweisen-sowie-e",
+      "stufe": "9",
+      "position": 4,
+      "titel": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+      "text": "Für die Gewinnung neuer geographischer Sachverhalte nutzen die Schüler ihre erworbenen Fähigkeiten zunehmend selbstständig. Die Schüler erfassen die Darstellungsform und die Inhalte eines Bevölkerungsdiagrammes. Sie vervollständigen ihr geographisches Begriffssystem und wenden es zweckmäßig zur Erklärung geographischer Sachverhalte an. Die Schüler erweitern ihre Kompetenzen in der zusammenhängenden Präsentation von Unterrichtsinhalten. Dabei sind sie in der Lage, logisch zu argumentieren und in zunehmend komplexeren Wirkungsgefügen funktionale Zusammenhänge aufzuzeigen.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-10-erkennen-von-raumstrukturen-und-prozessen",
+      "stufe": "10",
+      "position": 1,
+      "titel": "Erkennen von Raumstrukturen und -prozessen",
+      "text": "Auf der Grundlage der Modelle der Landschaft und des Kulturraumes vertiefen und systematisieren die Schüler ihr Wissen zu ausgewählten Komponenten der Landschaft und den Elementarstrukturen des Wirtschafts- und Sozialraumes sowie deren Wechselwirkungen. Sie weisen Merkmale und Merkmalskorrelationen der Komponenten bzw. der Elementarstrukturen beider Modelle im Heimatraum nach. Durch Maßstabswechsel erweitern die Schüler ihr Wissen, indem sie ihre Kenntnisse zu den Landschaftskomponenten und deren Wechselwirkungen für die Analyse der Zone der immerfeuchten Tropen nutzen. Sie können Folgen menschlicher Tätigkeit als Eingriff in das Wirkungsgefüge des Modells der Landschaft beschreiben und beurteilen. Die Schüler können ausgewählte Dimensionen der Globalisierung in ihrer Auswirkung auf den Heimatraum beschreiben.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-10-entwickeln-von-raumbezogener-handlungskompetenz",
+      "stufe": "10",
+      "position": 2,
+      "titel": "Entwickeln von raumbezogener Handlungskompetenz",
+      "text": "In der originalen Begegnung mit dem Heimatraum werden die Schüler für die heimatliche Landschaft und für Möglichkeiten der Mitwirkung bei der Gestaltung ihres Heimatraumes sensibilisiert. Sie erfassen über die Analyse der Elementarstrukturen Möglichkeiten, Grenzen und Chancen der eigenen Berufsfindung sowohl im Heimatraum als auch darüber hinaus. In der Auseinandersetzung mit globalen Entwicklungen begreifen sich die Schüler als Teil des Prozesses zunehmender Globalisierung und leiten Konsequenzen für ihre Entscheidungen ab. Die Schüler bewerten das Zusammenwirken von Wirtschaft, Gesellschaft, Umwelt und Politik.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-10-erwerben-topographischen-orientierungswissens-und-rae",
+      "stufe": "10",
+      "position": 3,
+      "titel": "Erwerben topographischen Orientierungswissens und räumlicher Ordnungsvorstellungen",
+      "text": "Die Schüler erweitern ihr Wissen zu den Ordnungsrastern um die geographischen Zonen. Sie sind in der Lage, Räume in verschiedenen Maßstabsbereichen mehrperspektivisch wahrzunehmen. Die Schüler vertiefen ihre topographischen Kenntnisse zu Sachsen.",
+      "nachweis": {}
+    },
+    {
+      "id": "geo-10-aneignen-geographischer-denk-und-arbeitsweisen-sowie",
+      "stufe": "10",
+      "position": 4,
+      "titel": "Aneignen geographischer Denk- und Arbeitsweisen sowie Entwickeln der Kommunikationsfähigkeit unter Anwendung des Fachwortschatzes",
+      "text": "Durch die Arbeit mit Modellen sind die Schüler in der Lage, geographische Sachverhalte zu verallgemeinern. Die Schüler werden zur reflektierten Nutzung vielfältiger traditioneller und digitaler Informationsquellen befähigt, um eigenständig Rauminformationen gewinnen, verarbeiten, dokumentieren, präsentieren und bewerten zu können. Sie führen Untersuchungen im Heimatraum durch, fertigen Kartierungen an und arbeiten mit Kausalprofilen. Die Schüler erreichen eine höhere Abstraktionsebene in der Nutzung der Fachsystematik und der Begriffssysteme. Sie vervollkommnen ihre kommunikativen Fähigkeiten durch die zusammenhängende Darstellung von Unterrichtsergebnissen und tiefgründigen Argumentationen.",
+      "nachweis": {}
+    }
+  ],
+  "lernbereiche": [
+    {
+      "id": "geo-5-lb1",
+      "nummer": 1,
+      "stufe": "5",
+      "titel": "Unsere Erde",
+      "ustd": 10,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-5-lb1-einblick-gewinnen-in-die-vielgestaltigkeit-der-erd",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Vielgestaltigkeit der Erde",
+          "unterziele": []
+        },
+        {
+          "id": "geo-5-lb1-kennen-der-bewegungen-der-erde-und-ihrer-folgen",
+          "operator": "Kennen",
+          "titel": "Kennen der Bewegungen der Erde und ihrer Folgen",
+          "unterziele": [
+            {
+              "id": "geo-5-lb1-kennen-der-bewegungen-der-erde-und-ihrer-folgen-u1",
+              "titel": "Schrägstellung der Erdachse"
+            },
+            {
+              "id": "geo-5-lb1-kennen-der-bewegungen-der-erde-und-ihrer-folgen-u2",
+              "titel": "Rotation, Revolution"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-lb1-kennen-der-gliederung-der-erde-in-kontinente-und-o",
+          "operator": "Kennen",
+          "titel": "Kennen der Gliederung der Erde in Kontinente und Ozeane",
+          "unterziele": [
+            {
+              "id": "geo-5-lb1-kennen-der-gliederung-der-erde-in-kontinente-und-o-u1",
+              "titel": "Abbildungsarten"
+            },
+            {
+              "id": "geo-5-lb1-kennen-der-gliederung-der-erde-in-kontinente-und-o-u2",
+              "titel": "Lage und Lagebeziehungen"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-lb1-kennen-der-verfahren-zur-orientierung-im-schulatla",
+          "operator": "Kennen",
+          "titel": "Kennen der Verfahren zur Orientierung im Schulatlas",
+          "unterziele": [
+            {
+              "id": "geo-5-lb1-kennen-der-verfahren-zur-orientierung-im-schulatla-u1",
+              "titel": "Arbeit mit Inhaltsverzeichnis, Register und Kartenzeichen"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-lb1-einblick-gewinnen-in-das-leben-der-menschen-in-unt",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das Leben der Menschen in unterschiedlichen geographischen Räumen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-5-lb2",
+      "nummer": 2,
+      "stufe": "5",
+      "titel": "Orientierung in Deutschland",
+      "ustd": 9,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-5-lb2-kennen-der-lage-der-groesse-und-der-gliederung-deu",
+          "operator": "Kennen",
+          "titel": "Kennen der Lage, der Größe und der Gliederung Deutschlands",
+          "unterziele": [
+            {
+              "id": "geo-5-lb2-kennen-der-lage-der-groesse-und-der-gliederung-deu-u1",
+              "titel": "Bevölkerung"
+            },
+            {
+              "id": "geo-5-lb2-kennen-der-lage-der-groesse-und-der-gliederung-deu-u2",
+              "titel": "Nachbarländer"
+            },
+            {
+              "id": "geo-5-lb2-kennen-der-lage-der-groesse-und-der-gliederung-deu-u3",
+              "titel": "Großlandschaften und typische Reliefformen"
+            },
+            {
+              "id": "geo-5-lb2-kennen-der-lage-der-groesse-und-der-gliederung-deu-u4",
+              "titel": "politisch-administrative Gliederung"
+            },
+            {
+              "id": "geo-5-lb2-kennen-der-lage-der-groesse-und-der-gliederung-deu-u5",
+              "titel": "Berlin als Hauptstadt"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-lb2-anwenden-des-lesens-einfacher-thematischer-karten",
+          "operator": "Anwenden",
+          "titel": "Anwenden des Lesens einfacher thematischer Karten während einer Exkursion",
+          "unterziele": [
+            {
+              "id": "geo-5-lb2-anwenden-des-lesens-einfacher-thematischer-karten-u1",
+              "titel": "vom Bild zur Karte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-5-lb3",
+      "nummer": 3,
+      "stufe": "5",
+      "titel": "Nord- und Ostseeküste",
+      "ustd": 7,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-5-lb3-kennen-der-gliederung-des-kuestenraumes-in-halbins",
+          "operator": "Kennen",
+          "titel": "Kennen der Gliederung des Küstenraumes in Halbinseln und Inseln",
+          "unterziele": []
+        },
+        {
+          "id": "geo-5-lb3-kennen-der-besonderheiten-des-kuestenraumes",
+          "operator": "Kennen",
+          "titel": "Kennen der Besonderheiten des Küstenraumes",
+          "unterziele": [
+            {
+              "id": "geo-5-lb3-kennen-der-besonderheiten-des-kuestenraumes-u1",
+              "titel": "Flach- und Steilküste"
+            },
+            {
+              "id": "geo-5-lb3-kennen-der-besonderheiten-des-kuestenraumes-u2",
+              "titel": "Gezeitenküste"
+            },
+            {
+              "id": "geo-5-lb3-kennen-der-besonderheiten-des-kuestenraumes-u3",
+              "titel": "Küstenschutz"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-lb3-einblick-gewinnen-in-die-methode-des-anfertigens-v",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Methode des Anfertigens von Profilskizzen",
+          "unterziele": []
+        },
+        {
+          "id": "geo-5-lb3-sich-positionieren-zum-verhalten-als-tourist",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zum Verhalten als Tourist",
+          "unterziele": [
+            {
+              "id": "geo-5-lb3-sich-positionieren-zum-verhalten-als-tourist-u1",
+              "titel": "Freizeitverhalten, Wirtschaftsraum"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-5-lb4",
+      "nummer": 4,
+      "stufe": "5",
+      "titel": "Tiefland",
+      "ustd": 7,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-5-lb4-einblick-gewinnen-in-die-vielfalt-des-naturraumes",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Vielfalt des Naturraumes",
+          "unterziele": [
+            {
+              "id": "geo-5-lb4-einblick-gewinnen-in-die-vielfalt-des-naturraumes-u1",
+              "titel": "Landschaften"
+            },
+            {
+              "id": "geo-5-lb4-einblick-gewinnen-in-die-vielfalt-des-naturraumes-u2",
+              "titel": "Gewässernetz"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-lb4-kennen-ausgewaehlter-landwirtschaftlicher-nutzungs",
+          "operator": "Kennen",
+          "titel": "Kennen ausgewählter landwirtschaftlicher Nutzungsmöglichkeiten in Ackerbau und Viehwirtschaft",
+          "unterziele": []
+        },
+        {
+          "id": "geo-5-lb4-sich-positionieren-zu-auswirkungen-des-braunkohleb",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Auswirkungen des Braunkohlebergbaus",
+          "unterziele": [
+            {
+              "id": "geo-5-lb4-sich-positionieren-zu-auswirkungen-des-braunkohleb-u1",
+              "titel": "Abbaugebiete, Abbau und Verwendung"
+            },
+            {
+              "id": "geo-5-lb4-sich-positionieren-zu-auswirkungen-des-braunkohleb-u2",
+              "titel": "Rekultivierung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-5-lb5",
+      "nummer": 5,
+      "stufe": "5",
+      "titel": "Ausgewählte Ballungsgebiete",
+      "ustd": 7,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-5-lb5-einblick-gewinnen-in-die-gliederung-der-wirtschaft",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Gliederung der Wirtschaft in Bereiche und Zweige",
+          "unterziele": []
+        },
+        {
+          "id": "geo-5-lb5-kennen-der-merkmale-und-der-entwicklung-von-ballun",
+          "operator": "Kennen",
+          "titel": "Kennen der Merkmale und der Entwicklung von Ballungsgebieten",
+          "unterziele": [
+            {
+              "id": "geo-5-lb5-kennen-der-merkmale-und-der-entwicklung-von-ballun-u1",
+              "titel": "Ruhrgebiet"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-5-lb6",
+      "nummer": 6,
+      "stufe": "5",
+      "titel": "Mittelgebirgsland",
+      "ustd": 10,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-5-lb6-einblick-gewinnen-in-die-vielfalt-des-naturraumes",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Vielfalt des Naturraumes",
+          "unterziele": [
+            {
+              "id": "geo-5-lb6-einblick-gewinnen-in-die-vielfalt-des-naturraumes-u1",
+              "titel": "Landschaften"
+            },
+            {
+              "id": "geo-5-lb6-einblick-gewinnen-in-die-vielfalt-des-naturraumes-u2",
+              "titel": "Gewässernetz"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-lb6-einblick-gewinnen-in-ausgewaehlte-gesteinsarten",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in ausgewählte Gesteinsarten",
+          "unterziele": [
+            {
+              "id": "geo-5-lb6-einblick-gewinnen-in-ausgewaehlte-gesteinsarten-u1",
+              "titel": "Granit, Gneis, Basalt, Sandstein"
+            },
+            {
+              "id": "geo-5-lb6-einblick-gewinnen-in-ausgewaehlte-gesteinsarten-u2",
+              "titel": "Anlegen einer Gesteinssammlung"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-lb6-kennen-der-landschaftspraegenden-taetigkeit-des-fl",
+          "operator": "Kennen",
+          "titel": "Kennen der landschaftsprägenden Tätigkeit des fließenden Wassers",
+          "unterziele": [
+            {
+              "id": "geo-5-lb6-kennen-der-landschaftspraegenden-taetigkeit-des-fl-u1",
+              "titel": "Talbildung"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-lb6-beurteilen-von-nutzungsmoeglichkeiten-und-des-schu",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Nutzungsmöglichkeiten und des Schutzes der Mittelgebirge",
+          "unterziele": [
+            {
+              "id": "geo-5-lb6-beurteilen-von-nutzungsmoeglichkeiten-und-des-schu-u1",
+              "titel": "Wasserspeicher"
+            },
+            {
+              "id": "geo-5-lb6-beurteilen-von-nutzungsmoeglichkeiten-und-des-schu-u2",
+              "titel": "Forstwirtschaft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-5-wb1",
+      "nummer": 1,
+      "stufe": "5",
+      "titel": "Exkursion im Heimatraum – Städtischer Raum",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-5-wb1-kennen-der-stadt-als-siedlungsform",
+          "operator": "Kennen",
+          "titel": "Kennen der Stadt als Siedlungsform",
+          "unterziele": [
+            {
+              "id": "geo-5-wb1-kennen-der-stadt-als-siedlungsform-u1",
+              "titel": "Leben und Arbeiten"
+            },
+            {
+              "id": "geo-5-wb1-kennen-der-stadt-als-siedlungsform-u2",
+              "titel": "Funktionen"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-wb1-anwenden-der-kenntnisse-zur-thematischen-karte",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zur thematischen Karte",
+          "unterziele": [
+            {
+              "id": "geo-5-wb1-anwenden-der-kenntnisse-zur-thematischen-karte-u1",
+              "titel": "Kartierung der Nutzungsarten"
+            },
+            {
+              "id": "geo-5-wb1-anwenden-der-kenntnisse-zur-thematischen-karte-u2",
+              "titel": "Stadtplan"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-5-wb2",
+      "nummer": 2,
+      "stufe": "5",
+      "titel": "Exkursion im Heimatraum – Ländlicher Raum",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-5-wb2-kennen-des-dorfes-als-siedlungsform",
+          "operator": "Kennen",
+          "titel": "Kennen des Dorfes als Siedlungsform",
+          "unterziele": [
+            {
+              "id": "geo-5-wb2-kennen-des-dorfes-als-siedlungsform-u1",
+              "titel": "Leben und Arbeiten"
+            },
+            {
+              "id": "geo-5-wb2-kennen-des-dorfes-als-siedlungsform-u2",
+              "titel": "Funktionswandel"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-wb2-anwenden-der-kenntnisse-zur-thematischen-karte",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zur thematischen Karte",
+          "unterziele": [
+            {
+              "id": "geo-5-wb2-anwenden-der-kenntnisse-zur-thematischen-karte-u1",
+              "titel": "Kartierung der Nutzungsarten"
+            },
+            {
+              "id": "geo-5-wb2-anwenden-der-kenntnisse-zur-thematischen-karte-u2",
+              "titel": "Wegeskizze"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-5-wb3",
+      "nummer": 3,
+      "stufe": "5",
+      "titel": "Exkursion im Heimatraum – Die natürliche Umwelt",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-5-wb3-kennen-des-heimatraumes-als-naturnahe-landschaft-o",
+          "operator": "Kennen",
+          "titel": "Kennen des Heimatraumes als naturnahe Landschaft oder vom Mensch stark überprägte Landschaft",
+          "unterziele": [
+            {
+              "id": "geo-5-wb3-kennen-des-heimatraumes-als-naturnahe-landschaft-o-u1",
+              "titel": "Beobachten, Beschreiben, Messen"
+            },
+            {
+              "id": "geo-5-wb3-kennen-des-heimatraumes-als-naturnahe-landschaft-o-u2",
+              "titel": "Umweltaspekte"
+            }
+          ]
+        },
+        {
+          "id": "geo-5-wb3-anwenden-der-kenntnisse-zur-thematischen-karte",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zur thematischen Karte",
+          "unterziele": [
+            {
+              "id": "geo-5-wb3-anwenden-der-kenntnisse-zur-thematischen-karte-u1",
+              "titel": "Abbildung von Geländeformen"
+            },
+            {
+              "id": "geo-5-wb3-anwenden-der-kenntnisse-zur-thematischen-karte-u2",
+              "titel": "topographische Karte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-6-lb1",
+      "nummer": 1,
+      "stufe": "6",
+      "titel": "Europa im Überblick",
+      "ustd": 7,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-6-lb1-kennen-der-vielgestaltigkeit-des-kontinents",
+          "operator": "Kennen",
+          "titel": "Kennen der Vielgestaltigkeit des Kontinents",
+          "unterziele": [
+            {
+              "id": "geo-6-lb1-kennen-der-vielgestaltigkeit-des-kontinents-u1",
+              "titel": "Gliederung, Fläche und Bevölkerung"
+            },
+            {
+              "id": "geo-6-lb1-kennen-der-vielgestaltigkeit-des-kontinents-u2",
+              "titel": "EU-Erweiterung"
+            },
+            {
+              "id": "geo-6-lb1-kennen-der-vielgestaltigkeit-des-kontinents-u3",
+              "titel": "Inseln und Halbinseln, Großlandschaften, Gewässernetz"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb1-kennen-ausgewaehlter-verkehrsprojekte-und-deren-be",
+          "operator": "Kennen",
+          "titel": "Kennen ausgewählter Verkehrsprojekte und deren Bedeutung",
+          "unterziele": [
+            {
+              "id": "geo-6-lb1-kennen-ausgewaehlter-verkehrsprojekte-und-deren-be-u1",
+              "titel": "Überblick über das Verkehrsnetz"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb1-einblick-gewinnen-in-die-kulturelle-vielfalt",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die kulturelle Vielfalt",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-6-lb2",
+      "nummer": 2,
+      "stufe": "6",
+      "titel": "Klima und Vegetation",
+      "ustd": 8,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-6-lb2-einblick-gewinnen-in-die-beleuchtungsverhaeltnisse",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Beleuchtungsverhältnisse der Erde",
+          "unterziele": [
+            {
+              "id": "geo-6-lb2-einblick-gewinnen-in-die-beleuchtungsverhaeltnisse-u1",
+              "titel": "Zonen"
+            },
+            {
+              "id": "geo-6-lb2-einblick-gewinnen-in-die-beleuchtungsverhaeltnisse-u2",
+              "titel": "Merkmale"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb2-kennen-der-veraenderungen-von-temperatur-und-niede",
+          "operator": "Kennen",
+          "titel": "Kennen der Veränderungen von Temperatur und Niederschlag von Nord nach Süd",
+          "unterziele": [
+            {
+              "id": "geo-6-lb2-kennen-der-veraenderungen-von-temperatur-und-niede-u1",
+              "titel": "Abfolge der Klimazonen"
+            },
+            {
+              "id": "geo-6-lb2-kennen-der-veraenderungen-von-temperatur-und-niede-u2",
+              "titel": "Beeinflussung der Zonalität durch Golfstrom und Relief"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb2-kennen-der-arbeitsmethode-auswerten-eines-klimadia",
+          "operator": "Kennen",
+          "titel": "Kennen der Arbeitsmethode Auswerten eines Klimadiagramms",
+          "unterziele": [
+            {
+              "id": "geo-6-lb2-kennen-der-arbeitsmethode-auswerten-eines-klimadia-u1",
+              "titel": "Zeichnen eines Klimadiagramms unter Anleitung"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb2-bertragen-der-kenntnisse-zum-klima-auf-die-anpassu",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zum Klima auf die Anpassung der Vegetation in der Zone der Hartlaubgewächse",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-6-lb3",
+      "nummer": 3,
+      "stufe": "6",
+      "titel": "Im Norden Europas",
+      "ustd": 8,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-6-lb3-kennen-der-staaten-und-hauptstaedte",
+          "operator": "Kennen",
+          "titel": "Kennen der Staaten und Hauptstädte",
+          "unterziele": [
+            {
+              "id": "geo-6-lb3-kennen-der-staaten-und-hauptstaedte-u1",
+              "titel": "Skandinavien, Baltikum"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb3-kennen-glazialer-abtragungs-und-ablagerungslandsch",
+          "operator": "Kennen",
+          "titel": "Kennen glazialer Abtragungs- und Ablagerungslandschaften und deren Nutzungsmöglichkeiten",
+          "unterziele": [
+            {
+              "id": "geo-6-lb3-kennen-glazialer-abtragungs-und-ablagerungslandsch-u1",
+              "titel": "Aufbau und Entstehung eines Gletschers"
+            },
+            {
+              "id": "geo-6-lb3-kennen-glazialer-abtragungs-und-ablagerungslandsch-u2",
+              "titel": "Oberflächenformen, deren Entstehung und Nutzung"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb3-einblick-gewinnen-in-die-nutzung-und-raumwirksamke",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Nutzung und Raumwirksamkeit des Rohstoffs Holz",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-6-lb4",
+      "nummer": 4,
+      "stufe": "6",
+      "titel": "Europa zwischen Atlantik und Ural",
+      "ustd": 12,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-6-lb4-kennen-der-staaten-hauptstaedte-und-landschaften",
+          "operator": "Kennen",
+          "titel": "Kennen der Staaten, Hauptstädte und Landschaften",
+          "unterziele": []
+        },
+        {
+          "id": "geo-6-lb4-bertragen-der-kenntnisse-zur-klimadifferenzierung",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zur Klimadifferenzierung der gemäßigten Klimazone auf die Differenzierung in Klimatypen",
+          "unterziele": [
+            {
+              "id": "geo-6-lb4-bertragen-der-kenntnisse-zur-klimadifferenzierung-u1",
+              "titel": "die Anpassungsmerkmale der Vegetation am Beispiel der Steppen"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb4-kennen-europaeischer-metropolen-als-zentrale-wirts",
+          "operator": "Kennen",
+          "titel": "Kennen europäischer Metropolen als zentrale Wirtschaftsstandorte",
+          "unterziele": [
+            {
+              "id": "geo-6-lb4-kennen-europaeischer-metropolen-als-zentrale-wirts-u1",
+              "titel": "Zentralität, Wachstumsindustrien"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb4-bertragen-der-kenntnisse-zur-entwicklung-von-ballu",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zur Entwicklung von Ballungsgebieten auf Merkmale altindustrialisierter Räume",
+          "unterziele": []
+        },
+        {
+          "id": "geo-6-lb4-beurteilen-von-eingriffen-des-menschen-in-den-natu",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Eingriffen des Menschen in den Naturhaushalt am Beispiel der Niederlande",
+          "unterziele": [
+            {
+              "id": "geo-6-lb4-beurteilen-von-eingriffen-des-menschen-in-den-natu-u1",
+              "titel": "Küstenschutz, Neulandgewinnung"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb4-einblick-gewinnen-in-die-arbeit-mit-satellitenbild",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Arbeit mit Satellitenbildern",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-6-lb5",
+      "nummer": 5,
+      "stufe": "6",
+      "titel": "Im Alpenraum",
+      "ustd": 7,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-6-lb5-kennen-der-lage-und-gliederung",
+          "operator": "Kennen",
+          "titel": "Kennen der Lage und Gliederung",
+          "unterziele": [
+            {
+              "id": "geo-6-lb5-kennen-der-lage-und-gliederung-u1",
+              "titel": "Staaten und Hauptstädte"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb5-anwenden-der-kenntnisse-zu-zusammenhaengen-zwische",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zu Zusammenhängen zwischen Klima und Vegetation auf die Höhenstufung",
+          "unterziele": [
+            {
+              "id": "geo-6-lb5-anwenden-der-kenntnisse-zu-zusammenhaengen-zwische-u1",
+              "titel": "Rückgang der Gletscher"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb5-sich-positionieren-zu-folgen-des-tourismus",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Folgen des Tourismus",
+          "unterziele": [
+            {
+              "id": "geo-6-lb5-sich-positionieren-zu-folgen-des-tourismus-u1",
+              "titel": "wirtschaftlicher Wandel"
+            },
+            {
+              "id": "geo-6-lb5-sich-positionieren-zu-folgen-des-tourismus-u2",
+              "titel": "Entwicklung zum Massentourismus"
+            },
+            {
+              "id": "geo-6-lb5-sich-positionieren-zu-folgen-des-tourismus-u3",
+              "titel": "Auswirkungen auf Natur, Landwirtschaft und Verkehr"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-6-lb6",
+      "nummer": 6,
+      "stufe": "6",
+      "titel": "Im Süden Europas",
+      "ustd": 8,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-6-lb6-kennen-der-staaten-und-hauptstaedte-landschaften-s",
+          "operator": "Kennen",
+          "titel": "Kennen der Staaten und Hauptstädte, Landschaften sowie des Gewässernetzes",
+          "unterziele": []
+        },
+        {
+          "id": "geo-6-lb6-kennen-der-erscheinungen-von-vulkanismus-und-erdbe",
+          "operator": "Kennen",
+          "titel": "Kennen der Erscheinungen von Vulkanismus und Erdbeben sowie deren Auswirkungen auf das Leben der Menschen",
+          "unterziele": [
+            {
+              "id": "geo-6-lb6-kennen-der-erscheinungen-von-vulkanismus-und-erdbe-u1",
+              "titel": "Aufbau eines Schichtvulkans"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb6-anwenden-der-klimakenntnisse-auf-die-landwirtschaf",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Klimakenntnisse auf die landwirtschaftliche Nutzung",
+          "unterziele": [
+            {
+              "id": "geo-6-lb6-anwenden-der-klimakenntnisse-auf-die-landwirtschaf-u1",
+              "titel": "Bewässerungsfeldbau, Trockenfeldbau"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-lb6-bertragen-der-kenntnisse-zum-tourismus-auf-den-mit",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zum Tourismus auf den Mittelmeerraum",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-6-wb1",
+      "nummer": 1,
+      "stufe": "6",
+      "titel": "Zusammenarbeit in Europa",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-6-wb1-einblick-gewinnen-in-die-laenderueberschreitenden",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die länderüberschreitenden Kooperationsbeziehungen bei der Herstellung eines europäischen Produktes",
+          "unterziele": [
+            {
+              "id": "geo-6-wb1-einblick-gewinnen-in-die-laenderueberschreitenden-u1",
+              "titel": "Arbeit mit Fallbeispielen"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-wb1-sich-positionieren-zu-wirtschaftlichen-kooperation",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu wirtschaftlichen Kooperationen in Europa",
+          "unterziele": [
+            {
+              "id": "geo-6-wb1-sich-positionieren-zu-wirtschaftlichen-kooperation-u1",
+              "titel": "EU-Erweiterung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-6-wb2",
+      "nummer": 2,
+      "stufe": "6",
+      "titel": "Ein Nachbarstaat Sachsens",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-6-wb2-einblick-gewinnen-in-ausgewaehlte-naturraeumliche",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in ausgewählte naturräumliche, wirtschaftsräumliche und kulturelle Faktoren eines Nachbarstaates von Sachsen",
+          "unterziele": []
+        },
+        {
+          "id": "geo-6-wb2-sich-positionieren-zur-europaeischen-integration-m",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zur europäischen Integration mit unseren Nachbarn am Beispiel einer Euroregion",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-6-wb3",
+      "nummer": 3,
+      "stufe": "6",
+      "titel": "Welthafen Rotterdam",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-6-wb3-kennen-von-rotterdam-als-einen-der-groessten-haefe",
+          "operator": "Kennen",
+          "titel": "Kennen von Rotterdam als einen der größten Häfen der Welt",
+          "unterziele": [
+            {
+              "id": "geo-6-wb3-kennen-von-rotterdam-als-einen-der-groessten-haefe-u1",
+              "titel": "Lage und Entwicklung"
+            },
+            {
+              "id": "geo-6-wb3-kennen-von-rotterdam-als-einen-der-groessten-haefe-u2",
+              "titel": "Aufbau und Funktion"
+            }
+          ]
+        },
+        {
+          "id": "geo-6-wb3-beurteilen-der-wirtschaftlichen-bedeutung-des-hafe",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der wirtschaftlichen Bedeutung des Hafens für Europa und die Welt",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-7-lb1",
+      "nummer": 1,
+      "stufe": "7",
+      "titel": "Afrika im Überblick",
+      "ustd": 6,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-7-lb1-kennen-von-einfluessen-traditioneller-und-digitale",
+          "operator": "Kennen",
+          "titel": "Kennen von Einflüssen traditioneller und digitaler Medien bei der Ausprägung von Vorstellungen über das Leben der Menschen in Afrika",
+          "unterziele": []
+        },
+        {
+          "id": "geo-7-lb1-kennen-charakteristischer-merkmale-des-kontinents",
+          "operator": "Kennen",
+          "titel": "Kennen charakteristischer Merkmale des Kontinents",
+          "unterziele": [
+            {
+              "id": "geo-7-lb1-kennen-charakteristischer-merkmale-des-kontinents-u1",
+              "titel": "Größe und Gliederung"
+            },
+            {
+              "id": "geo-7-lb1-kennen-charakteristischer-merkmale-des-kontinents-u2",
+              "titel": "Grundzüge des Reliefs und des Gewässernetzes"
+            },
+            {
+              "id": "geo-7-lb1-kennen-charakteristischer-merkmale-des-kontinents-u3",
+              "titel": "koloniale Vergangenheit"
+            },
+            {
+              "id": "geo-7-lb1-kennen-charakteristischer-merkmale-des-kontinents-u4",
+              "titel": "kulturelle Vielfalt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-7-lb2",
+      "nummer": 2,
+      "stufe": "7",
+      "titel": "Klima und Vegetation Afrikas",
+      "ustd": 12,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-7-lb2-anwenden-der-kenntnisse-zu-den-beleuchtungsverhael",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zu den Beleuchtungsverhältnissen der Erde auf die Tropen",
+          "unterziele": [
+            {
+              "id": "geo-7-lb2-anwenden-der-kenntnisse-zu-den-beleuchtungsverhael-u1",
+              "titel": "Bewegungen der Erde und deren Folgen"
+            },
+            {
+              "id": "geo-7-lb2-anwenden-der-kenntnisse-zu-den-beleuchtungsverhael-u2",
+              "titel": "scheinbare Wanderung der Sonne"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb2-gestalten-einer-thematischen-karte-zu-den-klima-un",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer thematischen Karte zu den Klima- und Vegetationszonen",
+          "unterziele": [
+            {
+              "id": "geo-7-lb2-gestalten-einer-thematischen-karte-zu-den-klima-un-u1",
+              "titel": "Vergleich der räumlichen Verbreitung"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb2-anwenden-der-klimakenntnisse-auf-die-anpassung-der",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Klimakenntnisse auf die Anpassung der Vegetation",
+          "unterziele": [
+            {
+              "id": "geo-7-lb2-anwenden-der-klimakenntnisse-auf-die-anpassung-der-u1",
+              "titel": "Wirkungsgefüge, Bezüge zur Tierwelt"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb2-bertragen-der-kenntnisse-zur-hoehenstufung-der-veg",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zur Höhenstufung der Vegetation auf die Tropen",
+          "unterziele": [
+            {
+              "id": "geo-7-lb2-bertragen-der-kenntnisse-zur-hoehenstufung-der-veg-u1",
+              "titel": "Satellitenbild Kilimandscharo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-7-lb3",
+      "nummer": 3,
+      "stufe": "7",
+      "titel": "Beispiele der Raumnutzung Afrikas",
+      "ustd": 14,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-7-lb3-bertragen-der-kenntnisse-zu-naturbedingungen-auf-l",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zu Naturbedingungen auf landwirtschaftliche Nutzungsformen",
+          "unterziele": [
+            {
+              "id": "geo-7-lb3-bertragen-der-kenntnisse-zu-naturbedingungen-auf-l-u1",
+              "titel": "nomadische Viehwirtschaft"
+            },
+            {
+              "id": "geo-7-lb3-bertragen-der-kenntnisse-zu-naturbedingungen-auf-l-u2",
+              "titel": "Oasenwirtschaft"
+            },
+            {
+              "id": "geo-7-lb3-bertragen-der-kenntnisse-zu-naturbedingungen-auf-l-u3",
+              "titel": "Wanderfeldbau und Alternativen"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb3-sich-positionieren-zu-eingriffen-des-menschen-in-d",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Eingriffen des Menschen in den Naturhaushalt am Beispiel des Sahel",
+          "unterziele": [
+            {
+              "id": "geo-7-lb3-sich-positionieren-zu-eingriffen-des-menschen-in-d-u1",
+              "titel": "Desertifikation"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb3-kennen-der-auswirkungen-der-monowirtschaft-in-ausg",
+          "operator": "Kennen",
+          "titel": "Kennen der Auswirkungen der Monowirtschaft in ausgewählten Räumen",
+          "unterziele": [
+            {
+              "id": "geo-7-lb3-kennen-der-auswirkungen-der-monowirtschaft-in-ausg-u1",
+              "titel": "Erdölwirtschaft Nigerias"
+            },
+            {
+              "id": "geo-7-lb3-kennen-der-auswirkungen-der-monowirtschaft-in-ausg-u2",
+              "titel": "Kaffeeanbau in Äthiopien"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb3-kennen-der-besonderheiten-der-entwicklung-suedafri",
+          "operator": "Kennen",
+          "titel": "Kennen der Besonderheiten der Entwicklung Südafrikas",
+          "unterziele": [
+            {
+              "id": "geo-7-lb3-kennen-der-besonderheiten-der-entwicklung-suedafri-u1",
+              "titel": "Homelands, Townships"
+            },
+            {
+              "id": "geo-7-lb3-kennen-der-besonderheiten-der-entwicklung-suedafri-u2",
+              "titel": "wirtschaftliche Stärke"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-7-lb4",
+      "nummer": 4,
+      "stufe": "7",
+      "titel": "Australien und Ozeanien, Polargebiete",
+      "ustd": 12,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-7-lb4-kennen-der-lage-groesse-und-gliederung-australiens",
+          "operator": "Kennen",
+          "titel": "Kennen der Lage, Größe und Gliederung Australiens und Ozeaniens",
+          "unterziele": [
+            {
+              "id": "geo-7-lb4-kennen-der-lage-groesse-und-gliederung-australiens-u1",
+              "titel": "Mikronesien, Melanesien und Polynesien"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb4-gestalten-einer-praesentation-zu-charakteristische",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Präsentation zu charakteristischen Merkmalen Australiens",
+          "unterziele": [
+            {
+              "id": "geo-7-lb4-gestalten-einer-praesentation-zu-charakteristische-u1",
+              "titel": "Bevölkerung"
+            },
+            {
+              "id": "geo-7-lb4-gestalten-einer-praesentation-zu-charakteristische-u2",
+              "titel": "Naturraum"
+            },
+            {
+              "id": "geo-7-lb4-gestalten-einer-praesentation-zu-charakteristische-u3",
+              "titel": "Wirtschaftsraum"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb4-einblick-gewinnen-in-probleme-der-raumnutzung-ozea",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Probleme der Raumnutzung Ozeaniens",
+          "unterziele": [
+            {
+              "id": "geo-7-lb4-einblick-gewinnen-in-probleme-der-raumnutzung-ozea-u1",
+              "titel": "Vulkan- und Koralleninseln"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb4-kennen-der-gemeinsamkeiten-und-unterschiede-der-po",
+          "operator": "Kennen",
+          "titel": "Kennen der Gemeinsamkeiten und Unterschiede der Polargebiete",
+          "unterziele": [
+            {
+              "id": "geo-7-lb4-kennen-der-gemeinsamkeiten-und-unterschiede-der-po-u1",
+              "titel": "Arktis, Antarktis"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-7-lb5",
+      "nummer": 5,
+      "stufe": "7",
+      "titel": "Das Weltmeer",
+      "ustd": 6,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-7-lb5-anwenden-topographischer-kenntnisse-auf-die-gliede",
+          "operator": "Anwenden",
+          "titel": "Anwenden topographischer Kenntnisse auf die Gliederung des Weltmeeres",
+          "unterziele": [
+            {
+              "id": "geo-7-lb5-anwenden-topographischer-kenntnisse-auf-die-gliede-u1",
+              "titel": "Randmeer, Binnenmeer"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb5-kennen-der-funktionen-und-der-nutzung-des-weltmeer",
+          "operator": "Kennen",
+          "titel": "Kennen der Funktionen und der Nutzung des Weltmeeres",
+          "unterziele": [
+            {
+              "id": "geo-7-lb5-kennen-der-funktionen-und-der-nutzung-des-weltmeer-u1",
+              "titel": "als Klimaregulator"
+            },
+            {
+              "id": "geo-7-lb5-kennen-der-funktionen-und-der-nutzung-des-weltmeer-u2",
+              "titel": "als Verkehrsweg"
+            },
+            {
+              "id": "geo-7-lb5-kennen-der-funktionen-und-der-nutzung-des-weltmeer-u3",
+              "titel": "als Nahrungsquelle und Rohstofflieferant"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-lb5-beurteilen-der-nutzung-der-meere-durch-den-mensche",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Nutzung der Meere durch den Menschen an einem ausgewählten Beispiel",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-7-wb1",
+      "nummer": 1,
+      "stufe": "7",
+      "titel": "Kenia",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-7-wb1-gestalten-einer-raumanalyse-zu-chancen-und-gefahre",
+          "operator": "Gestalten",
+          "titel": "Gestalten einer Raumanalyse zu Chancen und Gefahren des Tourismus für die Entwicklung des Landes",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-7-wb2",
+      "nummer": 2,
+      "stufe": "7",
+      "titel": "In den Wüsten",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-7-wb2-kennen-der-auswirkungen-exogener-kraefte-auf-die-e",
+          "operator": "Kennen",
+          "titel": "Kennen der Auswirkungen exogener Kräfte auf die Entstehung verschiedener Wüstenarten",
+          "unterziele": []
+        },
+        {
+          "id": "geo-7-wb2-anwenden-der-kenntnisse-zum-naturraum-auf-das-lebe",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zum Naturraum auf das Leben der Menschen",
+          "unterziele": [
+            {
+              "id": "geo-7-wb2-anwenden-der-kenntnisse-zum-naturraum-auf-das-lebe-u1",
+              "titel": "Reisebedingungen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-7-wb3",
+      "nummer": 3,
+      "stufe": "7",
+      "titel": "AIDS-Epidemie im südlichen Afrika",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-7-wb3-kennen-von-ursachen-der-ausbreitung-der-aids-epide",
+          "operator": "Kennen",
+          "titel": "Kennen von Ursachen der Ausbreitung der AIDS-Epidemie im südlichen Afrika",
+          "unterziele": [
+            {
+              "id": "geo-7-wb3-kennen-von-ursachen-der-ausbreitung-der-aids-epide-u1",
+              "titel": "kulturelle, soziale, ökonomische Ursachen"
+            }
+          ]
+        },
+        {
+          "id": "geo-7-wb3-beurteilen-von-raeumlichen-auswirkungen-der-aids-e",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von räumlichen Auswirkungen der AIDS-Epidemie",
+          "unterziele": [
+            {
+              "id": "geo-7-wb3-beurteilen-von-raeumlichen-auswirkungen-der-aids-e-u1",
+              "titel": "Bevölkerung, Wirtschaft"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-8-lb1",
+      "nummer": 1,
+      "stufe": "8",
+      "titel": "Gradnetz und Zeitzonen der Erde",
+      "ustd": 4,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-8-lb1-kennen-von-lagebestimmungen-mithilfe-des-gradnetze",
+          "operator": "Kennen",
+          "titel": "Kennen von Lagebestimmungen mithilfe des Gradnetzes",
+          "unterziele": [
+            {
+              "id": "geo-8-lb1-kennen-von-lagebestimmungen-mithilfe-des-gradnetze-u1",
+              "titel": "Funktion und Aufbau des Gradnetzes"
+            },
+            {
+              "id": "geo-8-lb1-kennen-von-lagebestimmungen-mithilfe-des-gradnetze-u2",
+              "titel": "Lagebestimmung einzelner Orte und Räume"
+            }
+          ]
+        },
+        {
+          "id": "geo-8-lb1-bertragen-der-kenntnisse-zur-rotation-auf-die-eint",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zur Rotation auf die Einteilung der Erde in Zeitzonen",
+          "unterziele": [
+            {
+              "id": "geo-8-lb1-bertragen-der-kenntnisse-zur-rotation-auf-die-eint-u1",
+              "titel": "Berechnung von Zeitunterschieden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-8-lb2",
+      "nummer": 2,
+      "stufe": "8",
+      "titel": "Der Doppelkontinent Amerika im Überblick",
+      "ustd": 13,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-8-lb2-sich-positionieren-zu-einfluessen-der-amerikanisch",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Einflüssen der amerikanischen Lebensweise in unserem Alltag",
+          "unterziele": []
+        },
+        {
+          "id": "geo-8-lb2-kennen-der-lage-groesse-und-gliederung-des-doppelk",
+          "operator": "Kennen",
+          "titel": "Kennen der Lage, Größe und Gliederung des Doppelkontinents",
+          "unterziele": [
+            {
+              "id": "geo-8-lb2-kennen-der-lage-groesse-und-gliederung-des-doppelk-u1",
+              "titel": "kontinentale Abgrenzung"
+            },
+            {
+              "id": "geo-8-lb2-kennen-der-lage-groesse-und-gliederung-des-doppelk-u2",
+              "titel": "kulturelle Vielfalt"
+            },
+            {
+              "id": "geo-8-lb2-kennen-der-lage-groesse-und-gliederung-des-doppelk-u3",
+              "titel": "ausgewählte Staaten und Hauptstädte"
+            },
+            {
+              "id": "geo-8-lb2-kennen-der-lage-groesse-und-gliederung-des-doppelk-u4",
+              "titel": "Gewässernetz"
+            }
+          ]
+        },
+        {
+          "id": "geo-8-lb2-kennen-charakteristischer-merkmale-des-doppelkonti",
+          "operator": "Kennen",
+          "titel": "Kennen charakteristischer Merkmale des Doppelkontinents",
+          "unterziele": [
+            {
+              "id": "geo-8-lb2-kennen-charakteristischer-merkmale-des-doppelkonti-u1",
+              "titel": "Bevölkerung multikulturell"
+            },
+            {
+              "id": "geo-8-lb2-kennen-charakteristischer-merkmale-des-doppelkonti-u2",
+              "titel": "W-O-Abfolge der Großlandschaften"
+            },
+            {
+              "id": "geo-8-lb2-kennen-charakteristischer-merkmale-des-doppelkonti-u3",
+              "titel": "klimatische Besonderheiten Nordamerikas und deren Auswirkungen auf das Leben der Menschen"
+            }
+          ]
+        },
+        {
+          "id": "geo-8-lb2-kennen-der-entstehung-ausgewaehlter-oberflaechenfo",
+          "operator": "Kennen",
+          "titel": "Kennen der Entstehung ausgewählter Oberflächenformen",
+          "unterziele": [
+            {
+              "id": "geo-8-lb2-kennen-der-entstehung-ausgewaehlter-oberflaechenfo-u1",
+              "titel": "Gliederung der Erde in Platten, deren Bewegungen und Folgen"
+            },
+            {
+              "id": "geo-8-lb2-kennen-der-entstehung-ausgewaehlter-oberflaechenfo-u2",
+              "titel": "Anden, San-Andreas-Spalte"
+            },
+            {
+              "id": "geo-8-lb2-kennen-der-entstehung-ausgewaehlter-oberflaechenfo-u3",
+              "titel": "Zusammenwirken endogener und exogener Kräfte"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-8-lb3",
+      "nummer": 3,
+      "stufe": "8",
+      "titel": "Beispiele der Raumnutzung des Doppelkontinents",
+      "ustd": 8,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-8-lb3-kennen-der-usa-als-wirtschaftsmacht",
+          "operator": "Kennen",
+          "titel": "Kennen der USA als Wirtschaftsmacht",
+          "unterziele": [
+            {
+              "id": "geo-8-lb3-kennen-der-usa-als-wirtschaftsmacht-u1",
+              "titel": "Bevölkerung und Wirtschaftsräume"
+            },
+            {
+              "id": "geo-8-lb3-kennen-der-usa-als-wirtschaftsmacht-u2",
+              "titel": "Standortfaktoren einer Wachstumsindustrie"
+            }
+          ]
+        },
+        {
+          "id": "geo-8-lb3-beurteilen-von-raumentwicklungsprozessen-am-beispi",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Raumentwicklungsprozessen am Beispiel Amazoniens",
+          "unterziele": [
+            {
+              "id": "geo-8-lb3-beurteilen-von-raumentwicklungsprozessen-am-beispi-u1",
+              "titel": "Besiedlung, Rohstoffgewinnung, Folgen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-8-wb1",
+      "nummer": 1,
+      "stufe": "8",
+      "titel": "Metropolisierung in Lateinamerika",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-8-wb1-bertragen-der-kenntnisse-zu-merkmalen-einer-metrop",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zu Merkmalen einer Metropole auf eine lateinamerikanische Stadt",
+          "unterziele": []
+        },
+        {
+          "id": "geo-8-wb1-kennen-von-problemen-der-metropolisierung",
+          "operator": "Kennen",
+          "titel": "Kennen von Problemen der Metropolisierung",
+          "unterziele": [
+            {
+              "id": "geo-8-wb1-kennen-von-problemen-der-metropolisierung-u1",
+              "titel": "Ursachen"
+            },
+            {
+              "id": "geo-8-wb1-kennen-von-problemen-der-metropolisierung-u2",
+              "titel": "Folgen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-8-wb2",
+      "nummer": 2,
+      "stufe": "8",
+      "titel": "Im Blickpunkt: Ureinwohner",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-8-wb2-beurteilen-der-stellung-der-ureinwohner-in-der-ges",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Stellung der Ureinwohner in der Gesellschaft",
+          "unterziele": [
+            {
+              "id": "geo-8-wb2-beurteilen-der-stellung-der-ureinwohner-in-der-ges-u1",
+              "titel": "Siedlungsräume früher und heute"
+            },
+            {
+              "id": "geo-8-wb2-beurteilen-der-stellung-der-ureinwohner-in-der-ges-u2",
+              "titel": "Veränderungen und ihre Folgen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-8-wb3",
+      "nummer": 3,
+      "stufe": "8",
+      "titel": "Besonderheit: Nationalpark",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-8-wb3-anwenden-der-kenntnisse-zur-landschaftspraegenden",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zur landschaftsprägenden Tätigkeit exogener oder endogener Kräfte am Beispiel eines Nationalparks",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-9-lb1",
+      "nummer": 1,
+      "stufe": "9",
+      "titel": "Asien im Überblick",
+      "ustd": 7,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-9-lb1-einblick-gewinnen-in-traditionsbewusste-und-modern",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in traditionsbewusste und moderne Lebensweisen Asiens und deren Widerspiegelung in Medien",
+          "unterziele": []
+        },
+        {
+          "id": "geo-9-lb1-kennen-der-lage-groesse-und-gliederung-asiens",
+          "operator": "Kennen",
+          "titel": "Kennen der Lage, Größe und Gliederung Asiens",
+          "unterziele": [
+            {
+              "id": "geo-9-lb1-kennen-der-lage-groesse-und-gliederung-asiens-u1",
+              "titel": "kulturelle Vielfalt"
+            },
+            {
+              "id": "geo-9-lb1-kennen-der-lage-groesse-und-gliederung-asiens-u2",
+              "titel": "ausgewählte Staaten und Hauptstädte"
+            },
+            {
+              "id": "geo-9-lb1-kennen-der-lage-groesse-und-gliederung-asiens-u3",
+              "titel": "Halbinseln und Inseln"
+            },
+            {
+              "id": "geo-9-lb1-kennen-der-lage-groesse-und-gliederung-asiens-u4",
+              "titel": "Landschaften und Gewässernetz"
+            }
+          ]
+        },
+        {
+          "id": "geo-9-lb1-kennen-der-auswirkungen-klimabedingter-besonderhei",
+          "operator": "Kennen",
+          "titel": "Kennen der Auswirkungen klimabedingter Besonderheiten auf das Leben der Menschen",
+          "unterziele": [
+            {
+              "id": "geo-9-lb1-kennen-der-auswirkungen-klimabedingter-besonderhei-u1",
+              "titel": "Permafrostboden"
+            },
+            {
+              "id": "geo-9-lb1-kennen-der-auswirkungen-klimabedingter-besonderhei-u2",
+              "titel": "tropischer Monsun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-9-lb2",
+      "nummer": 2,
+      "stufe": "9",
+      "titel": "Bevölkerung",
+      "ustd": 5,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-9-lb2-kennen-der-bevoelkerungsverteilung-der-erde",
+          "operator": "Kennen",
+          "titel": "Kennen der Bevölkerungsverteilung der Erde",
+          "unterziele": []
+        },
+        {
+          "id": "geo-9-lb2-beurteilen-der-bevoelkerungsentwicklung-chinas-und",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen der Bevölkerungsentwicklung Chinas und Indiens",
+          "unterziele": [
+            {
+              "id": "geo-9-lb2-beurteilen-der-bevoelkerungsentwicklung-chinas-und-u1",
+              "titel": "Auswerten von Bevölkerungsdiagrammen"
+            },
+            {
+              "id": "geo-9-lb2-beurteilen-der-bevoelkerungsentwicklung-chinas-und-u2",
+              "titel": "Ursachen und Folgen"
+            },
+            {
+              "id": "geo-9-lb2-beurteilen-der-bevoelkerungsentwicklung-chinas-und-u3",
+              "titel": "Steuerung des Bevölkerungswachstums"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-9-lb3",
+      "nummer": 3,
+      "stufe": "9",
+      "titel": "Bespiele der Raumnutzung Asiens",
+      "ustd": 9,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-9-lb3-kennen-der-kulturpflanze-reis-als-hauptnahrungsmit",
+          "operator": "Kennen",
+          "titel": "Kennen der Kulturpflanze Reis als Hauptnahrungsmittel Asiens",
+          "unterziele": [
+            {
+              "id": "geo-9-lb3-kennen-der-kulturpflanze-reis-als-hauptnahrungsmit-u1",
+              "titel": "Anbaugebiete"
+            },
+            {
+              "id": "geo-9-lb3-kennen-der-kulturpflanze-reis-als-hauptnahrungsmit-u2",
+              "titel": "Anbaubedingungen und Anbau"
+            }
+          ]
+        },
+        {
+          "id": "geo-9-lb3-beurteilen-von-zielen-und-folgen-menschlicher-eing",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Zielen und Folgen menschlicher Eingriffe in den Naturhaushalt",
+          "unterziele": []
+        },
+        {
+          "id": "geo-9-lb3-kennen-eines-wirtschaftlich-bedeutenden-staates-as",
+          "operator": "Kennen",
+          "titel": "Kennen eines wirtschaftlich bedeutenden Staates Asiens",
+          "unterziele": [
+            {
+              "id": "geo-9-lb3-kennen-eines-wirtschaftlich-bedeutenden-staates-as-u1",
+              "titel": "Wirtschaftsstruktur"
+            },
+            {
+              "id": "geo-9-lb3-kennen-eines-wirtschaftlich-bedeutenden-staates-as-u2",
+              "titel": "Global Player"
+            }
+          ]
+        },
+        {
+          "id": "geo-9-lb3-kennen-der-dynamik-von-veraenderungsprozessen-eine",
+          "operator": "Kennen",
+          "titel": "Kennen der Dynamik von Veränderungsprozessen einer Region",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-9-lb4",
+      "nummer": 4,
+      "stufe": "9",
+      "titel": "Leben in der Einen Welt",
+      "ustd": 4,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-9-lb4-anwenden-geographischer-kenntnisse-zur-darstellung",
+          "operator": "Anwenden",
+          "titel": "Anwenden geographischer Kenntnisse zur Darstellung von Disparitäten zwischen Industrie- und Entwicklungsländern",
+          "unterziele": [
+            {
+              "id": "geo-9-lb4-anwenden-geographischer-kenntnisse-zur-darstellung-u1",
+              "titel": "Ressourcenverbrauch"
+            },
+            {
+              "id": "geo-9-lb4-anwenden-geographischer-kenntnisse-zur-darstellung-u2",
+              "titel": "Wirtschaftsleistung"
+            },
+            {
+              "id": "geo-9-lb4-anwenden-geographischer-kenntnisse-zur-darstellung-u3",
+              "titel": "gegenseitige Abhängigkeit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-9-wb1",
+      "nummer": 1,
+      "stufe": "9",
+      "titel": "Sibirien",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-9-wb1-bertragen-der-kenntnisse-zu-den-natuerlichen-verha",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zu den natürlichen Verhältnissen auf die Erschließung Sibiriens",
+          "unterziele": [
+            {
+              "id": "geo-9-wb1-bertragen-der-kenntnisse-zu-den-natuerlichen-verha-u1",
+              "titel": "Verkehrswege"
+            },
+            {
+              "id": "geo-9-wb1-bertragen-der-kenntnisse-zu-den-natuerlichen-verha-u2",
+              "titel": "Rohstoffe"
+            },
+            {
+              "id": "geo-9-wb1-bertragen-der-kenntnisse-zu-den-natuerlichen-verha-u3",
+              "titel": "Besiedlung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-9-wb2",
+      "nummer": 2,
+      "stufe": "9",
+      "titel": "Golfregion",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-9-wb2-kennen-der-erdoelwirtschaft-der-golfregion",
+          "operator": "Kennen",
+          "titel": "Kennen der Erdölwirtschaft der Golfregion",
+          "unterziele": [
+            {
+              "id": "geo-9-wb2-kennen-der-erdoelwirtschaft-der-golfregion-u1",
+              "titel": "Förderung und Transport"
+            },
+            {
+              "id": "geo-9-wb2-kennen-der-erdoelwirtschaft-der-golfregion-u2",
+              "titel": "Stellung in der Welt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-9-wb3",
+      "nummer": 3,
+      "stufe": "9",
+      "titel": "Himalaja",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-9-wb3-gestalten-eines-vortrages-zur-besteigung-des-mount",
+          "operator": "Gestalten",
+          "titel": "Gestalten eines Vortrages zur Besteigung des Mount Everest",
+          "unterziele": [
+            {
+              "id": "geo-9-wb3-gestalten-eines-vortrages-zur-besteigung-des-mount-u1",
+              "titel": "Lage, äußeres Erscheinungsbild"
+            },
+            {
+              "id": "geo-9-wb3-gestalten-eines-vortrages-zur-besteigung-des-mount-u2",
+              "titel": "Entstehung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-10-lb1",
+      "nummer": 1,
+      "stufe": "10",
+      "titel": "Die heimatliche Landschaft im System der geographischen Zonen",
+      "ustd": 24,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-10-lb1-kennen-des-modells-der-landschaft",
+          "operator": "Kennen",
+          "titel": "Kennen des Modells der Landschaft",
+          "unterziele": []
+        },
+        {
+          "id": "geo-10-lb1-kennen-allgemeingeographischer-merkmale-ausgewaeh",
+          "operator": "Kennen",
+          "titel": "Kennen allgemeingeographischer Merkmale ausgewählter Komponenten",
+          "unterziele": [
+            {
+              "id": "geo-10-lb1-kennen-allgemeingeographischer-merkmale-ausgewaeh-u1",
+              "titel": "Klima"
+            },
+            {
+              "id": "geo-10-lb1-kennen-allgemeingeographischer-merkmale-ausgewaeh-u2",
+              "titel": "geologischer Bau"
+            },
+            {
+              "id": "geo-10-lb1-kennen-allgemeingeographischer-merkmale-ausgewaeh-u3",
+              "titel": "Boden"
+            }
+          ]
+        },
+        {
+          "id": "geo-10-lb1-anwenden-der-kenntnisse-zu-ausgewaehlten-komponen",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zu ausgewählten Komponenten der heimatlichen Landschaft bei einer Exkursion",
+          "unterziele": [
+            {
+              "id": "geo-10-lb1-anwenden-der-kenntnisse-zu-ausgewaehlten-komponen-u1",
+              "titel": "Lage, Größe und Gliederung Sachsens"
+            },
+            {
+              "id": "geo-10-lb1-anwenden-der-kenntnisse-zu-ausgewaehlten-komponen-u2",
+              "titel": "Durchführung und Auswertung der Exkursion"
+            }
+          ]
+        },
+        {
+          "id": "geo-10-lb1-anwenden-der-kenntnisse-zu-den-komponenten-der-la",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zu den Komponenten der Landschaft auf die Zone der immerfeuchten Tropen",
+          "unterziele": [
+            {
+              "id": "geo-10-lb1-anwenden-der-kenntnisse-zu-den-komponenten-der-la-u1",
+              "titel": "Abfolge der geographischen Zonen"
+            },
+            {
+              "id": "geo-10-lb1-anwenden-der-kenntnisse-zu-den-komponenten-der-la-u2",
+              "titel": "Merkmale und Merkmalskorrelationen"
+            },
+            {
+              "id": "geo-10-lb1-anwenden-der-kenntnisse-zu-den-komponenten-der-la-u3",
+              "titel": "Nutzung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-10-lb2",
+      "nummer": 2,
+      "stufe": "10",
+      "titel": "Der heimatliche Kulturraum im System globaler wirtschafts- und sozialräumlicher Entwicklungen",
+      "ustd": 16,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "geo-10-lb2-kennen-des-kulturraummodells",
+          "operator": "Kennen",
+          "titel": "Kennen des Kulturraummodells",
+          "unterziele": [
+            {
+              "id": "geo-10-lb2-kennen-des-kulturraummodells-u1",
+              "titel": "Elementarstrukturen"
+            },
+            {
+              "id": "geo-10-lb2-kennen-des-kulturraummodells-u2",
+              "titel": "Verflechtungen"
+            }
+          ]
+        },
+        {
+          "id": "geo-10-lb2-bertragen-der-kenntnisse-zum-zusammenwirken-ausge",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zum Zusammenwirken ausgewählter Elementarstrukturen auf den Heimatraum",
+          "unterziele": []
+        },
+        {
+          "id": "geo-10-lb2-sich-positionieren-zu-vorteilen-und-gefahren-der",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Vorteilen und Gefahren der Globalisierung für den Heimatraum",
+          "unterziele": [
+            {
+              "id": "geo-10-lb2-sich-positionieren-zu-vorteilen-und-gefahren-der-u1",
+              "titel": "Bevölkerungsbewegungen"
+            },
+            {
+              "id": "geo-10-lb2-sich-positionieren-zu-vorteilen-und-gefahren-der-u2",
+              "titel": "Logistik von Waren- und Informationsströmen"
+            },
+            {
+              "id": "geo-10-lb2-sich-positionieren-zu-vorteilen-und-gefahren-der-u3",
+              "titel": "Standortwahl und Verflechtungen eines Global Players"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-10-wb1",
+      "nummer": 1,
+      "stufe": "10",
+      "titel": "Rund um das Wetter",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-10-wb1-kennen-der-fuer-mitteleuropa-wetterbestimmenden-e",
+          "operator": "Kennen",
+          "titel": "Kennen der für Mitteleuropa wetterbestimmenden Einflüsse",
+          "unterziele": [
+            {
+              "id": "geo-10-wb1-kennen-der-fuer-mitteleuropa-wetterbestimmenden-e-u1",
+              "titel": "Hauptluftmassen"
+            },
+            {
+              "id": "geo-10-wb1-kennen-der-fuer-mitteleuropa-wetterbestimmenden-e-u2",
+              "titel": "Zyklone"
+            }
+          ]
+        },
+        {
+          "id": "geo-10-wb1-anwenden-der-kenntnisse-zu-den-wetterelementen-un",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Kenntnisse zu den Wetterelementen und den wetterbestimmenden Einflüssen",
+          "unterziele": [
+            {
+              "id": "geo-10-wb1-anwenden-der-kenntnisse-zu-den-wetterelementen-un-u1",
+              "titel": "Wetterkarte"
+            },
+            {
+              "id": "geo-10-wb1-anwenden-der-kenntnisse-zu-den-wetterelementen-un-u2",
+              "titel": "Wettervorhersage"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-10-wb2",
+      "nummer": 2,
+      "stufe": "10",
+      "titel": "Rund um die Bodenschätze Sachsens",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-10-wb2-kennen-der-bodenschaetze",
+          "operator": "Kennen",
+          "titel": "Kennen der Bodenschätze",
+          "unterziele": [
+            {
+              "id": "geo-10-wb2-kennen-der-bodenschaetze-u1",
+              "titel": "Lagerstätten früher und heute"
+            },
+            {
+              "id": "geo-10-wb2-kennen-der-bodenschaetze-u2",
+              "titel": "Bedeutung"
+            }
+          ]
+        },
+        {
+          "id": "geo-10-wb2-bertragen-der-kenntnisse-zu-den-merkmalen-und-der",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zu den Merkmalen und der Entwicklung von Ballungsgebieten auf Chemnitz/Zwickau",
+          "unterziele": [
+            {
+              "id": "geo-10-wb2-bertragen-der-kenntnisse-zu-den-merkmalen-und-der-u1",
+              "titel": "Herausbildung"
+            },
+            {
+              "id": "geo-10-wb2-bertragen-der-kenntnisse-zu-den-merkmalen-und-der-u2",
+              "titel": "Strukturwandel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "geo-10-wb3",
+      "nummer": 3,
+      "stufe": "10",
+      "titel": "Rund um die Bevölkerung Sachsens",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-10-wb3-bertragen-der-kenntnisse-zum-bevoelkerungsdiagram",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse zum Bevölkerungsdiagramm auf die Bevölkerung Sachsens",
+          "unterziele": [
+            {
+              "id": "geo-10-wb3-bertragen-der-kenntnisse-zum-bevoelkerungsdiagram-u1",
+              "titel": "Zeichnen eines Bevölkerungsdiagramms"
+            },
+            {
+              "id": "geo-10-wb3-bertragen-der-kenntnisse-zum-bevoelkerungsdiagram-u2",
+              "titel": "Auswerten"
+            }
+          ]
+        },
+        {
+          "id": "geo-10-wb3-beurteilen-von-aktuellen-entwicklungstendenzen-de",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von aktuellen Entwicklungstendenzen der Bevölkerung in Sachsen",
+          "unterziele": []
+        }
+      ]
+    },
+    {
+      "id": "geo-10-wb4",
+      "nummer": 4,
+      "stufe": "10",
+      "titel": "Rund um Klimaveränderungen",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "geo-10-wb4-beurteilen-von-merkmalszusammenhaengen-auf-ersche",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von Merkmalszusammenhängen auf Erscheinungsformen klimatischer Veränderungen",
+          "unterziele": [
+            {
+              "id": "geo-10-wb4-beurteilen-von-merkmalszusammenhaengen-auf-ersche-u1",
+              "titel": "mögliche Ursachen"
+            },
+            {
+              "id": "geo-10-wb4-beurteilen-von-merkmalszusammenhaengen-auf-ersche-u2",
+              "titel": "globale und regionale Auswirkungen"
+            },
+            {
+              "id": "geo-10-wb4-beurteilen-von-merkmalszusammenhaengen-auf-ersche-u3",
+              "titel": "Schlussfolgerungen für eigenes Handeln"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

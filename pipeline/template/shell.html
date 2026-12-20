@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="color-scheme" content="light" />
+<title>Lernpfad Informatik</title>
+<style>
+  :root {
+    color-scheme: light;
+    --background: #ffffff;
+    --foreground: #000000;
+    --card: #ffffff;
+    --secondary: #f2f2f2;
+    --muted: #f2f2f2;
+    --muted-foreground: #3d3d3d;
+    --accent: #f0f0f0;
+    --border: #8a8a8a;
+    --border-soft: #c4c4c4;
+    --ring: #2563eb;
+
+    /* Farbe der Fach-Symbole */
+    --icon-code: #12b886;
+    --icon-math: #1c6fd6;
+    --icon-book: #d9480f;
+    --icon-languages: #6c4fd6;
+    --icon-atom: #0b9ec4;
+    --icon-leaf: #2f9e44;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  a { color: inherit; text-decoration: none; }
+  h1, h2, h3, p, ul, ol { margin: 0; }
+  ul, ol { list-style: none; padding: 0; }
+  svg { display: block; }
+
+  /* Kopfzeile */
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: var(--background);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 60px;
+    padding: 0 16px;
+    margin: 0 auto;
+  }
+  .apptitle {
+    font-size: 19px;
+    font-weight: 700;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .back {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    margin-left: -10px;
+    flex: none;
+    border-radius: 8px;
+    color: var(--muted-foreground);
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  .back:hover { background: var(--accent); color: var(--foreground); }
+
+  /* Raster */
+  .medium { max-width: 820px; }
+  .wide { max-width: 1100px; }
+  .narrow { max-width: 740px; }
+  .main { padding: 20px 16px 48px; margin: 0 auto; }
+  @media (min-width: 640px) {
+    .topbar-inner { padding: 0 24px; }
+    .main { padding: 24px 24px 56px; }
+  }
+
+  a:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+
+  /* Typografie */
+  .eyebrow {
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted-foreground);
+  }
+  .h2 { font-size: 22px; line-height: 1.3; font-weight: 700; text-wrap: balance; }
+  .meta { font-size: 15px; color: var(--muted-foreground); }
+  .hint { margin-top: 24px; font-size: 15px; color: var(--muted-foreground); }
+  .mt-1 { margin-top: 4px; }
+  .mt-2 { margin-top: 8px; }
+  .mt-3 { margin-top: 12px; }
+  .mt-4 { margin-top: 16px; }
+  .mt-6 { margin-top: 24px; }
+  .mt-8 { margin-top: 32px; }
+
+  /* Fächerliste */
+  .subjects { display: flex; flex-direction: column; gap: 10px; }
+  .subject {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 72px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    transition: background-color 0.15s ease;
+  }
+  a.subject:hover { background: var(--accent); }
+  .subject--soon { border-style: dashed; border-color: var(--border-soft); }
+  .subject--soon .subject-name { color: var(--muted-foreground); font-weight: 400; }
+  .icon-tile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex: none;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--foreground);
+  }
+  /* Jedes Fach hat seine eigene Symbolfarbe. */
+  .icon--code { color: var(--icon-code); }
+  .icon--math { color: var(--icon-math); }
+  .icon--book { color: var(--icon-book); }
+  .icon--languages { color: var(--icon-languages); }
+  .icon--atom { color: var(--icon-atom); }
+  .icon--leaf { color: var(--icon-leaf); }
+
+  .subject-text { min-width: 0; flex: 1; display: block; }
+  .subject-name {
+    display: block;
+    font-size: 18px;
+    font-weight: 600;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .subject-meta {
+    display: block;
+    margin-top: 2px;
+    font-size: 15px;
+    color: var(--muted-foreground);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+  .chev { width: 20px; height: 20px; flex: none; color: var(--muted-foreground); }
+
+  /* Badges */
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .badge--solid { background: var(--secondary); }
+
+  /* Kompetenzen */
+  .kompetenzen { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+  .kompetenz {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    transition: background-color 0.15s ease;
+  }
+  @media (min-width: 640px) { .kompetenz { padding: 16px; } }
+  .kompetenz:hover { background: var(--accent); }
+  .kompetenz-nr {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    flex: none;
+    border-radius: 999px;
+    background: var(--secondary);
+    font-size: 15px;
+    font-weight: 700;
+  }
+  .kompetenz-text { flex: 1 1 auto; min-width: 0; }
+  .kompetenz-titel { font-size: 17px; font-weight: 700; line-height: 1.35; text-wrap: pretty; }
+  .kompetenz-fliesstext {
+    margin-top: 6px;
+    font-size: 16px;
+    line-height: 1.5;
+    white-space: pre-line;
+  }
+  .kompetenz-meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--muted-foreground);
+  }
+
+  /* Kompetenz-Rahmenwerk: Ziele mit Abschnitten und Listen */
+  .rahmen { margin-top: 12px; }
+  .abschnitt { margin-top: 22px; }
+  .abschnitt--unter { margin-top: 16px; padding-left: 16px; border-left: 2px solid var(--border-soft); }
+  .abschnitt-titel { font-size: 17px; font-weight: 700; line-height: 1.35; text-wrap: pretty; }
+  .abschnitt--unter .abschnitt-titel { font-size: 16px; font-weight: 600; }
+  .abschnitt-text { margin-top: 6px; font-size: 16px; color: var(--muted-foreground); }
+  .abschnitt-liste { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; font-size: 16px; line-height: 1.5; }
+  .abschnitt-liste li { position: relative; padding-left: 18px; }
+  .abschnitt-liste li::before { content: "\2013"; position: absolute; left: 0; color: var(--muted-foreground); }
+
+  /* Lernziel-Kacheln */
+  .tiles { display: grid; gap: 12px; margin-top: 16px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .tiles { grid-template-columns: 1fr 1fr; } }
+  @media (min-width: 1100px) { .tiles { grid-template-columns: repeat(3, 1fr); } }
+  .tile {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    min-height: 148px;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    transition: background-color 0.15s ease;
+  }
+  @media (min-width: 640px) { .tile { padding: 16px; } }
+  .tile:hover { background: var(--accent); }
+  .tile-kicker { font-size: 15px; color: var(--muted-foreground); }
+  .tile-title { margin-top: 6px; font-size: 17px; font-weight: 600; line-height: 1.35; text-wrap: pretty; }
+  .tile-footer { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+
+  /* Klassen-Tabs */
+  .klassentabs {
+    display: grid;
+    grid-template-columns: repeat(var(--tabcount, 4), minmax(0, 1fr));
+    gap: 8px;
+    width: 100%;
+    margin: 12px 0 4px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-soft);
+  }
+  .klassentab {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 56px;
+    min-height: 44px;
+    padding: 0 10px;
+    flex: none;
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--card);
+    font-size: 16px;
+    font-weight: 600;
+    white-space: nowrap;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+  .klassentab:hover { background: var(--accent); }
+  .klassentab[aria-current="page"] {
+    background: var(--foreground);
+    border-color: var(--foreground);
+    color: var(--background);
+  }
+  .klassentab--leer { border-style: dashed; color: var(--muted-foreground); font-weight: 500; }
+  @media (max-width: 640px) {
+    .klassentabs {
+      display: flex;
+      flex-wrap: nowrap;
+      grid-template-columns: none;
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+    }
+    .klassentab { flex: 0 0 auto; width: auto; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .klassentab, .tile, .block, .subject { transition: none; }
+  }
+
+  /* Übungsblöcke */
+  .blocks { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+  .block {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    min-height: 56px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    transition: background-color 0.15s ease;
+  }
+  .block:hover { background: var(--accent); }
+  .block--test { background: var(--secondary); }
+  .block--test:hover { background: var(--muted); }
+  .num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    flex: none;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--card);
+    font-size: 14px;
+    color: var(--muted-foreground);
+    font-variant-numeric: tabular-nums;
+  }
+  .block-text { min-width: 0; flex: 1; }
+  .block-title { display: block; font-size: 17px; text-wrap: pretty; }
+  .block--test .block-title { font-weight: 600; }
+  .block-kind { display: block; margin-top: 2px; font-size: 15px; color: var(--muted-foreground); }
+  .indent-1 { margin-left: 16px; }
+  .indent-2 { margin-left: 32px; }
+  @media (min-width: 640px) {
+    .indent-1 { margin-left: 24px; }
+    .indent-2 { margin-left: 48px; }
+  }
+
+  /* Platzhalter */
+  .sections { display: grid; gap: 12px; margin-top: 12px; grid-template-columns: 1fr; }
+  @media (min-width: 640px) { .sections { grid-template-columns: 1fr 1fr; } }
+  .dashed {
+    padding: 14px 16px;
+    border: 1px dashed var(--border-soft);
+    border-radius: 8px;
+  }
+  .dashed-title { font-size: 17px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+
+<script>
+(function () {
+  "use strict";
+
+  /* ---------------------------------------------------------------
+     Inhalte: Lehrplan Informatik, Oberschule Sachsen, Klassen 7–10.
+     Struktur: Fach -> Klassenstufe -> Lernbereich -> Lernziel ->
+     Unterziel / Unter-Unterziel -> Übungsblöcke (letzter Block = Test).
+     Aktuell befüllt: Klasse 7, Lernbereich 2 "Repräsentation von Daten".
+     --------------------------------------------------------------- */
+  var FAECHER = /*__FAECHER__*/[];
+
+  /* ---------------------------------------------------------------
+     Hilfsfunktionen
+     --------------------------------------------------------------- */
+  function esc(value) {
+    return String(value).replace(/[&<>"]/g, function (zeichen) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[zeichen];
+    });
+  }
+
+  function blocksOf(lernziel) {
+    var blocks = [{ id: lernziel.id + "~ueberblick", kind: "ziel", titel: null, level: 0 }];
+    lernziel.unterziele.forEach(function (unterziel) {
+      blocks.push({ id: unterziel.id, kind: "unterziel", titel: unterziel.titel, level: 1 });
+      (unterziel.unterunterziele || []).forEach(function (unterunterziel) {
+        blocks.push({
+          id: unterunterziel.id,
+          kind: "unterunterziel",
+          titel: unterunterziel.titel,
+          level: 2
+        });
+      });
+    });
+    blocks.push({ id: lernziel.id + "~test", kind: "test", titel: null, level: 0 });
+    return blocks;
+  }
+
+  function countBlocksInArea(bereich) {
+    return bereich.lernziele.reduce(function (summe, ziel) {
+      return summe + blocksOf(ziel).length;
+    }, 0);
+  }
+
+  function countGoals(fach) {
+    return fach.lernbereiche.reduce(function (summe, bereich) {
+      return summe + bereich.lernziele.length;
+    }, 0);
+  }
+
+  function bereichKicker(bereich) {
+    return (bereich.wahl ? "Wahlbereich " : "Lernbereich ") + bereich.nummer;
+  }
+
+  function bereicheLabel(bereiche) {
+    var pflicht = bereiche.filter(function (bereich) { return !bereich.wahl; }).length;
+    var wahl = bereiche.length - pflicht;
+    var teile = [areaLabel(pflicht)];
+    if (wahl) teile.push(wahl === 1 ? "1 Wahlbereich" : wahl + " Wahlbereiche");
+    return teile.join(" \u00b7 ");
+  }
+
+  function stufenOf(fach) {
+    if (fach.stufen && fach.stufen.length) return fach.stufen.slice();
+    var gesehen = [];
+    fach.lernbereiche.forEach(function (bereich) {
+      var vorhanden = gesehen.some(function (eintrag) { return eintrag.id === bereich.stufe; });
+      if (bereich.stufe && !vorhanden) {
+        gesehen.push({ id: bereich.stufe, titel: "Klasse " + bereich.stufe });
+      }
+    });
+    return gesehen;
+  }
+
+  function bereicheInStufe(fach, stufe) {
+    return fach.lernbereiche
+      .filter(function (bereich) { return bereich.stufe === stufe; })
+      .sort(function (a, b) {
+        var wa = a.wahl ? 1 : 0;
+        var wb = b.wahl ? 1 : 0;
+        if (wa !== wb) return wa - wb;
+        return a.nummer - b.nummer;
+      });
+  }
+
+  function standardStufe(fach) {
+    var stufen = stufenOf(fach);
+    for (var i = 0; i < stufen.length; i += 1) {
+      if (bereicheInStufe(fach, stufen[i].id).length) return stufen[i];
+    }
+    return stufen.length ? stufen[0] : null;
+  }
+
+  function stufeTitel(fach, stufe) {
+    var treffer = stufenOf(fach).filter(function (eintrag) { return eintrag.id === stufe; })[0];
+    return treffer ? treffer.titel : "Klasse " + stufe;
+  }
+
+  function klassenSpanne(fach) {
+    var alle = [];
+    stufenOf(fach).forEach(function (eintrag) {
+      (eintrag.klassen || []).forEach(function (klasse) {
+        if (alle.indexOf(klasse) < 0) alle.push(klasse);
+      });
+    });
+    alle.sort(function (a, b) { return a - b; });
+    if (!alle.length) return "";
+    return alle.length > 1
+      ? "Klassen " + alle[0] + "\u2013" + alle[alle.length - 1]
+      : "Klasse " + alle[0];
+  }
+
+  function countGoalsInStufe(fach, stufe) {
+    return bereicheInStufe(fach, stufe).reduce(function (summe, bereich) {
+      return summe + bereich.lernziele.length;
+    }, 0);
+  }
+
+  function kompetenzenInStufe(fach, stufe) {
+    return (fach.kompetenzen || [])
+      .filter(function (kompetenz) { return kompetenz.stufe === stufe; })
+      .sort(function (a, b) { return a.position - b.position; });
+  }
+
+  function findKompetenz(stufe, id) {
+    for (var f = 0; f < FAECHER.length; f += 1) {
+      var fach = FAECHER[f];
+      var liste = fach.kompetenzen || [];
+      for (var i = 0; i < liste.length; i += 1) {
+        if (liste[i].stufe === stufe && liste[i].id === id) {
+          var inStufe = kompetenzenInStufe(fach, stufe);
+          return {
+            fach: fach,
+            stufe: stufe,
+            kompetenz: liste[i],
+            position: inStufe.indexOf(liste[i]) + 1,
+            anzahl: inStufe.length
+          };
+        }
+      }
+    }
+    return null;
+  }
+
+  function kompetenzTeaser(kompetenz) {
+    if (kompetenz.abschnitte && kompetenz.abschnitte.length) {
+      return kompetenz.abschnitte
+        .filter(function (abschnitt) { return abschnitt.ebene === 2; })
+        .map(function (abschnitt) { return abschnitt.titel; })
+        .join(" \u00b7 ");
+    }
+    var text = kompetenz.text || "";
+    if (text.indexOf("\n\n") >= 0) {
+      text = text.split(/\n\s*\n/)[0];
+    }
+    return text;
+  }
+
+  function abschnittHtml(abschnitt) {
+    var unter = abschnitt.ebene === 3;
+    var markup = '<div class="abschnitt' + (unter ? " abschnitt--unter" : "") + '">';
+    if (abschnitt.titel) {
+      markup += unter
+        ? '<h4 class="abschnitt-titel">' + esc(abschnitt.titel) + "</h4>"
+        : '<h3 class="abschnitt-titel">' + esc(abschnitt.titel) + "</h3>";
+    }
+    if (abschnitt.text) markup += '<p class="abschnitt-text">' + esc(abschnitt.text) + "</p>";
+    if (abschnitt.punkte && abschnitt.punkte.length) {
+      markup += '<ul class="abschnitt-liste">' + abschnitt.punkte.map(function (punkt) {
+        return "<li>" + esc(punkt) + "</li>";
+      }).join("") + "</ul>";
+    }
+    return markup + "</div>";
+  }
+
+  function rahmenHtml(kompetenz) {
+    if (!kompetenz.abschnitte || !kompetenz.abschnitte.length) {
+      return '<div class="mt-3">' + String(kompetenz.text || "")
+        .split(/\n\s*\n/)
+        .map(function (absatz) {
+          return '<p class="kompetenz-fliesstext">' + esc(absatz.trim()) + "</p>";
+        })
+        .join("") + "</div>";
+    }
+    var einleitung = kompetenz.text
+      ? kompetenz.text.split(/\n\s*\n/).map(function (absatz) {
+          return '<p class="kompetenz-fliesstext">' + esc(absatz.trim()) + "</p>";
+        }).join("")
+      : "";
+    return '<div class="rahmen">' + einleitung + kompetenz.abschnitte.map(abschnittHtml).join("") + "</div>";
+  }
+
+  function kompetenzListe(fach, stufe) {
+    var liste = kompetenzenInStufe(fach, stufe);
+    if (!liste.length) return "";
+
+    var rows = liste.map(function (kompetenz) {
+      return (
+        '<li><a class="kompetenz" href="#/kompetenz/' + encodeURIComponent(stufe) + "/" + encodeURIComponent(kompetenz.id) + '">' +
+        '<span class="kompetenz-nr" aria-hidden="true">' + kompetenz.position + "</span>" +
+        '<div class="kompetenz-text">' +
+        '<h3 class="kompetenz-titel">' + esc(kompetenz.titel) + "</h3>" +
+        '<p class="kompetenz-fliesstext">' + esc(kompetenzTeaser(kompetenz)) + "</p>" +
+        '<p class="kompetenz-meta">Kompetenznachweis öffnen' + icon("chevron", 20, "chev") + "</p>" +
+        "</div>" +
+        "</a></li>"
+      );
+    }).join("");
+
+    return (
+      '<section class="mt-8">' +
+      '<p class="eyebrow">Ziele \u00b7 ' + esc(stufeTitel(fach, stufe)) + "</p>" +
+      '<h2 class="h2 mt-1">Kompetenzen</h2>' +
+      '<p class="meta mt-1">Die fachlichen Ziele des Lehrplans f\u00fcr diese Klassenstufe. Hinter jeder Kompetenz steckt ein Kompetenznachweis, der sie pr\u00fcft.</p>' +
+      '<ul class="kompetenzen">' + rows + "</ul>" +
+      "</section>"
+    );
+  }
+
+  function goalLabel(count) {
+    return count === 1 ? "1 Lernziel" : count + " Lernziele";
+  }
+  function areaLabel(count) {
+    return count === 1 ? "1 Lernbereich" : count + " Lernbereiche";
+  }
+  function blockLabel(count) {
+    return count === 1 ? "1 Übungsblock" : count + " Übungsblöcke";
+  }
+
+  function findFach(fachId) {
+    return FAECHER.filter(function (fach) {
+      return fach.id === fachId;
+    })[0];
+  }
+
+  function findLernziel(zielId) {
+    for (var f = 0; f < FAECHER.length; f += 1) {
+      var fach = FAECHER[f];
+      for (var b = 0; b < fach.lernbereiche.length; b += 1) {
+        var bereich = fach.lernbereiche[b];
+        for (var z = 0; z < bereich.lernziele.length; z += 1) {
+          if (bereich.lernziele[z].id === zielId) {
+            return { fach: fach, bereich: bereich, lernziel: bereich.lernziele[z], position: z + 1 };
+          }
+        }
+      }
+    }
+    return null;
+  }
+
+  function findBlock(uebungId) {
+    for (var f = 0; f < FAECHER.length; f += 1) {
+      var fach = FAECHER[f];
+      for (var b = 0; b < fach.lernbereiche.length; b += 1) {
+        var bereich = fach.lernbereiche[b];
+        for (var z = 0; z < bereich.lernziele.length; z += 1) {
+          var lernziel = bereich.lernziele[z];
+          var blocks = blocksOf(lernziel);
+          for (var i = 0; i < blocks.length; i += 1) {
+            if (blocks[i].id === uebungId) {
+              return {
+                fach: fach,
+                bereich: bereich,
+                lernziel: lernziel,
+                blocks: blocks,
+                block: blocks[i],
+                position: i + 1
+              };
+            }
+          }
+        }
+      }
+    }
+    return null;
+  }
+
+  /* ---------------------------------------------------------------
+     Symbole
+     --------------------------------------------------------------- */
+  var ICONS = {
+    dot: '<circle cx="12" cy="12" r="7"/>',
+    arrow: '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
+    chevron: '<path d="m9 18 6-6-6-6"/>',
+    code: '<path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>',
+    math: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 12h6"/><path d="M12 9v6"/>',
+    book: '<path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/>',
+    languages: '<path d="M5 8h12"/><path d="M9 4v4"/><path d="M7 8c0 4-2 7-4 8"/><path d="M11 8c1 4 5 8 9 9"/><path d="M13 19h8"/>',
+    atom: '<circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/>',
+    leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/>'
+  };
+
+  function icon(name, size, className) {
+    return (
+      '<svg class="' + (className || "") + '" width="' + size + '" height="' + size +
+      '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" ' +
+      'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[name] || ICONS.dot) + "</svg>"
+    );
+  }
+
+  /* ---------------------------------------------------------------
+     Seiten
+     --------------------------------------------------------------- */
+  function topbar(options) {
+    var back = options.back
+      ? '<a class="back" href="' + options.back.href + '" aria-label="' + esc(options.back.label) + '">' +
+        icon("arrow", 24) + "</a>"
+      : "";
+    return (
+      '<header class="topbar"><div class="topbar-inner ' + options.width + '">' +
+      back +
+      '<h1 class="apptitle" title="' + esc(options.title) + '">' + esc(options.title) + "</h1>" +
+      "</div></header>"
+    );
+  }
+
+  function viewSubjects() {
+    var rows = FAECHER.map(function (fach) {
+      var iconTile =
+        '<span class="icon-tile icon--' + fach.icon + '">' + icon(fach.icon, 22) + "</span>";
+
+      if (!fach.verfuegbar) {
+        return (
+          "<li><div class=\"subject subject--soon\">" + iconTile +
+          '<span class="subject-text">' +
+          '<span class="subject-name">' + esc(fach.titel) + "</span>" +
+          '<span class="subject-meta">' + esc(fach.schulart) + "</span>" +
+          "</span>" +
+          '<span class="badge badge--solid">folgt</span>' +
+          "</div></li>"
+        );
+      }
+
+      var spanne = klassenSpanne(fach);
+      var ziele = countGoals(fach);
+      var meta = fach.lernbereiche.length
+        ? [spanne, bereicheLabel(fach.lernbereiche), ziele ? goalLabel(ziele) : "Lernziele folgen"].filter(Boolean).join(" · ")
+        : [spanne, "Inhalte folgen"].filter(Boolean).join(" · ");
+      return (
+        "<li><a class=\"subject\" href=\"#/fach/" + encodeURIComponent(fach.id) + "\">" +
+        iconTile +
+        '<span class="subject-text">' +
+        '<span class="subject-name">' + esc(fach.titel) + "</span>" +
+        '<span class="subject-meta">' + esc(fach.schulart) + " · " + esc(meta) + "</span>" +
+        "</span>" +
+        icon("chevron", 20, "chev") +
+        "</a></li>"
+      );
+    }).join("");
+
+    return {
+      title: "Fächer",
+      html:
+        topbar({ title: "Fächer", width: "medium" }) +
+        '<main class="main medium">' +
+        '<ul class="subjects">' + rows + "</ul>" +
+        '<p class="hint">Weitere Fächer folgen</p>' +
+        "</main>"
+    };
+  }
+
+  function viewFach(fach, stufe) {
+    var stufen = stufenOf(fach);
+    var gewaehlt = standardStufe(fach);
+    for (var s = 0; s < stufen.length; s += 1) {
+      if (stufe && stufen[s].id === stufe) gewaehlt = stufen[s];
+    }
+    var bereiche = gewaehlt ? bereicheInStufe(fach, gewaehlt.id) : [];
+
+    var vieleTabs = stufen.length > 6;
+    var tabs = stufen.map(function (eintrag) {
+      var aktiv = gewaehlt && eintrag.id === gewaehlt.id;
+      var leer = bereicheInStufe(fach, eintrag.id).length === 0;
+      var kurz = eintrag.titel;
+      if (vieleTabs) {
+        kurz = eintrag.titel.replace(/^Klasse\s+(\d+)\s*(?:\(([A-Za-z]+)\))?$/, function (ganz, nr, gang) {
+          return gang ? nr + " " + gang : nr;
+        });
+      }
+      return (
+        '<a class="klassentab' + (leer ? " klassentab--leer" : "") + '"' +
+        ' href="#/fach/' + encodeURIComponent(fach.id) + "/" + encodeURIComponent(eintrag.id) + '"' +
+        (aktiv ? ' aria-current="page"' : "") +
+        ' aria-label="' + esc(eintrag.titel) + (leer ? ", Inhalte folgen" : "") + '">' +
+        esc(kurz) + "</a>"
+      );
+    }).join("");
+
+    var sections = bereiche.map(function (bereich, index) {
+      var tiles = bereich.lernziele.map(function (ziel, index) {
+        return (
+          '<a class="tile" href="#/ziel/' + encodeURIComponent(ziel.id) + '">' +
+          "<div>" +
+          '<p class="tile-kicker">Lernziel ' + (index + 1) + "</p>" +
+          '<h3 class="tile-title">' + esc(ziel.titel) + "</h3>" +
+          "</div>" +
+          '<div class="tile-footer">' +
+          '<span class="badge">' + esc(ziel.operator) + "</span>" +
+          '<span class="meta">' + blockLabel(blocksOf(ziel).length) + "</span>" +
+          icon("chevron", 20, "chev") +
+          "</div>" +
+          "</a>"
+        );
+      }).join("");
+
+      var vorher = bereiche[index - 1];
+      var trenner = bereich.wahl && !(vorher && vorher.wahl)
+        ? '<h3 class="eyebrow mt-8">Wahlbereiche auf dieser Klassenstufe</h3>'
+        : "";
+
+      var kennzahlen;
+      if (!bereich.lernziele.length) {
+        kennzahlen = bereich.ustd ? bereich.ustd + " Ustd. \u00b7 Lernziele folgen" : "Lernziele folgen";
+      } else {
+        kennzahlen = [
+          bereich.ustd ? bereich.ustd + " Ustd." : null,
+          goalLabel(bereich.lernziele.length),
+          blockLabel(countBlocksInArea(bereich))
+        ].filter(Boolean).join(" \u00b7 ");
+      }
+
+      var inhalt = bereich.lernziele.length
+        ? '<div class="tiles">' + tiles + "</div>"
+        : '<div class="dashed">' +
+          '<p class="dashed-title">Lernziele folgen</p>' +
+          '<p class="meta">Dieser Lernbereich ist noch nicht erfasst.</p>' +
+          "</div>";
+
+      return (
+        trenner +
+        "<section class=\"mt-6\">" +
+        '<p class="eyebrow">' + esc(bereichKicker(bereich)) +
+        (bereich.wahl ? " \u00b7 Wahlcharakter" : "") + "</p>" +
+        '<h2 class="h2 mt-1">' + esc(bereich.titel) + "</h2>" +
+        '<p class="meta mt-1">' + esc(kennzahlen) + "</p>" +
+        inhalt +
+        "</section>"
+      );
+    }).join("");
+
+    var zaehler = bereiche.length
+      ? bereicheLabel(bereiche) + " \u00b7 " + goalLabel(countGoalsInStufe(fach, gewaehlt.id))
+      : "Inhalte folgen";
+
+    var inhalt = bereiche.length
+      ? sections + '<p class="hint">Lerninhalte und interaktive \u00dcbungen werden erg\u00e4nzt.</p>'
+      : '<div class="dashed">' +
+        '<p class="dashed-title">' +
+        (gewaehlt ? esc(gewaehlt.titel) + " ist noch nicht erfasst" : "Noch keine Klassenstufen hinterlegt") +
+        "</p>" +
+        '<p class="meta">Die Lernbereiche und Lernziele dieses Abschnitts folgen.</p>' +
+        "</div>";
+
+    return {
+      title: fach.titel + (gewaehlt ? " \u00b7 " + gewaehlt.titel : ""),
+      html:
+        topbar({ title: fach.titel, width: "wide", back: { href: "#/", label: "Zur\u00fcck" } }) +
+        '<main class="main wide">' +
+        '<p class="meta">' + esc(fach.schulart) + " \u00b7 " + esc(zaehler) + "</p>" +
+        '<nav class="klassentabs" style="--tabcount:' + Math.min(stufen.length, 9) + '" aria-label="Klassenstufe w\u00e4hlen">' + tabs + "</nav>" +
+        kompetenzListe(fach, gewaehlt ? gewaehlt.id : null) +
+        inhalt +
+        "</main>"
+    };
+  }
+
+  function viewLernziel(fund) {
+    var bereich = fund.bereich;
+    var lernziel = fund.lernziel;
+    var blocks = blocksOf(lernziel);
+
+    function kindLabel(kind) {
+      if (kind === "ziel") return "Lernziel";
+      if (kind === "unterziel") return "Unterziel";
+      if (kind === "unterunterziel") return "Unter-Unterziel";
+      return "Test";
+    }
+
+    var rows = blocks.map(function (block, index) {
+      var isTest = block.kind === "test";
+      var titel = block.titel || (isTest ? "Test zum Lernziel" : "Lernziel im Überblick");
+      var indent = !isTest && block.level === 1 ? " indent-1" : !isTest && block.level === 2 ? " indent-2" : "";
+      var subline = isTest
+        ? '<span class="block-kind">Prüft das Lernziel interaktiv</span>'
+        : block.level > 0
+          ? '<span class="block-kind">' + kindLabel(block.kind) + "</span>"
+          : "";
+
+      return (
+        "<li" + (indent ? ' class="' + indent.trim() + '"' : "") + ">" +
+        '<a class="block' + (isTest ? " block--test" : "") + '" href="#/uebung/' +
+        encodeURIComponent(block.id) + '">' +
+        '<span class="num">' + (index + 1) + "</span>" +
+        '<span class="block-text">' +
+        '<span class="block-title">' + esc(titel) + "</span>" +
+        subline +
+        "</span>" +
+        icon("chevron", 20, "chev") +
+        "</a></li>"
+      );
+    }).join("");
+
+    var title = "Lernziel " + fund.position + " von " + bereich.lernziele.length;
+
+    return {
+      title: title,
+      html:
+        topbar({
+          title: title,
+          width: "narrow",
+          back: {
+            href: "#/fach/" + encodeURIComponent(fund.fach.id) + "/" + encodeURIComponent(fund.bereich.stufe),
+            label: "Zurück"
+          }
+        }) +
+        '<main class="main narrow">' +
+        '<p class="eyebrow">' + esc(bereichKicker(bereich)) + " · " +
+        esc(stufeTitel(fund.fach, bereich.stufe)) + "</p>" +
+        '<h2 class="h2 mt-1">' + esc(lernziel.titel) + "</h2>" +
+        '<div class="tile-footer mt-3">' +
+        '<span class="badge">' + esc(lernziel.operator) + "</span>" +
+        '<span class="meta">' + blockLabel(blocks.length) + "</span>" +
+        "</div>" +
+        '<h3 class="eyebrow mt-6">Übungsblöcke</h3>' +
+        '<ol class="blocks">' + rows + "</ol>" +
+        "</main>"
+    };
+  }
+
+  function viewUebung(fund) {
+    var block = fund.block;
+    var isTest = block.kind === "test";
+    var titel = block.titel || (isTest ? "Test zum Lernziel" : "Lernziel im Überblick");
+    var kind = isTest
+      ? "Test"
+      : block.kind === "ziel"
+        ? "Lernziel"
+        : block.kind === "unterziel"
+          ? "Unterziel"
+          : "Unter-Unterziel";
+    var sections = isTest ? ["Interaktiver Test"] : ["Erarbeitung", "Interaktive Übungen"];
+
+    var boxes = sections.map(function (section) {
+      return (
+        '<div class="dashed">' +
+        '<p class="dashed-title">' + esc(section) + "</p>" +
+        '<p class="meta">Inhalte folgen</p>' +
+        "</div>"
+      );
+    }).join("");
+
+    var title = "Übungsblock " + fund.position + " von " + fund.blocks.length;
+
+    return {
+      title: title,
+      html:
+        topbar({
+          title: title,
+          width: "narrow",
+          back: { href: "#/ziel/" + encodeURIComponent(fund.lernziel.id), label: "Zurück" }
+        }) +
+        '<main class="main narrow">' +
+        '<p class="eyebrow">Teil des Lernziels</p>' +
+        '<p class="meta mt-1">' + esc(fund.lernziel.titel) + "</p>" +
+        '<h2 class="h2 mt-4">' + esc(titel) + "</h2>" +
+        '<div class="mt-3"><span class="badge">' + esc(kind) + "</span></div>" +
+        '<h3 class="eyebrow mt-8">Geplanter Aufbau</h3>' +
+        '<p class="meta mt-1">' +
+        (isTest
+          ? "Der interaktive Test zu diesem Lernziel entsteht gerade."
+          : "Die Erarbeitung und die interaktiven Übungen zu diesem Baustein entstehen gerade.") +
+        "</p>" +
+        '<div class="sections">' + boxes + "</div>" +
+        "</main>"
+    };
+  }
+
+  function viewKompetenz(fund) {
+    var kompetenz = fund.kompetenz;
+    var nachweis = kompetenz.nachweis;
+    var module = [
+      { titel: "Aufgabe", inhalt: nachweis && nachweis.aufgabe },
+      { titel: "Bearbeitung", inhalt: nachweis && nachweis.bearbeitung },
+      { titel: "Rückmeldung", inhalt: nachweis && nachweis.rueckmeldung }
+    ];
+    var boxes = module.map(function (teil) {
+      return (
+        '<div class="dashed">' +
+        '<p class="dashed-title">' + esc(teil.titel) + "</p>" +
+        '<p class="meta">' + (teil.inhalt ? esc(teil.inhalt) : "Inhalte folgen") + "</p>" +
+        "</div>"
+      );
+    }).join("");
+
+    return {
+      title: "Kompetenz " + fund.position + " von " + fund.anzahl,
+      html:
+        topbar({
+          title: "Kompetenz",
+          width: "narrow",
+          back: {
+            href: "#/fach/" + encodeURIComponent(fund.fach.id) + "/" + encodeURIComponent(fund.stufe),
+            label: "Zurück"
+          }
+        }) +
+        '<main class="main narrow">' +
+        '<p class="eyebrow">' + esc(stufeTitel(fund.fach, fund.stufe)) + " · Kompetenz " + fund.position + " von " + fund.anzahl + "</p>" +
+        '<h2 class="h2 mt-1">' + esc(kompetenz.titel) + "</h2>" +
+        rahmenHtml(kompetenz) +
+        '<h3 class="eyebrow mt-8">Kompetenznachweis</h3>' +
+        '<p class="meta mt-1">Der Kompetenznachweis prüft, ob die Kompetenz erreicht ist.</p>' +
+        '<div class="sections mt-3">' + boxes + "</div>" +
+        "</main>"
+    };
+  }
+
+  function viewNotFound() {
+    return {
+      title: "Nicht gefunden",
+      html:
+        topbar({ title: "Nicht gefunden", width: "narrow", back: { href: "#/", label: "Zurück" } }) +
+        '<main class="main narrow">' +
+        '<p class="meta">Diesen Eintrag gibt es nicht.</p>' +
+        '<p class="mt-4"><a class="badge" href="#/">Zu den Fächern</a></p>' +
+        "</main>"
+    };
+  }
+
+  /* ---------------------------------------------------------------
+     Navigation
+     --------------------------------------------------------------- */
+  function render() {
+    var pfad = window.location.hash.replace(/^#/, "") || "/";
+    var teile = pfad.split("/").filter(Boolean).map(function (teil) {
+      try {
+        return decodeURIComponent(teil);
+      } catch (fehler) {
+        return teil;
+      }
+    });
+
+    var view = viewNotFound();
+
+    if (teile.length === 0) {
+      view = viewSubjects();
+    } else if (teile[0] === "fach" && teile[1]) {
+      var fach = findFach(teile[1]);
+      view = fach && fach.verfuegbar ? viewFach(fach, teile[2] || null) : viewNotFound();
+    } else if (teile[0] === "ziel" && teile[1]) {
+      var fund = findLernziel(teile[1]);
+      view = fund ? viewLernziel(fund) : viewNotFound();
+    } else if (teile[0] === "kompetenz" && teile[1] && teile[2]) {
+      var kompFund = findKompetenz(teile[1], teile[2]);
+      view = kompFund ? viewKompetenz(kompFund) : viewNotFound();
+    } else if (teile[0] === "uebung" && teile[1]) {
+      var blockFund = findBlock(teile[1]);
+      view = blockFund ? viewUebung(blockFund) : viewNotFound();
+    }
+
+    document.getElementById("app").innerHTML = view.html;
+    document.title = view.title + " · Lernpfad Informatik";
+    window.scrollTo(0, 0);
+  }
+
+  window.addEventListener("hashchange", render);
+  if (!window.location.hash) window.location.replace("#/");
+  render();
+})();
+</script>
+</body>
+</html>
