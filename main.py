@@ -1,10 +1,10 @@
-import base64
 from pathlib import Path
 
 from mistralai import agents
 
 ROOT = Path(__file__).resolve().parent
 REPOSITORY = "CurriSue/curri"
+SANDBOX_SETUP_SCRIPT = "rm -rf /workspace/repo && git clone --depth 1 --branch main https://github.com/CurriSue/curri.git /workspace/repo"
 
 GITHUB_READ_TOOLS = (
     "connector_github_app.get_*",
@@ -25,37 +25,20 @@ TECHNICAL_INSTRUCTIONS = """
 
 ## Technische Arbeitsumgebung
 
-- Repository: `CurriSue/curri`. Die Projektdateien liegen im Repository-Root.
-- Rufe das Skill-Werkzeug mit dem Skill-Namen `lehrplan-einpflegen` auf. Der Rückgabewert nennt den Skill-Pfad. Kopiere den Ordner `pipeline` aus diesem Skill-Verzeichnis nach `/workspace/pipeline`.
-- Lies die Quell-Markdown mit dem GitHub-Connector aus `sources/<datei>` im Repository und speichere sie als `/workspace/sources/<datei>`.
-- Arbeite ausschließlich in `/workspace/pipeline`. Ein Durchgang betrifft genau eine Klassenstufe und höchstens ein Fach.
-- Schreibe das Ergebnis nach `/workspace/pipeline/dist/`.
+- Repository: `CurriSue/curri`. Es wird beim Start der Session nach `/workspace/repo` geklont.
+- Arbeite in `/workspace/repo/pipeline`. Die Quell-Markdown liegt unter `/workspace/repo/sources/<datei>`.
+- Lies nur den für die aktuelle Klassenstufe relevanten Quellabschnitt und höchstens eine Referenz-JSON. Lies nicht alle Fach-JSONs, `shell.html` oder weitere Repository-Dateien.
+- Nutze Skripte für Extraktion, IDs und Prüfungen, statt Texte manuell zu kopieren.
+- Ein Durchgang betrifft genau eine Klassenstufe und höchstens ein Fach.
+- Schreibe das Ergebnis nach `/workspace/repo/pipeline/dist/`.
 - Übermittle über GitHub ausschließlich die tatsächlich geänderten Dateien unter `pipeline/`. Erlaube `pipeline/faecher.json` nur bei einer Registeränderung. Verändere `build.py` und `template/shell.html` nicht, sofern keine Strukturänderung ausdrücklich verlangt wird.
 - Erstelle nach erfolgreichen Prüfungen einen Task-Branch und einen Pull Request. Kein direkter Push auf `main`, kein Merge.
 - Bei Fehlern, fehlender Quelle oder unvollständigen Angaben keine GitHub-Schreibaktionen ausführen und die Ursache melden.
 """
 
 
-def _skill_file(path: Path, relative_path: str) -> agents.LocalSkillFile:
-    return agents.LocalSkillFile(
-        path=relative_path,
-        content_base64=base64.b64encode(path.read_bytes()).decode("ascii"),
-    )
-
-
 def build_skill_bundle() -> agents.LocalSkillBundle:
-    files = [
-        _skill_file(ROOT / "skills/lehrplan-einpflegen/SKILL.md", "SKILL.md"),
-        _skill_file(ROOT / "ANWEISUNGEN.md", "ANWEISUNGEN.md"),
-    ]
-    pipeline = ROOT / "pipeline"
-    files.extend(
-        _skill_file(path, f"pipeline/{path.relative_to(pipeline).as_posix()}")
-        for path in sorted(pipeline.rglob("*"))
-        if path.is_file()
-        and path.relative_to(pipeline).parts[0] not in {"dist", "__pycache__"}
-    )
-    return agents.LocalSkillBundle(files=files)
+    return agents.LocalSkillBundle.from_directory(ROOT / "skills/lehrplan-einpflegen")
 
 
 INSTRUCTIONS = (ROOT / "ANWEISUNGEN.md").read_text(encoding="utf-8") + TECHNICAL_INSTRUCTIONS
@@ -64,7 +47,11 @@ agent = agents.Agent(
     model="mistral-large-latest",
     name="lernpfad-agent",
     instructions=INSTRUCTIONS,
-    environment=agents.MistralSandbox(default_exec_timeout_seconds=300),
+    environment=agents.MistralSandbox(
+        default_exec_timeout_seconds=300,
+        network=agents.Network.all(),
+        setup_script=SANDBOX_SETUP_SCRIPT,
+    ),
     skills=[build_skill_bundle()],
     connectors=[agents.connector("github_app")],
     permission_policy=agents.PermissionPolicy(
