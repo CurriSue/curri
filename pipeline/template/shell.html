@@ -357,10 +357,64 @@
     border-radius: 8px;
   }
   .dashed-title { font-size: 17px; font-weight: 600; }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--foreground);
+    font: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .button:hover { background: var(--accent); }
+  .button--primary { background: var(--foreground); color: var(--background); }
+  .button--primary:hover { background: var(--muted-foreground); }
+  .material-panel { padding-top: 20px; border-top: 1px solid var(--border-soft); }
+  .material-actions, .material-io { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .material-list { display: flex; flex-direction: column; gap: 8px; }
+  .material-list li { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border: 1px solid var(--border-soft); border-radius: 8px; }
+  .material-list a { flex: 1; font-weight: 600; overflow-wrap: anywhere; }
+  .material-list span { color: var(--muted-foreground); font-size: 14px; white-space: nowrap; }
+  .material-delete { min-height: 36px; padding: 4px 10px; }
+  .dialog { width: min(92vw, 560px); padding: 20px; border: 1px solid var(--border); border-radius: 8px; color: var(--foreground); }
+  .dialog::backdrop { background: rgb(0 0 0 / 35%); }
+  .dialog h2 { margin-bottom: 16px; }
+  .dialog label { display: block; margin-top: 12px; font-size: 15px; font-weight: 600; }
+  .dialog input, .dialog select { display: block; width: 100%; margin-top: 4px; padding: 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: var(--foreground); font: inherit; }
+  .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
 </style>
 </head>
 <body>
 <div id="app"></div>
+<dialog id="material-dialog" class="dialog">
+  <form id="material-form">
+    <h2>Material hinzufügen</h2>
+    <input type="hidden" id="material-block-id">
+    <label for="material-title">Titel</label>
+    <input id="material-title" required>
+    <label for="material-type">Typ</label>
+    <select id="material-type">
+      <option value="link">Link</option>
+      <option value="pdf">PDF</option>
+      <option value="audio">Audio</option>
+      <option value="video">Video</option>
+    </select>
+    <label for="material-url">URL oder Pfad in der Schulinfrastruktur</label>
+    <input id="material-url" required placeholder="https://… oder material/datei.pdf">
+    <p class="meta mt-3">Dateien können mit `pipeline/nextcloud.py` in Nextcloud hochgeladen und anschließend verlinkt werden.</p>
+    <div class="dialog-actions">
+      <button type="button" class="button" data-material-action="cancel">Abbrechen</button>
+      <button type="submit" class="button button--primary">Hinzufügen</button>
+    </div>
+  </form>
+</dialog>
 
 <script>
 (function () {
@@ -373,6 +427,29 @@
      Aktuell befüllt: Klasse 7, Lernbereich 2 "Repräsentation von Daten".
      --------------------------------------------------------------- */
   var FAECHER = /*__FAECHER__*/[];
+  var SCHULMATERIALIEN = window.SCHULMATERIALIEN || [];
+  var MATERIAL_STORAGE_KEY = "curri.schulmaterialien.v1";
+  var ORIGINAL_HTML = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
+
+  function loadMaterialien() {
+    if (window.SCHULVERSION) return SCHULMATERIALIEN.slice();
+    try {
+      var stored = window.localStorage.getItem(MATERIAL_STORAGE_KEY);
+      if (stored) {
+        var parsed = JSON.parse(stored);
+        if (Array.isArray(parsed)) return parsed;
+      }
+    } catch (fehler) {}
+    return SCHULMATERIALIEN.slice();
+  }
+
+  var materialien = loadMaterialien();
+
+  function saveMaterialien() {
+    try {
+      window.localStorage.setItem(MATERIAL_STORAGE_KEY, JSON.stringify(materialien));
+    } catch (fehler) {}
+  }
 
   /* ---------------------------------------------------------------
      Hilfsfunktionen
@@ -384,19 +461,38 @@
   }
 
   function blocksOf(lernziel) {
-    var blocks = [{ id: lernziel.id + "~ueberblick", kind: "ziel", titel: null, level: 0 }];
+    var blocks = [{
+      id: lernziel.id + "~ueberblick",
+      kind: "ziel",
+      titel: null,
+      level: 0,
+      materialSuche: lernziel.material_suche
+    }];
     lernziel.unterziele.forEach(function (unterziel) {
-      blocks.push({ id: unterziel.id, kind: "unterziel", titel: unterziel.titel, level: 1 });
+      blocks.push({
+        id: unterziel.id,
+        kind: "unterziel",
+        titel: unterziel.titel,
+        level: 1,
+        materialSuche: unterziel.material_suche
+      });
       (unterziel.unterunterziele || []).forEach(function (unterunterziel) {
         blocks.push({
           id: unterunterziel.id,
           kind: "unterunterziel",
           titel: unterunterziel.titel,
-          level: 2
+          level: 2,
+          materialSuche: unterunterziel.material_suche
         });
       });
     });
-    blocks.push({ id: lernziel.id + "~test", kind: "test", titel: null, level: 0 });
+    blocks.push({
+      id: lernziel.id + "~test",
+      kind: "test",
+      titel: null,
+      level: 0,
+      materialSuche: lernziel.material_suche
+    });
     return blocks;
   }
 
@@ -752,7 +848,7 @@
     var sections = bereiche.map(function (bereich, index) {
       var tiles = bereich.lernziele.map(function (ziel, index) {
         return (
-          '<a class="tile" href="#/ziel/' + encodeURIComponent(ziel.id) + '">' +
+          '<a class="tile" href="#/uebung/' + encodeURIComponent(ziel.id + "~ueberblick") + '">' +
           "<div>" +
           '<p class="tile-kicker">Lernziel ' + (index + 1) + "</p>" +
           '<h3 class="tile-title">' + esc(ziel.titel) + "</h3>" +
@@ -890,6 +986,232 @@
     };
   }
 
+  function materialTypLabel(typ) {
+    return { link: "Link", pdf: "PDF", audio: "Audio", video: "Video" }[typ] || "Material";
+  }
+
+  function materialQuery(fund) {
+    var explicit = fund.block.materialSuche || fund.lernziel.material_suche;
+    if (typeof explicit === "string" && explicit.trim()) return explicit.trim();
+    if (explicit && typeof explicit.mundo === "string" && explicit.mundo.trim()) return explicit.mundo.trim();
+
+    var titel = fund.block.titel || fund.lernziel.titel;
+    var operator = fund.lernziel.operator || "";
+    if (operator && titel.indexOf(operator) === 0) titel = titel.slice(operator.length).trim();
+    var als = titel.match(/\bals\s+(.+)$/i);
+    var schlagwort = als ? als[1] : titel;
+    schlagwort = schlagwort.replace(/^(in|zu|von|des|der|die|das|den|dem|ein|eine|einer|einem|einen)\s+/i, "");
+    schlagwort = schlagwort.replace(/[^a-zA-ZäöüÄÖÜß0-9]+/g, " ").trim();
+    if (!schlagwort) schlagwort = titel;
+    return (fund.fach.titel + ", " + schlagwort).slice(0, 180);
+  }
+
+  function materialContext(fund) {
+    var teile = [
+      fund.fach.titel,
+      stufeTitel(fund.fach, fund.bereich.stufe),
+      bereichKicker(fund.bereich) + ": " + fund.bereich.titel,
+      fund.lernziel.titel
+    ];
+    if (fund.block.titel && fund.block.titel !== fund.lernziel.titel) teile.push(fund.block.titel);
+    return teile.filter(Boolean).join("\n");
+  }
+
+  function materialUrlIsSafe(url) {
+    if (/^https?:\/\//i.test(url)) return true;
+    return /^(?:\.\/|\.\.\/|material\/|files\/|\/(?!\/))/.test(url);
+  }
+
+  function materialEntries(blockId) {
+    return materialien.filter(function (eintrag) {
+      return eintrag && eintrag.blockId === blockId;
+    });
+  }
+
+  function materialList(blockId) {
+    var eintraege = materialEntries(blockId);
+    if (!eintraege.length) return '<p class="meta mt-3">Noch keine eigenen Materialien.</p>';
+    return '<ul class="material-list mt-3">' + eintraege.map(function (eintrag) {
+      var url = materialUrlIsSafe(eintrag.url) ? eintrag.url : "#";
+      return '<li>' +
+        '<a href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' + esc(eintrag.titel) + '</a>' +
+        '<span>' + esc(materialTypLabel(eintrag.typ)) + '</span>' +
+        '<button type="button" class="button material-delete" data-material-action="delete" data-material-id="' + esc(eintrag.id) + '" aria-label="Material löschen">Löschen</button>' +
+        '</li>';
+    }).join("") + '</ul>';
+  }
+
+  function materialPanel(fund) {
+    var query = materialQuery(fund);
+    var mundo = "https://mundo.schule/search?search=" + encodeURIComponent(query);
+    var blockId = esc(fund.block.id);
+    return '<section class="material-panel mt-8" aria-label="Material zu diesem Baustein">' +
+      '<h3 class="eyebrow">Material</h3>' +
+      '<div class="material-actions">' +
+      '<a class="button" href="' + esc(mundo) + '" target="_blank" rel="noopener noreferrer">MUNDO suchen</a>' +
+      '<button type="button" class="button" data-material-action="mesax" data-block-id="' + blockId + '">MeSax Kontext</button>' +
+      '<button type="button" class="button button--primary" data-material-action="add" data-block-id="' + blockId + '">Material hinzufügen</button>' +
+      '</div>' +
+      '<p class="meta mt-2">MUNDO-Suche: ' + esc(query) + '</p>' +
+      materialList(fund.block.id) +
+      '<div class="material-io">' +
+      '<button type="button" class="button" data-material-action="export">Schulversion exportieren</button>' +
+      '<label class="button">Materialien importieren<input type="file" accept="application/json" data-material-action="import" hidden></label>' +
+      '</div>' +
+      '<p class="meta mt-2" data-material-status></p>' +
+      '</section>';
+  }
+
+  function showMaterialStatus(text) {
+    var status = document.querySelector("[data-material-status]");
+    if (status) status.textContent = text;
+  }
+
+  function openMaterialDialog(blockId) {
+    var fund = findBlock(blockId);
+    if (!fund) return;
+    document.getElementById("material-block-id").value = blockId;
+    document.getElementById("material-title").value = fund.block.titel || fund.lernziel.titel;
+    document.getElementById("material-url").value = "";
+    var dialog = document.getElementById("material-dialog");
+    if (dialog.showModal) dialog.showModal();
+    else dialog.setAttribute("open", "");
+  }
+
+  function closeMaterialDialog() {
+    var dialog = document.getElementById("material-dialog");
+    if (dialog.close) dialog.close();
+    else dialog.removeAttribute("open");
+  }
+
+  function fallbackCopy(text) {
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    var copied = false;
+    try {
+      copied = document.execCommand("copy");
+    } catch (fehler) {}
+    document.body.removeChild(area);
+    if (!copied) window.prompt("Kontext für die MeSax-Suche kopieren:", text);
+    return Promise.resolve();
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      return navigator.clipboard.writeText(text).catch(function () { return fallbackCopy(text); });
+    }
+    return fallbackCopy(text);
+  }
+
+  function openMesax(blockId) {
+    var fund = findBlock(blockId);
+    if (!fund) return;
+    copyText(materialContext(fund));
+    window.open("https://mediathek.mesax.de/", "_blank", "noopener,noreferrer");
+    showMaterialStatus("Der Lehrkontext wurde zum Einfügen in die MeSax-Suche kopiert.");
+  }
+
+  function downloadFile(content, filename, type) {
+    var blob = new Blob([content], { type: type });
+    var url = URL.createObjectURL(blob);
+    var link = document.createElement("a");
+    link.href = url;
+    link.download = filename;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    window.setTimeout(function () { URL.revokeObjectURL(url); }, 0);
+  }
+
+  function exportSchoolVersion() {
+    var json = JSON.stringify(materialien).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026");
+    var injection = "<script>window.SCHULVERSION = true; window.SCHULMATERIALIEN = " + json + ";<\/script>";
+    var marker = '<div id="app"></div>';
+    if (ORIGINAL_HTML.indexOf(marker) === -1) {
+      window.alert("Die Schulversion konnte nicht exportiert werden.");
+      return;
+    }
+    var html = ORIGINAL_HTML.replace(marker, marker + injection);
+    downloadFile(html, "lernpfad-schulversion.html", "text/html;charset=utf-8");
+  }
+
+  function validImportedMaterialien(value) {
+    if (!Array.isArray(value)) return false;
+    return value.every(function (eintrag) {
+      return eintrag && typeof eintrag.id === "string" && typeof eintrag.blockId === "string" &&
+        typeof eintrag.titel === "string" && typeof eintrag.url === "string" &&
+        ["link", "pdf", "audio", "video"].indexOf(eintrag.typ) !== -1 && materialUrlIsSafe(eintrag.url);
+    });
+  }
+
+  function importMaterialien(datei) {
+    var reader = new FileReader();
+    reader.onload = function () {
+      try {
+        var imported = JSON.parse(reader.result);
+        if (!validImportedMaterialien(imported)) throw new Error("Ungültiges Materialformat");
+        materialien = imported;
+        saveMaterialien();
+        render();
+      } catch (fehler) {
+        window.alert("Die Materialdatei konnte nicht importiert werden.");
+      }
+    };
+    reader.onerror = function () { window.alert("Die Materialdatei konnte nicht gelesen werden."); };
+    reader.readAsText(datei);
+  }
+
+  function handleMaterialClick(event) {
+    var trigger = event.target.closest ? event.target.closest("[data-material-action]") : null;
+    if (!trigger) return;
+    var action = trigger.getAttribute("data-material-action");
+    if (action === "add") openMaterialDialog(trigger.getAttribute("data-block-id"));
+    if (action === "mesax") openMesax(trigger.getAttribute("data-block-id"));
+    if (action === "cancel") closeMaterialDialog();
+    if (action === "export") exportSchoolVersion();
+    if (action === "delete") {
+      var id = trigger.getAttribute("data-material-id");
+      materialien = materialien.filter(function (eintrag) { return eintrag.id !== id; });
+      saveMaterialien();
+      render();
+    }
+  }
+
+  function handleMaterialSubmit(event) {
+    event.preventDefault();
+    var blockId = document.getElementById("material-block-id").value;
+    var titel = document.getElementById("material-title").value.trim();
+    var typ = document.getElementById("material-type").value;
+    var url = document.getElementById("material-url").value.trim();
+    if (!blockId || !titel || !materialUrlIsSafe(url)) {
+      window.alert("Bitte Titel und eine gültige URL oder einen Schulpfad angeben.");
+      return;
+    }
+    materialien.push({
+      id: "material-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 8),
+      blockId: blockId,
+      typ: typ,
+      titel: titel,
+      url: url,
+      quelle: "schule"
+    });
+    saveMaterialien();
+    closeMaterialDialog();
+    render();
+  }
+
+  function handleMaterialChange(event) {
+    if (event.target.matches && event.target.matches('[data-material-action="import"]') && event.target.files.length) {
+      importMaterialien(event.target.files[0]);
+      event.target.value = "";
+    }
+  }
+
   function viewUebung(fund) {
     var block = fund.block;
     var isTest = block.kind === "test";
@@ -934,6 +1256,7 @@
           : "Die Erarbeitung und die interaktiven Übungen zu diesem Baustein entstehen gerade.") +
         "</p>" +
         '<div class="sections">' + boxes + "</div>" +
+        materialPanel(fund) +
         "</main>"
     };
   }
@@ -1025,6 +1348,9 @@
     window.scrollTo(0, 0);
   }
 
+  document.addEventListener("click", handleMaterialClick);
+  document.getElementById("material-form").addEventListener("submit", handleMaterialSubmit);
+  document.addEventListener("change", handleMaterialChange);
   window.addEventListener("hashchange", render);
   if (!window.location.hash) window.location.replace("#/");
   render();
