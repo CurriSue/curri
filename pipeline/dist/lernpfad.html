@@ -686,6 +686,105 @@
     return null;
   }
 
+  /* Kompetenz-Threads über Klassenstufen:
+     Thread-Schlüssel = ID ohne die Stufenangabe nach dem ersten Segment
+     ("de-hs-7-leseverstehen" und "de-5-leseverstehen" → "de-leseverstehen";
+     "physik-6-x" und "physik-hs-7-x" → "physik-x"). Fächer wie Informatik und
+     Englisch verwenden dieselbe ID in allen Stufen, dann ist die ID der Schlüssel.
+     Bildungsgänge: "hs-"/"rs-"-Präfixe bilden getrennte Tracks, Stufen ohne Präfix
+     sind gemeinsam und verbinden beide Tracks. */
+  function kompetenzTrack(stufeId) {
+    if (/^hs-/.test(stufeId)) return "hs";
+    if (/^rs-/.test(stufeId)) return "rs";
+    return "gemeinsam";
+  }
+
+  function kompetenzThreadKey(fach, kompetenz) {
+    var idTeile = kompetenz.id.split("-");
+    var stufenTeile = kompetenz.stufe.split("-");
+    if (idTeile.length > stufenTeile.length + 1 &&
+        idTeile.slice(1, 1 + stufenTeile.length).join("-") === kompetenz.stufe) {
+      return idTeile.slice(0, 1).concat(idTeile.slice(1 + stufenTeile.length)).join("-");
+    }
+    return kompetenz.id;
+  }
+
+  function kompetenzMitThread(fach, stufeId, threadKey) {
+    var liste = (fach.kompetenzen || []).filter(function (k) { return k.stufe === stufeId; });
+    for (var i = 0; i < liste.length; i += 1) {
+      if (kompetenzThreadKey(fach, liste[i]) === threadKey) return liste[i];
+    }
+    // Fallback für unterschiedlich gekürzte Slugs derselben Kompetenz
+    // (z. B. "...-und" vs. "...-und-astronomis"): nur bei genau einem Kandidaten.
+    var kandidaten = liste.filter(function (k) {
+      var anderer = kompetenzThreadKey(fach, k);
+      var kuerzer = anderer.length < threadKey.length ? anderer : threadKey;
+      var laenger = anderer.length < threadKey.length ? threadKey : anderer;
+      return kuerzer.length >= 25 && laenger.indexOf(kuerzer) === 0;
+    });
+    return kandidaten.length === 1 ? kandidaten[0] : null;
+  }
+
+  function kompetenzNachbarn(fach, kompetenz) {
+    var stufen = stufenOf(fach).map(function (s) { return s.id; });
+    var index = stufen.indexOf(kompetenz.stufe);
+    var leer = { zurueck: [], danach: [] };
+    if (index < 0) return leer;
+
+    var threadKey = kompetenzThreadKey(fach, kompetenz);
+    var track = kompetenzTrack(kompetenz.stufe);
+    function kompatibel(stufeId) {
+      var t = kompetenzTrack(stufeId);
+      return t === track || t === "gemeinsam" || track === "gemeinsam";
+    }
+    function eintrag(stufeId) {
+      var gefunden = kompetenzMitThread(fach, stufeId, threadKey);
+      return gefunden ? { stufe: stufeId, kompetenz: gefunden } : null;
+    }
+
+    var zurueck = [];
+    for (var i = index - 1; i >= 0; i -= 1) {
+      if (kompatibel(stufen[i])) {
+        var vorher = eintrag(stufen[i]);
+        if (vorher) zurueck.push(vorher);
+        break;
+      }
+    }
+
+    var danach = [];
+    if (track === "gemeinsam") {
+      var naechsteGemeinsam = null;
+      for (var g = index + 1; g < stufen.length; g += 1) {
+        if (kompetenzTrack(stufen[g]) === "gemeinsam") { naechsteGemeinsam = stufen[g]; break; }
+      }
+      if (naechsteGemeinsam) {
+        var gemeinsamEintrag = eintrag(naechsteGemeinsam);
+        if (gemeinsamEintrag) danach.push(gemeinsamEintrag);
+      } else {
+        // Letzte gemeinsame Stufe: beide Bildungsgänge als nächste Schritte.
+        var tracksGesehen = {};
+        for (var j = index + 1; j < stufen.length; j += 1) {
+          if (!kompatibel(stufen[j])) continue;
+          var t = kompetenzTrack(stufen[j]);
+          if (tracksGesehen[t]) continue;
+          tracksGesehen[t] = true;
+          var nachher = eintrag(stufen[j]);
+          if (nachher) danach.push(nachher);
+        }
+      }
+    } else {
+      for (var k = index + 1; k < stufen.length; k += 1) {
+        if (kompetenzTrack(stufen[k]) === track) {
+          var naechster = eintrag(stufen[k]);
+          if (naechster) danach.push(naechster);
+          break;
+        }
+      }
+    }
+
+    return { zurueck: zurueck, danach: danach };
+  }
+
   function kompetenzTeaser(kompetenz) {
     if (kompetenz.abschnitte && kompetenz.abschnitte.length) {
       return kompetenz.abschnitte
@@ -863,6 +962,36 @@
       : "";
     return '<nav class="progression mt-6" aria-label="Verknüpfte Lernziele anderer Klassenstufen">' +
       zurueckHtml + vorHtml + "</nav>";
+  }
+
+  /* "Zuvor"/"Danach" für Kompetenzen: gleicher Thread in der vorherigen bzw.
+     nächsten Klassenstufe (gleichen Bildungsgangs). Wird auch auf Seiten mit
+     noch leeren Kompetenznachweisen angezeigt. */
+  function kompetenzNav(fach, kompetenz) {
+    var nachbarn = kompetenzNachbarn(fach, kompetenz);
+    function verweis(eintrag, rechts) {
+      return (
+        '<a class="progression-link" href="#/kompetenz/' + encodeURIComponent(eintrag.stufe) + "/" + encodeURIComponent(eintrag.kompetenz.id) + '">' +
+        (rechts ? "" : icon("arrow", 20)) +
+        '<span class="progression-text">' +
+        '<span class="progression-title">' + esc(eintrag.kompetenz.titel) + "</span>" +
+        '<span class="progression-meta">' + esc(stufeTitel(fach, eintrag.stufe)) + "</span>" +
+        "</span>" +
+        (rechts ? icon("arrow-right", 20) : "") +
+        "</a>"
+      );
+    }
+    if (!nachbarn.zurueck.length && !nachbarn.danach.length) return "";
+    var zurueckHtml = nachbarn.zurueck.length
+      ? '<div class="progression-group"><p class="eyebrow">Zuvor</p>' +
+        nachbarn.zurueck.map(function (e) { return verweis(e, false); }).join("") + "</div>"
+      : "";
+    var danachHtml = nachbarn.danach.length
+      ? '<div class="progression-group"><p class="eyebrow">Danach</p>' +
+        nachbarn.danach.map(function (e) { return verweis(e, true); }).join("") + "</div>"
+      : "";
+    return '<nav class="progression mt-6" aria-label="Diese Kompetenz in anderen Klassenstufen">' +
+      zurueckHtml + danachHtml + "</nav>";
   }
 
   /* ---------------------------------------------------------------
@@ -1447,6 +1576,7 @@
         '<p class="eyebrow">' + esc(stufeTitel(fund.fach, fund.stufe)) + " · Kompetenz " + fund.position + " von " + fund.anzahl + "</p>" +
         '<h2 class="h2 mt-1">' + esc(kompetenz.titel) + "</h2>" +
         rahmenHtml(kompetenz) +
+        kompetenzNav(fund.fach, kompetenz) +
         '<h3 class="eyebrow mt-8">Kompetenznachweis</h3>' +
         '<p class="meta mt-1">Der Kompetenznachweis prüft, ob die Kompetenz erreicht ist.</p>' +
         '<div class="sections mt-3">' + boxes + "</div>" +
