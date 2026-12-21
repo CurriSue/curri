@@ -24,6 +24,43 @@ uv run pytest
 uv run agents info
 ```
 
+## Schulmaterial und Nextcloud
+
+Die Erarbeitung-/Übungsseite enthält Materialsuche und eine lokale Materialverwaltung. MUNDO erhält automatisch Suchbegriffe; für MeSax wird der Lehrkontext kopiert, da kein öffentlicher Deep Link bekannt ist. Die Schulversion kann als HTML exportiert oder mit `pipeline/nextcloud.py` erstellt werden.
+
+Nextcloud wird über WebDAV angesprochen. Zugangsdaten werden ausschließlich über Umgebungsvariablen gelesen und nicht im Repository gespeichert:
+
+```bash
+export NEXTCLOUD_URL="https://cloud.example.schule"
+export NEXTCLOUD_USERNAME="lehrkraft"
+export NEXTCLOUD_APP_PASSWORD="app-passwort"
+export NEXTCLOUD_ROOT="/Lernpfad"
+```
+
+Lokale Schulversion ohne Nextcloud:
+
+```bash
+python3 pipeline/nextcloud.py local-export
+```
+
+Mediendatei hochladen und mit einem Lernziel oder Unterziel verlinken:
+
+```bash
+python3 pipeline/nextcloud.py add-file \
+  --file ./arbeitsblatt.pdf \
+  --block-id "kl7-lb1-die-entwicklung-der-informatik-als-wissenschaft" \
+  --title "Arbeitsblatt zur Entwicklung der Informatik" \
+  --type pdf
+```
+
+Schulversion, Materialdaten und Mediendateien nach Nextcloud exportieren:
+
+```bash
+python3 pipeline/nextcloud.py export
+```
+
+Die Standarddateien liegen unter `pipeline/dist/`; Mediendateien werden unter `material/` abgelegt. Nextcloud benötigt HTTPS und einen WebDAV-Zugang mit App-Passwort.
+
 ## Deployment
 
 Nach Merge dieses Pull Requests kann der Agent aus `main` deployed werden:
