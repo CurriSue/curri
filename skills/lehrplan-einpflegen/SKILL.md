@@ -44,14 +44,16 @@ cd /mnt/data && unzip -q -o lernpfad-pipeline.zip && cd pipeline && ls data
    N5 = re.sub(r"[\s-]+", "", N1)                  # Bindestrich + Trennung gemischt
    ```
    Drei Varianten sind Pflicht: Trennung ohne Bindestrich, mit Bindestrich, mit bedeutungstragendem Bindestrich. Bei Sätzen, die beide Fälle mischen, zusätzlich `N5` prüfen (nur für Teile über 22 Zeichen).
-10. **Bauen.** `python3 build.py` — prüft Struktur und schreibt `dist/lernpfad.html`. Bei Fehlern wird nichts geschrieben.
+10. **Bauen.** `python3 build.py` — prüft Struktur und schreibt `dist/lernpfad.html`, `dist/data/*.js` (wird beim Öffnen eines Fachs nachgeladen) und `dist/lernpfad.zip`. Bei Fehlern wird nichts geschrieben.
 11. **Testen.** Node-Skript rendert die HTML über `new Function` und vergleicht Textinhalte:
     - Kachelzahl je Stufe = Anzahl Lernziele
     - Kompetenzzahl je Stufe (Geographie 4, Mathematik 5, Biologie 4 …)
     - keine leeren Bereiche, keine `undefined`/`NaN`
     - IDs eindeutig, jede Detailseite rendert
     - Regression: alle anderen Fächer/Stufen textgleich zu `/tmp/alt.html`
-12. **Ausliefern.** `cp dist/lernpfad.html /mnt/data/`, Zip neu packen, Duplikate `…(n).html`/`…(n).zip` löschen, dann beide Dateien übergeben.
+
+    Die HTML enthält nur das Fächer-Register; Fachinhalte liegen in `dist/data/<fach>.js` — für Textvergleiche die Fachdaten heranziehen, nicht die HTML.
+12. **Ausliefern.** `cp dist/lernpfad.html dist/lernpfad.zip /mnt/data/` (der Zip enthält bereits den `data/`-Ordner), Duplikate `…(n).html`/`…(n).zip` löschen, dann beide Dateien übergeben.
 
 ## Regeln
 

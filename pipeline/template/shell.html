@@ -427,6 +427,8 @@
      Aktuell befüllt: Klasse 7, Lernbereich 2 "Repräsentation von Daten".
      --------------------------------------------------------------- */
   var FAECHER = /*__FAECHER__*/[];
+  window.CURRI_DATA = window.CURRI_DATA || {};
+  window.CURRI_ID_INDEX = window.CURRI_ID_INDEX || null;
   var SCHULMATERIALIEN = window.SCHULMATERIALIEN || [];
   var MATERIAL_STORAGE_KEY = "curri.schulmaterialien.v1";
   var ORIGINAL_HTML = "<!DOCTYPE html>\n" + document.documentElement.outerHTML;
@@ -449,6 +451,74 @@
     try {
       window.localStorage.setItem(MATERIAL_STORAGE_KEY, JSON.stringify(materialien));
     } catch (fehler) {}
+  }
+
+  /* ---------------------------------------------------------------
+     Fachdaten werden pro Fach nachgeladen (data/<fach>.js).
+     Deep-Links (#/ziel, #/uebung, #/kompetenz) nutzen den ID-Index
+     (data/index.js), um das zugehörige Fach zu ermitteln.
+     --------------------------------------------------------------- */
+  var ladungen = {};
+
+  function finishLadung(src, fehler) {
+    var callbacks = ladungen[src] || [];
+    delete ladungen[src];
+    callbacks.forEach(function (callback) { callback(fehler); });
+  }
+
+  function ladeSkript(src, callback) {
+    if (ladungen[src]) {
+      ladungen[src].push(callback);
+      return;
+    }
+    ladungen[src] = [callback];
+    var script = document.createElement("script");
+    script.src = src;
+    script.onload = function () { finishLadung(src, null); };
+    script.onerror = function () { finishLadung(src, new Error("Laden fehlgeschlagen: " + src)); };
+    document.head.appendChild(script);
+  }
+
+  function ladeFach(fachId, callback) {
+    if (window.CURRI_DATA[fachId]) {
+      callback(null);
+      return;
+    }
+    ladeSkript("data/" + encodeURIComponent(fachId) + ".js", function (fehler) {
+      if (!fehler && !window.CURRI_DATA[fachId]) {
+        fehler = new Error("Fachdaten fehlen: " + fachId);
+      }
+      callback(fehler);
+    });
+  }
+
+  function ladeFachAsync(fachId) {
+    return new Promise(function (resolve, reject) {
+      ladeFach(fachId, function (fehler) {
+        if (fehler) reject(fehler); else resolve();
+      });
+    });
+  }
+
+  function ladeIndex(callback) {
+    if (window.CURRI_ID_INDEX) {
+      callback(null);
+      return;
+    }
+    ladeSkript("data/index.js", function (fehler) {
+      if (!fehler && !window.CURRI_ID_INDEX) {
+        fehler = new Error("ID-Index fehlt");
+      }
+      callback(fehler);
+    });
+  }
+
+  function ladeIndexAsync() {
+    return new Promise(function (resolve, reject) {
+      ladeIndex(function (fehler) {
+        if (fehler) reject(fehler); else resolve();
+      });
+    });
   }
 
   /* ---------------------------------------------------------------
@@ -502,28 +572,25 @@
     }, 0);
   }
 
-  function countGoals(fach) {
-    return fach.lernbereiche.reduce(function (summe, bereich) {
-      return summe + bereich.lernziele.length;
-    }, 0);
-  }
-
   function bereichKicker(bereich) {
     return (bereich.wahl ? "Wahlbereich " : "Lernbereich ") + bereich.nummer;
   }
 
-  function bereicheLabel(bereiche) {
-    var pflicht = bereiche.filter(function (bereich) { return !bereich.wahl; }).length;
-    var wahl = bereiche.length - pflicht;
+  function bereicheLabelZaehler(pflicht, wahl) {
     var teile = [areaLabel(pflicht)];
     if (wahl) teile.push(wahl === 1 ? "1 Wahlbereich" : wahl + " Wahlbereiche");
     return teile.join(" \u00b7 ");
   }
 
+  function bereicheLabel(bereiche) {
+    var pflicht = bereiche.filter(function (bereich) { return !bereich.wahl; }).length;
+    return bereicheLabelZaehler(pflicht, bereiche.length - pflicht);
+  }
+
   function stufenOf(fach) {
     if (fach.stufen && fach.stufen.length) return fach.stufen.slice();
     var gesehen = [];
-    fach.lernbereiche.forEach(function (bereich) {
+    (fach.lernbereiche || []).forEach(function (bereich) {
       var vorhanden = gesehen.some(function (eintrag) { return eintrag.id === bereich.stufe; });
       if (bereich.stufe && !vorhanden) {
         gesehen.push({ id: bereich.stufe, titel: "Klasse " + bereich.stufe });
@@ -582,21 +649,18 @@
       .sort(function (a, b) { return a.position - b.position; });
   }
 
-  function findKompetenz(stufe, id) {
-    for (var f = 0; f < FAECHER.length; f += 1) {
-      var fach = FAECHER[f];
-      var liste = fach.kompetenzen || [];
-      for (var i = 0; i < liste.length; i += 1) {
-        if (liste[i].stufe === stufe && liste[i].id === id) {
-          var inStufe = kompetenzenInStufe(fach, stufe);
-          return {
-            fach: fach,
-            stufe: stufe,
-            kompetenz: liste[i],
-            position: inStufe.indexOf(liste[i]) + 1,
-            anzahl: inStufe.length
-          };
-        }
+  function findKompetenzIn(fach, stufe, id) {
+    var liste = fach.kompetenzen || [];
+    for (var i = 0; i < liste.length; i += 1) {
+      if (liste[i].stufe === stufe && liste[i].id === id) {
+        var inStufe = kompetenzenInStufe(fach, stufe);
+        return {
+          fach: fach,
+          stufe: stufe,
+          kompetenz: liste[i],
+          position: inStufe.indexOf(liste[i]) + 1,
+          anzahl: inStufe.length
+        };
       }
     }
     return null;
@@ -693,14 +757,34 @@
     })[0];
   }
 
-  function findLernziel(zielId) {
-    for (var f = 0; f < FAECHER.length; f += 1) {
-      var fach = FAECHER[f];
-      for (var b = 0; b < fach.lernbereiche.length; b += 1) {
-        var bereich = fach.lernbereiche[b];
-        for (var z = 0; z < bereich.lernziele.length; z += 1) {
-          if (bereich.lernziele[z].id === zielId) {
-            return { fach: fach, bereich: bereich, lernziel: bereich.lernziele[z], position: z + 1 };
+  function findLernzielIn(fach, zielId) {
+    for (var b = 0; b < fach.lernbereiche.length; b += 1) {
+      var bereich = fach.lernbereiche[b];
+      for (var z = 0; z < bereich.lernziele.length; z += 1) {
+        if (bereich.lernziele[z].id === zielId) {
+          return { fach: fach, bereich: bereich, lernziel: bereich.lernziele[z], position: z + 1 };
+        }
+      }
+    }
+    return null;
+  }
+
+  function findBlockIn(fach, uebungId) {
+    for (var b = 0; b < fach.lernbereiche.length; b += 1) {
+      var bereich = fach.lernbereiche[b];
+      for (var z = 0; z < bereich.lernziele.length; z += 1) {
+        var lernziel = bereich.lernziele[z];
+        var blocks = blocksOf(lernziel);
+        for (var i = 0; i < blocks.length; i += 1) {
+          if (blocks[i].id === uebungId) {
+            return {
+              fach: fach,
+              bereich: bereich,
+              lernziel: lernziel,
+              blocks: blocks,
+              block: blocks[i],
+              position: i + 1
+            };
           }
         }
       }
@@ -709,27 +793,10 @@
   }
 
   function findBlock(uebungId) {
-    for (var f = 0; f < FAECHER.length; f += 1) {
-      var fach = FAECHER[f];
-      for (var b = 0; b < fach.lernbereiche.length; b += 1) {
-        var bereich = fach.lernbereiche[b];
-        for (var z = 0; z < bereich.lernziele.length; z += 1) {
-          var lernziel = bereich.lernziele[z];
-          var blocks = blocksOf(lernziel);
-          for (var i = 0; i < blocks.length; i += 1) {
-            if (blocks[i].id === uebungId) {
-              return {
-                fach: fach,
-                bereich: bereich,
-                lernziel: lernziel,
-                blocks: blocks,
-                block: blocks[i],
-                position: i + 1
-              };
-            }
-          }
-        }
-      }
+    var fachIds = Object.keys(window.CURRI_DATA);
+    for (var i = 0; i < fachIds.length; i += 1) {
+      var fund = findBlockIn(window.CURRI_DATA[fachIds[i]], uebungId);
+      if (fund) return fund;
     }
     return null;
   }
@@ -791,10 +858,9 @@
       }
 
       var spanne = klassenSpanne(fach);
-      var ziele = countGoals(fach);
-      var meta = fach.lernbereiche.length
-        ? [spanne, bereicheLabel(fach.lernbereiche), ziele ? goalLabel(ziele) : "Lernziele folgen"].filter(Boolean).join(" · ")
-        : [spanne, "Inhalte folgen"].filter(Boolean).join(" · ");
+      var meta = !fach.hatInhalte
+        ? [spanne, "Inhalte folgen"].filter(Boolean).join(" · ")
+        : [spanne, bereicheLabelZaehler(fach.pflicht, fach.wahl), fach.ziele ? goalLabel(fach.ziele) : "Lernziele folgen"].filter(Boolean).join(" · ");
       return (
         "<li><a class=\"subject\" href=\"#/fach/" + encodeURIComponent(fach.id) + "\">" +
         iconTile +
@@ -1128,16 +1194,37 @@
     window.setTimeout(function () { URL.revokeObjectURL(url); }, 0);
   }
 
+  function jsEinbetten(objekt) {
+    return JSON.stringify(objekt)
+      .replace(/&/g, "\\u0026")
+      .replace(/</g, "\\u003c")
+      .replace(/>/g, "\\u003e");
+  }
+
   function exportSchoolVersion() {
-    var json = JSON.stringify(materialien).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026");
-    var injection = "<script>window.SCHULVERSION = true; window.SCHULMATERIALIEN = " + json + ";<\/script>";
     var marker = '<div id="app"></div>';
     if (ORIGINAL_HTML.indexOf(marker) === -1) {
       window.alert("Die Schulversion konnte nicht exportiert werden.");
       return;
     }
-    var html = ORIGINAL_HTML.replace(marker, marker + injection);
-    downloadFile(html, "lernpfad-schulversion.html", "text/html;charset=utf-8");
+    var fachIds = FAECHER.filter(function (fach) { return fach.verfuegbar; })
+      .map(function (fach) { return fach.id; });
+    Promise.all([ladeIndexAsync()].concat(fachIds.map(ladeFachAsync)))
+      .then(function () {
+        var daten = {};
+        fachIds.forEach(function (fachId) { daten[fachId] = window.CURRI_DATA[fachId]; });
+        var injection = "<script>" +
+          "window.CURRI_ID_INDEX = " + jsEinbetten(window.CURRI_ID_INDEX) + ";" +
+          "window.CURRI_DATA = " + jsEinbetten(daten) + ";" +
+          "window.SCHULVERSION = true;" +
+          "window.SCHULMATERIALIEN = " + jsEinbetten(materialien) + ";" +
+          "<\/script>";
+        var html = ORIGINAL_HTML.replace(marker, marker + injection);
+        downloadFile(html, "lernpfad-schulversion.html", "text/html;charset=utf-8");
+      })
+      .catch(function () {
+        window.alert("Die Schulversion konnte nicht exportiert werden.");
+      });
   }
 
   function validImportedMaterialien(value) {
@@ -1315,7 +1402,61 @@
   /* ---------------------------------------------------------------
      Navigation
      --------------------------------------------------------------- */
+  var renderToken = 0;
+
+  function zeige(view) {
+    document.getElementById("app").innerHTML = view.html;
+    document.title = view.title + " · Lernpfad Informatik";
+    window.scrollTo(0, 0);
+  }
+
+  function viewLaden() {
+    return {
+      title: "Lädt",
+      html: topbar({ title: "Lädt", width: "narrow" }) +
+        '<main class="main narrow"><p class="meta">Lehrplandaten werden geladen …</p></main>'
+    };
+  }
+
+  function viewFehler() {
+    return {
+      title: "Fehler",
+      html: topbar({ title: "Fehler", width: "narrow", back: { href: "#/", label: "Zurück" } }) +
+        '<main class="main narrow"><p class="meta">Die Lehrplandaten konnten nicht geladen werden.</p>' +
+        '<p class="mt-4"><a class="badge" href="#/">Zu den Fächern</a></p></main>'
+    };
+  }
+
+  function fachAusRoute(teile) {
+    if (!window.CURRI_ID_INDEX) return null;
+    var schluessel = null;
+    if (teile[0] === "ziel" && teile[1]) schluessel = teile[1];
+    if (teile[0] === "uebung" && teile[1]) {
+      schluessel = teile[1].replace(/~(ueberblick|test)$/, "");
+    }
+    if (teile[0] === "kompetenz" && teile[2]) schluessel = teile[2];
+    return schluessel ? window.CURRI_ID_INDEX[schluessel] || null : null;
+  }
+
+  function viewAusRoute(teile, fach) {
+    if (teile[0] === "fach") return viewFach(fach, teile[2] || null);
+    if (teile[0] === "ziel" && teile[1]) {
+      var fund = findLernzielIn(fach, teile[1]);
+      return fund ? viewLernziel(fund) : viewNotFound();
+    }
+    if (teile[0] === "uebung" && teile[1]) {
+      var blockFund = findBlockIn(fach, teile[1]);
+      return blockFund ? viewUebung(blockFund) : viewNotFound();
+    }
+    if (teile[0] === "kompetenz" && teile[1] && teile[2]) {
+      var kompFund = findKompetenzIn(fach, teile[1], teile[2]);
+      return kompFund ? viewKompetenz(kompFund) : viewNotFound();
+    }
+    return viewNotFound();
+  }
+
   function render() {
+    var token = ++renderToken;
     var pfad = window.location.hash.replace(/^#/, "") || "/";
     var teile = pfad.split("/").filter(Boolean).map(function (teil) {
       try {
@@ -1325,27 +1466,61 @@
       }
     });
 
-    var view = viewNotFound();
-
-    if (teile.length === 0) {
-      view = viewSubjects();
-    } else if (teile[0] === "fach" && teile[1]) {
-      var fach = findFach(teile[1]);
-      view = fach && fach.verfuegbar ? viewFach(fach, teile[2] || null) : viewNotFound();
-    } else if (teile[0] === "ziel" && teile[1]) {
-      var fund = findLernziel(teile[1]);
-      view = fund ? viewLernziel(fund) : viewNotFound();
-    } else if (teile[0] === "kompetenz" && teile[1] && teile[2]) {
-      var kompFund = findKompetenz(teile[1], teile[2]);
-      view = kompFund ? viewKompetenz(kompFund) : viewNotFound();
-    } else if (teile[0] === "uebung" && teile[1]) {
-      var blockFund = findBlock(teile[1]);
-      view = blockFund ? viewUebung(blockFund) : viewNotFound();
+    if (!teile.length) {
+      zeige(viewSubjects());
+      return;
     }
 
-    document.getElementById("app").innerHTML = view.html;
-    document.title = view.title + " · Lernpfad Informatik";
-    window.scrollTo(0, 0);
+    function mitFach(fachId) {
+      var zusammenfassung = findFach(fachId);
+      if (!zusammenfassung || !zusammenfassung.verfuegbar) {
+        zeige(viewNotFound());
+        return;
+      }
+      if (window.CURRI_DATA[fachId]) {
+        zeige(viewAusRoute(teile, window.CURRI_DATA[fachId]));
+        return;
+      }
+      zeige(viewLaden());
+      ladeFach(fachId, function (fehler) {
+        if (token !== renderToken) return;
+        if (fehler) zeige(viewFehler());
+        else zeige(viewAusRoute(teile, window.CURRI_DATA[fachId]));
+      });
+    }
+
+    if (teile[0] === "fach" && teile[1]) {
+      mitFach(teile[1]);
+      return;
+    }
+
+    var deepLink = (teile[0] === "ziel" && teile[1]) ||
+      (teile[0] === "uebung" && teile[1]) ||
+      (teile[0] === "kompetenz" && teile[1] && teile[2]);
+    if (!deepLink) {
+      zeige(viewNotFound());
+      return;
+    }
+
+    function mitIndex() {
+      var fachId = fachAusRoute(teile);
+      if (!fachId) {
+        zeige(viewNotFound());
+        return;
+      }
+      mitFach(fachId);
+    }
+
+    if (window.CURRI_ID_INDEX) {
+      mitIndex();
+      return;
+    }
+    zeige(viewLaden());
+    ladeIndex(function (fehler) {
+      if (token !== renderToken) return;
+      if (fehler) zeige(viewFehler());
+      else mitIndex();
+    });
   }
 
   document.addEventListener("click", handleMaterialClick);
