@@ -1,89 +1,89 @@
 ---
 name: lehrplan-einpflegen
-description: Sächsische Oberschul-Lehrpläne (LaSuB) als Markdown in die Lernpfad-Anwendung einpflegen — Klassenstufe für Klassenstufe, mit Quellenprüfung, Build und Regressionstest. Verwenden, wenn ein Lehrplan-Fach in die bestehende HTML übernommen, eine Klassenstufe ergänzt („weiter", „mach weiter", „nächstes Fach", „Klasse 8 einpflegen"), ein Lernbereich nachgetragen oder eine inhaltliche Korrektur an bereits eingepflegten Lernzielen oder Kompetenzen vorgenommen werden soll. Gilt für die Pipeline mit data/*.json, build.py und template/shell.html.
+description: Sächsische Oberschul-Lehrpläne als Markdown quellentreu in die Lernpfad-Pipeline einpflegen. Verwenden beim Einpflegen eines Fachs oder einer Klassenstufe, bei „weiter“, „mach weiter“, „nächstes Fach“, beim Nachtragen eines Lernbereichs oder bei Korrekturen an vorhandenen Lernzielen und Kompetenzen.
 ---
 
 # Lehrplan einpflegen
 
-Fachweise Arbeitsanleitung für die Lernpfad-Anwendung: Lehrplan-Markdown → strukturierte Daten → gebaute HTML.
+Arbeitsanleitung für: Lehrplan-Markdown → strukturierte Fach-JSON → gebaute HTML. Die aktuellen Gesamtanweisungen stehen in `ANWEISUNGEN.md`; dieser Skill beschreibt den fachlichen Durchgang.
 
-## Voraussetzungen prüfen
+## Voraussetzungen
 
-1. Arbeitsverzeichnis `/mnt/data/pipeline` vorhanden? Sonst aus `lernpfad-pipeline.zip` entpacken.
-2. Quelle als `.md` in `/mnt/data/` (z. B. `lp_os_biologie_2025.md`).
-3. Struktur kennen: `faecher.json` (Register), `data/<fach>.json` (Inhalte), `template/shell.html` (Darstellung), `build.py` (Bau + Validierung).
-
-```bash
-cd /mnt/data && unzip -q -o lernpfad-pipeline.zip && cd pipeline && ls data
-```
+- Repository: `/workspace/repo` (beim Agent-Start automatisch geklont).
+- Quelle: `/workspace/repo/sources/lp_os_<fach>_<jahr>.md`, vom jeweiligen Auftrag genannt.
+- Arbeitsverzeichnis: `/workspace/repo/pipeline`.
+- Das Skill-Bundle enthält `SKILL.md`, `ANWEISUNGEN.md`, `PROJEKTKONTEXT.md` sowie `pipeline/build.py`, `pipeline/faecher.json`, `pipeline/template/shell.html` und die vorhandenen `pipeline/data/*.json`. `pipeline/dist/`, `__pycache__/` und die Markdown-Quellen sind nicht im Bundle.
+- Pro Durchgang genau eine Klassenstufe und höchstens ein Fach; bei HS/RS auch den Bildungsgang nennen.
 
 ## Arbeitsschritte
 
-1. **Vorstand sichern.** Vor jeder Änderung die bisherige Ausgabe kopieren, sonst vergleicht der Regressionstest die Datei mit sich selbst:
-   `cp /mnt/data/lernpfad.html /tmp/alt.html`
-2. **Grobe Struktur lesen.** Inhaltsverzeichnis und Übersicht der Lernbereiche: Klassenstufen, Lernbereiche, Zeitrichtwerte.
-3. **Gerüst anlegen.** Fach ins Register (`aktiv: true`, Icon), alle Lernbereiche mit Titel und Ustd. anlegen — ohne Lernziele. Die Seite zeigt dort „Lernziele folgen". Titel aus dem Inhaltsverzeichnis nehmen, nicht aus dem Fließtext (sie weichen ab).
-4. **Ziele je Klassenstufe übernehmen.** Vier bis fünf fachliche Ziele wörtlich, Absätze erhalten (`\n\n`). Sie erscheinen als Kompetenzen über den Lernbereichen.
-5. **Lernbereiche einzeln lesen.** Ziel-Kästen, Stichpunkte darunter, dazu Randspalte mit Bemerkungen. Kapitelweise lesen, nicht das ganze Dokument.
-6. **Aufteilen.** Ziel-Titel = Operator + Objekt; Stichpunkte werden Lerninhalte. Randspalten-Notizen (Methoden, Verweise, Differenzierung) werden nicht übernommen.
-7. **Unvollständige Titel ergänzen.** Endet ein Titel auf „auf", „zu", „von" oder steht nur der Operator, den ersten Stichpunkt anhängen. Im Skript als `"Titel|Objekt"` schreiben, die Nahtstelle wird beim Bau entfernt.
-8. **IDs erzeugen.** `<fach>-<stufe>-lb<n>-<slug>` (Wahlbereiche `wb<n>`, Unterziele `-u<n>`). Slug auf 60 Zeichen an der Wortgrenze kürzen, bei Kollision `-2`, `-3` anhängen.
-9. **Quellenprüfung im Skript.** Jeder Textteil muss in der Quelle belegbar sein, sonst Abbruch vor dem Schreiben:
-   ```python
-   def _n(s, h):
-       s = re.sub(r"-\s*\n\s*", h, s)              # Silbentrennung
-       s = re.sub(r"/\s*\n\s*", "/", s)
-       s = s.replace("–", "-").replace("—", "-")
-       s = re.sub(r"(?m)^#{1,6} ", "", s)          # Überschriftenmarker
-       s = s.replace("```", "").replace("**", "")
-       s = re.sub(r"[\u2018-\u201e]", "'", s)
-       return re.sub(r"\s+", " ", s).strip().lower()
+1. **Auftrag und Arbeitsstand prüfen.** Fach, Stufe, Bildungsgang und Quelldatei müssen klar sein. `git status --short` ausführen und vorhandene Arbeit nicht überschreiben.
+2. **Vorstand sichern.** Vor dem Build die bisherige HTML sichern:
 
-   N1, N2, N3 = _n(src, ""), _n(src, "- "), _n(src, "-")
-   N4 = re.sub(r"(?m)^\s*-\s*", " ", N2)           # Stichpunkte auflösen
-   N5 = re.sub(r"[\s-]+", "", N1)                  # Bindestrich + Trennung gemischt
+   ```bash
+   cd /workspace/repo
+   cp pipeline/dist/lernpfad.html /tmp/lernpfad-vorher.html
    ```
-   Drei Varianten sind Pflicht: Trennung ohne Bindestrich, mit Bindestrich, mit bedeutungstragendem Bindestrich. Bei Sätzen, die beide Fälle mischen, zusätzlich `N5` prüfen (nur für Teile über 22 Zeichen).
-10. **Bauen.** `python3 build.py` — prüft Struktur und schreibt `dist/lernpfad.html`. Bei Fehlern wird nichts geschrieben.
-11. **Testen.** Node-Skript rendert die HTML über `new Function` und vergleicht Textinhalte:
-    - Kachelzahl je Stufe = Anzahl Lernziele
-    - Kompetenzzahl je Stufe (Geographie 4, Mathematik 5, Biologie 4 …)
-    - keine leeren Bereiche, keine `undefined`/`NaN`
-    - IDs eindeutig, jede Detailseite rendert
-    - Regression: alle anderen Fächer/Stufen textgleich zu `/tmp/alt.html`
-12. **Ausliefern.** `cp dist/lernpfad.html /mnt/data/`, Zip neu packen, Duplikate `…(n).html`/`…(n).zip` löschen, dann beide Dateien übergeben.
+
+   Falls die Datei noch nicht existiert, den fehlenden Baseline-Stand im Bericht benennen und stattdessen den Git-Vergleich verwenden.
+3. **Relevanten Kontext laden.** `SKILL.md`, `ANWEISUNGEN.md` und die Fach-JSON lesen. `PROJEKTKONTEXT.md` ist historischer Chatverlauf, keine aktuelle Anweisung. Keine gesamten Fach-JSONs und nicht `shell.html` pauschal laden.
+4. **Grobe Struktur lesen.** Inhaltsverzeichnis, Lernbereiche, Zeitrichtwerte, Stufen und Bildungsgänge kapitelweise aus der Markdown-Quelle ermitteln.
+5. **Gerüst prüfen oder anlegen.** Fachregister und Fach-JSON auf fehlende Stufen und Lernbereiche prüfen. Neue Leerbereiche nur mit belegten Titeln und Zeitrichtwerten anlegen, keine Lernziele erfinden.
+6. **Ziele der Stufe übernehmen.** Fachliche Ziele wörtlich als Kompetenzen speichern; Absätze als `\n\n` erhalten. Bei gegliederten Zieltexten `abschnitte` mit `ebene`, `titel`, optional `text` und `punkte` verwenden.
+7. **Lernbereiche einzeln lesen.** Ziel-Kästen, Stichpunkte und Unter-Unterziele unterscheiden. Randspalten-Notizen (Methoden, Verweise, Differenzierung, Bildungsziele) nicht als Lernziele übernehmen.
+8. **Aufteilen und IDs erzeugen.** Titel = Operator + Objekt; Stichpunkte = `unterziele`. Unvollständige Titel nur mit einem belegten Objekt ergänzen. IDs: `<fach>-<stufe>-lb<n>-<slug>`, Wahlbereiche `wb<n>`, Unterziele `-u<n>`; Slug höchstens 60 Zeichen an der Wortgrenze, bei Kollision `-2`, `-3`.
+9. **Quellenprüfung im Skript.** Jeden Titel, jeden Text jeder Kompetenz und jeden Lerninhalt gegen die Quelle prüfen, bevor geschrieben wird. Verwende die Normalisierung aus `ANWEISUNGEN.md`, einschließlich der Varianten für Silbentrennung, Zeilenumbruch und bedeutungstragenden Bindestrich. Bei nicht belegtem Text vor dem Schreiben abbrechen.
+10. **Bauen.**
+
+    ```bash
+    cd /workspace/repo
+    python3 pipeline/build.py
+    ```
+
+    Der Build schreibt `pipeline/dist/lernpfad.html` nur bei strukturell gültigen Daten. Bei Fehlern nichts weiter ausliefern.
+11. **Testen.**
+
+    ```bash
+    cd /workspace/repo
+    uv run pytest
+    ```
+
+    Zusätzlich Kachelzahl je Stufe, Kompetenzzahl, eindeutige IDs, Detailseiten und keine `undefined`/`NaN`-Ausgaben prüfen. Andere Fächer gegen `/tmp/lernpfad-vorher.html` oder den Git-Stand regressionsprüfen; niemals die neue Datei mit sich selbst vergleichen.
+12. **Übergabe.** Task-Branch und Pull Request nach erfolgreichen Prüfungen. Bericht mit Verteilung, Besonderheiten, jeder Eigenentscheidung, Prüfumfang, Regression, Gesamtstand und nächstem Schritt. Ein ZIP nur neu packen, wenn es ausdrücklich verlangt ist.
 
 ## Regeln
 
-- **Quellentreue vor Glättung.** Tippfehler, Grammatikfehler und schiefe Titel bleiben stehen („Besp iele", „auf das Ökosysteme Wald", „Kennen von sexuell übertragbare Krankheiten").
-- **Nichts erfinden.** Unklare Inhalte leer lassen und melden, statt zu füllen.
-- **Formeln nicht rekonstruieren.** Zerfallen Formeln in der Umwandlung (`y m x n`), Titel bis zum lesbaren Teil kürzen und das offenlegen.
-- **Eine Klassenstufe pro Durchgang.** Lesen, prüfen, bauen, testen, ausliefern — nicht mehrere Stufen in einem Schritt.
-- **Jede Eigenmächtigkeit benennen.** Ergänzte Titel, eingeordnete Operator-lose Ziele, gekürzte Aufzählungen im Antworttext auflisten.
-- **Fehlgeschlagene Prüfungen nicht wegerklären.** Abbruch melden, Ursache nennen, Skript korrigieren, erneut laufen lassen.
+- **Quellentreue vor Glättung.** Tippfehler, Grammatikfehler und schiefe Titel bleiben stehen, darunter „Besp iele“ und „auf das Ökosysteme Wald“.
+- **Nichts erfinden.** Unklare Inhalte leer lassen und melden.
+- **Formeln nicht rekonstruieren.** Zerfallene Formeln nicht erraten; Kürzungen offenlegen.
+- **Operatoren erhalten.** „Kennen und Beherrschen“ und „Berechnen“ nicht verkürzen. Operator-lose Ziele einordnen und berichten; unbekannte Operatoren nicht still ersetzen.
+- **Eine Klassenstufe pro Durchgang.** Nicht mehrere Stufen oder Fächer gleichzeitig bearbeiten.
+- **Jede Eigenmächtigkeit benennen.** Ergänzte Titel, eingeordnete Ziele und gekürzte Aufzählungen gehören in den Bericht.
+- **Fehlgeschlagene Prüfungen nicht wegerklären.** Ursache beheben und erneut prüfen.
 
 ## Datenmodell
 
 ```json
-{"stufen":[{"id":"8","titel":"Klasse 8"}],
- "kompetenzen":[{"id":"…","stufe":"8","position":1,"titel":"…","text":"…","nachweis":"…"}],
+{"stufen":[{"id":"8","titel":"Klasse 8","klassen":[8]}],
+ "kompetenzen":[{"id":"…","stufe":"8","position":1,"titel":"…","text":"…","nachweis":null}],
  "lernbereiche":[{"id":"…","nummer":1,"stufe":"8","titel":"…","ustd":25,"wahl":false,
    "lernziele":[{"id":"…","operator":"Kennen","titel":"…",
-     "unterziele":[{"id":"…-u1","titel":"…"}]}]}]}
+     "unterziele":[{"id":"…-u1","titel":"…","unterunterziele":[]}]}]}]}
 ```
 
-Operatoren: Einblick gewinnen, Kennen, Übertragen, Beherrschen, Anwenden, Beurteilen, Sich positionieren, Gestalten.
+Kompetenzen können statt `text` ein `abschnitte`-Array tragen. Bei geteilten Bildungsgängen sind `gang` und mehrere `klassen` möglich. `nachweis` ist `null` oder ein Objekt.
 
 ## Typische Fehler
 
 | Symptom | Ursache |
 |---|---|
-| Text wirkt abgeschnitten | Umbrochene Überschrift blieb als erster Absatz im Text; Vorschau zeigt nur Absatz 1 |
-| Prüfung meldet „nicht belegt" | Falsche Schreibweise, Silbentrennung oder Formelrest |
+| Text wirkt abgeschnitten | Umbrochene Überschrift blieb als erster Absatz im Text |
+| Prüfung meldet „nicht belegt“ | Falsche Schreibweise, Silbentrennung oder Formelrest |
 | Regressionstest prüft Datei gegen sich selbst | Vorstand nicht vor dem Überschreiben gesichert |
 | Lernbereich nicht gefunden | Titel aus Fließtext statt aus dem Inhaltsverzeichnis |
-| Zu viele/wenige Lernziele | Kasten mit Operator-Zeile übersehen oder Bemerkung als Ziel gelesen |
+| Zu viele/wenige Lernziele | Operator-Zeile ohne Kasten übersehen oder Bemerkung als Ziel gelesen |
+| Seite rendert leer | Stufe oder Fach fehlt im Register beziehungsweise in der Fach-JSON |
 
 ## Übergabe im Antworttext
 
-Kurz und belegt: Verteilung als Tabelle, Besonderheiten der Stufe, jede Eigenentscheidung, Prüfumfang (Anzahl geprüfter Textteile, bestandene Tests), Regressionsergebnis, Gesamtstand, nächster Schritt.
+Kurz und belegt: Verteilung als Tabelle, Besonderheiten der Stufe, jede Eigenentscheidung, Prüfumfang (Anzahl geprüfter Textteile und bestandene Tests), Regressionsergebnis, Gesamtstand und nächster Schritt.
