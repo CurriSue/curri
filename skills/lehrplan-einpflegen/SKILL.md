@@ -61,6 +61,7 @@ cd /mnt/data && unzip -q -o lernpfad-pipeline.zip && cd pipeline && ls data
 - **Nichts erfinden.** Unklare Inhalte leer lassen und melden, statt zu füllen.
 - **Formeln nicht rekonstruieren.** Zerfallen Formeln in der Umwandlung (`y m x n`), Titel bis zum lesbaren Teil kürzen und das offenlegen.
 - **Eine Klassenstufe pro Durchgang.** Lesen, prüfen, bauen, testen, ausliefern — nicht mehrere Stufen in einem Schritt.
+- **Verknüpfungen kuratiert.** Beim Einpflegen einer neuen Klassenstufe im Antworttext `baut_auf`-Verknüpfungen zu den Lernzielen der vorherigen Klassenstufe(n) desselben Bildungsgangs (HS bzw. RS) vorschlagen. Erst nach Bestätigung in `data/<fach>.json` eintragen, nichts selbstständig verknüpfen.
 - **Jede Eigenmächtigkeit benennen.** Ergänzte Titel, eingeordnete Operator-lose Ziele, gekürzte Aufzählungen im Antworttext auflisten.
 - **Fehlgeschlagene Prüfungen nicht wegerklären.** Abbruch melden, Ursache nennen, Skript korrigieren, erneut laufen lassen.
 
@@ -70,9 +71,11 @@ cd /mnt/data && unzip -q -o lernpfad-pipeline.zip && cd pipeline && ls data
 {"stufen":[{"id":"8","titel":"Klasse 8"}],
  "kompetenzen":[{"id":"…","stufe":"8","position":1,"titel":"…","text":"…","nachweis":"…"}],
  "lernbereiche":[{"id":"…","nummer":1,"stufe":"8","titel":"…","ustd":25,"wahl":false,
-   "lernziele":[{"id":"…","operator":"Kennen","titel":"…",
+   "lernziele":[{"id":"…","operator":"Kennen","titel":"…","baut_auf":["…"],
      "unterziele":[{"id":"…-u1","titel":"…"}]}]}]}
 ```
+
+`baut_auf` (optional): IDs von Lernzielen, auf denen dieses aufbaut (frühere Klassenstufe, gleicher Bildungsgang). `build.py` prüft alle Referenzen. Die Rückrichtung „ist Grundlage für" leitet das Frontend aus allen `baut_auf`-Angaben ab.
 
 Operatoren: Einblick gewinnen, Kennen, Übertragen, Beherrschen, Anwenden, Beurteilen, Sich positionieren, Gestalten.
 
@@ -88,4 +91,4 @@ Operatoren: Einblick gewinnen, Kennen, Übertragen, Beherrschen, Anwenden, Beurt
 
 ## Übergabe im Antworttext
 
-Kurz und belegt: Verteilung als Tabelle, Besonderheiten der Stufe, jede Eigenentscheidung, Prüfumfang (Anzahl geprüfter Textteile, bestandene Tests), Regressionsergebnis, Gesamtstand, nächster Schritt.
+Kurz und belegt: Verteilung als Tabelle, Besonderheiten der Stufe, jede Eigenentscheidung, **Verknüpfungsvorschläge (`baut_auf`) zur Bestätigung**, Prüfumfang (Anzahl geprüfter Textteile, bestandene Tests), Regressionsergebnis, Gesamtstand, nächster Schritt.

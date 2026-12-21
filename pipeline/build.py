@@ -82,6 +82,7 @@ def pruefe_fach(fach, daten, fehler, warnungen, ids):
     ziele = 0
     bloecke = 0
     gesehen = {}
+    fach_lernziel_ids = set()
 
     for bereich in daten["lernbereiche"]:
         bname = bereich.get("titel", "?")
@@ -104,6 +105,17 @@ def pruefe_fach(fach, daten, fehler, warnungen, ids):
             zname = ziel.get("titel", "?")
             if not ziel.get("id"):
                 fehler.append("%s / %s: Lernziel ohne id (%s)" % (name, bname, zname))
+            else:
+                fach_lernziel_ids.add(ziel["id"])
+            baut_auf = ziel.get("baut_auf")
+            if baut_auf is not None:
+                if not isinstance(baut_auf, list) or not all(
+                    isinstance(ref, str) and ref for ref in baut_auf
+                ):
+                    fehler.append("%s / %s: 'baut_auf' muss eine Liste von Lernziel-IDs sein (%s)" % (
+                        name, bname, zname))
+                elif ziel.get("id") in baut_auf:
+                    fehler.append("%s / %s: 'baut_auf' verweist auf das Lernziel selbst (%s)" % (name, bname, zname))
             if not isinstance(ziel.get("unterziele"), list):
                 fehler.append("%s / %s: 'unterziele' fehlt" % (name, bname, zname))
             if ziel.get("operator") not in OPERATOREN:
@@ -125,6 +137,13 @@ def pruefe_fach(fach, daten, fehler, warnungen, ids):
 
             ziele += 1
             bloecke += blockzahl(ziel)
+
+    for bereich in daten["lernbereiche"]:
+        for ziel in bereich.get("lernziele") or []:
+            for ref in ziel.get("baut_auf") or []:
+                if isinstance(ref, str) and ref not in fach_lernziel_ids:
+                    fehler.append("%s / %s: 'baut_auf' verweist auf unbekannte Lernziel-ID %r (%s)" % (
+                        name, bereich.get("titel", "?"), ref, ziel.get("titel", "?")))
 
     for kompetenz in daten.get("kompetenzen", []):
         for feld in ("id", "stufe", "position", "titel"):

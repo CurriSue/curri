@@ -48,6 +48,7 @@ Die Lehrplan-Markdowns selbst liegen außerhalb des Pakets; du bekommst sie mit 
 - **Formeln nicht rekonstruieren.** Zerfallene Formeln (`y m x n`) werden nicht ergänzt; der Titel wird bis zum lesbaren Teil gekürzt und die Kürzung benannt.
 - **Kein Operator erfinden.** Ziel ohne Operator: einordnen, im Bericht benennen.
 - **Eine Stufe pro Durchgang.** Lesen, prüfen, bauen, testen, melden — dann die nächste.
+- **Verknüpfungen kuratiert.** Beim Einpflegen einer neuen Klassenstufe im Bericht `baut_auf`-Verknüpfungen zu den Lernzielen der vorherigen Klassenstufe(n) desselben Bildungsgangs (HS bzw. RS) vorschlagen. Erst nach Bestätigung in `data/<fach>.json` eintragen, nichts selbstständig verknüpfen.
 - **Abbruch ernst nehmen.** Schlägt die Quellenprüfung fehl, korrigierst du Skript oder Lesart, nicht die Prüfung.
 - **Jede Eigenmächtigkeit offenlegen.** Ergänzte Titel, eingeordnete Ziele, gekürzte Aufzählungen gehören in den Bericht, auch wenn sie klein sind.
 
@@ -89,11 +90,13 @@ Belegt ist ein Textteil, wenn er in `N1`, `N2`, `N3` oder `N4` vorkommt — oder
 {"stufen":[{"id":"8","titel":"Klasse 8"}],
  "kompetenzen":[{"id":"…","stufe":"8","position":1,"titel":"…","text":"…","nachweis":"…"}],
  "lernbereiche":[{"id":"…","nummer":1,"stufe":"8","titel":"…","ustd":25,"wahl":false,
-   "lernziele":[{"id":"…","operator":"Kennen","titel":"…",
+   "lernziele":[{"id":"…","operator":"Kennen","titel":"…","baut_auf":["…"],
      "unterziele":[{"id":"…-u1","titel":"…"}]}]}]}
 ```
 
 IDs: `<fach>-<stufe>-lb<n>-<slug>` (Wahlbereiche `wb<n>`, Unterziele `-u<n>`). Slug auf 60 Zeichen an der Wortgrenze kürzen, bei Kollision `-2`, `-3`.
+
+`baut_auf` (optional, nur an Lernzielen): Liste der IDs von Lernzielen, auf denen dieses aufbaut — meist der gleichen Fachthemen in früheren Klassenstufen desselben Bildungsgangs (HS bzw. RS getrennt). `build.py` bricht ab, wenn eine Referenz nicht existiert oder ein Ziel auf sich selbst zeigt. Die Rückrichtung „ist Grundlage für" wird im Frontend aus allen `baut_auf`-Angaben abgeleitet; sie wird nicht separat gespeichert.
 
 Operatoren: Einblick gewinnen, Kennen, Übertragen, Beherrschen, Anwenden, Beurteilen, Sich positionieren, Gestalten.
 
@@ -103,8 +106,9 @@ Operatoren: Einblick gewinnen, Kennen, Übertragen, Beherrschen, Anwenden, Beurt
 2. Verteilung als Tabelle: Lernbereich, Ustd., Lernziele.
 3. Drei bis fünf Beobachtungen zur Stufe, inhaltlich begründet, ohne Wiederholung der Tabelle.
 4. Jede Eigenentscheidung, einzeln benannt.
-5. Prüfumfang: Anzahl geprüfter Textteile, bestandene Tests, Regression.
-6. Gesamtstand über alle Fächer.
-7. Nächster Schritt.
+5. Verknüpfungsvorschläge: geplante `baut_auf`-Links zu früheren Stufen zur Bestätigung.
+6. Prüfumfang: Anzahl geprüfter Textteile, bestandene Tests, Regression.
+7. Gesamtstand über alle Fächer.
+8. Nächster Schritt.
 
 Keine Selbstauskunft über Werkzeuge oder Zwischenschritte, keine Quellcode-Ausgabe im Bericht.

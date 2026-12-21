@@ -304,7 +304,7 @@
     .klassentab { flex: 0 0 auto; width: auto; }
   }
   @media (prefers-reduced-motion: reduce) {
-    .klassentab, .tile, .block, .subject { transition: none; }
+    .klassentab, .tile, .block, .subject, .progression-link { transition: none; }
   }
 
   /* Übungsblöcke */
@@ -347,6 +347,26 @@
     .indent-1 { margin-left: 24px; }
     .indent-2 { margin-left: 48px; }
   }
+
+  /* Verknüpfung von Lernzielen über Klassenstufen */
+  .progression { display: grid; gap: 16px; }
+  @media (min-width: 640px) { .progression { grid-template-columns: 1fr 1fr; } }
+  .progression-group { display: flex; flex-direction: column; gap: 8px; }
+  .progression-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    transition: background-color 0.15s ease;
+  }
+  .progression-link:hover { background: var(--accent); }
+  .progression-link svg { flex: none; color: var(--muted-foreground); }
+  .progression-text { min-width: 0; flex: 1; }
+  .progression-title { display: block; font-size: 15px; font-weight: 600; line-height: 1.35; text-wrap: pretty; }
+  .progression-meta { display: block; margin-top: 2px; font-size: 14px; color: var(--muted-foreground); }
 
   /* Platzhalter */
   .sections { display: grid; gap: 12px; margin-top: 12px; grid-template-columns: 1fr; }
@@ -809,12 +829,57 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
     return null;
   }
 
+  /* Verknüpfte Lernziele anderer Klassenstufen: "baut auf" aus dem Feld
+     baut_auf, "ist Grundlage für" aus den umgekehrten Verweisen. */
+  function progressionsNav(fach, lernziel) {
+    function verweis(fund, rechts) {
+      var ziel = fund.lernziel;
+      return (
+        '<a class="progression-link" href="#/uebung/' + encodeURIComponent(ziel.id + "~ueberblick") + '">' +
+        (rechts ? "" : icon("arrow", 20)) +
+        '<span class="progression-text">' +
+        '<span class="progression-title">' + esc(ziel.titel) + "</span>" +
+        '<span class="progression-meta">' + esc(stufeTitel(fach, fund.bereich.stufe)) + "</span>" +
+        "</span>" +
+        (rechts ? icon("arrow-right", 20) : "") +
+        "</a>"
+      );
+    }
+
+    var zurueck = (lernziel.baut_auf || []).map(function (id) {
+      return findLernzielIn(fach, id);
+    }).filter(Boolean);
+
+    var vor = [];
+    fach.lernbereiche.forEach(function (bereich) {
+      bereich.lernziele.forEach(function (ziel) {
+        if (ziel.id !== lernziel.id && (ziel.baut_auf || []).indexOf(lernziel.id) !== -1) {
+          vor.push({ fach: fach, bereich: bereich, lernziel: ziel });
+        }
+      });
+    });
+
+    if (!zurueck.length && !vor.length) return "";
+
+    var zurueckHtml = zurueck.length
+      ? '<div class="progression-group"><p class="eyebrow">Baut auf</p>' +
+        zurueck.map(function (fund) { return verweis(fund, false); }).join("") + "</div>"
+      : "";
+    var vorHtml = vor.length
+      ? '<div class="progression-group"><p class="eyebrow">Ist Grundlage für</p>' +
+        vor.map(function (fund) { return verweis(fund, true); }).join("") + "</div>"
+      : "";
+    return '<nav class="progression mt-6" aria-label="Verknüpfte Lernziele anderer Klassenstufen">' +
+      zurueckHtml + vorHtml + "</nav>";
+  }
+
   /* ---------------------------------------------------------------
      Symbole
      --------------------------------------------------------------- */
   var ICONS = {
     dot: '<circle cx="12" cy="12" r="7"/>',
     arrow: '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
+    "arrow-right": '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
     chevron: '<path d="m9 18 6-6-6-6"/>',
     code: '<path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/>',
     math: '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 12h6"/><path d="M12 9v6"/>',
@@ -1054,6 +1119,7 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
         '<span class="badge">' + esc(lernziel.operator) + "</span>" +
         '<span class="meta">' + blockLabel(blocks.length) + "</span>" +
         "</div>" +
+        progressionsNav(fund.fach, lernziel) +
         '<h3 class="eyebrow mt-6">Übungsblöcke</h3>' +
         '<ol class="blocks">' + rows + "</ol>" +
         "</main>"
@@ -1344,6 +1410,7 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
         '<p class="meta mt-1">' + esc(fund.lernziel.titel) + "</p>" +
         '<h2 class="h2 mt-4">' + esc(titel) + "</h2>" +
         '<div class="mt-3"><span class="badge">' + esc(kind) + "</span></div>" +
+        (block.kind === "ziel" ? progressionsNav(fund.fach, fund.lernziel) : "") +
         '<h3 class="eyebrow mt-8">Geplanter Aufbau</h3>' +
         '<p class="meta mt-1">' +
         (isTest
