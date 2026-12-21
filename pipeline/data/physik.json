@@ -34,6 +34,20 @@
       "klassen": [
         8
       ]
+    },
+    {
+      "id": "hs-9",
+      "titel": "Klasse 9 (HS)",
+      "klassen": [
+        9
+      ]
+    },
+    {
+      "id": "rs-9",
+      "titel": "Klasse 9 (RS)",
+      "klassen": [
+        9
+      ]
     }
   ],
   "kompetenzen": [
@@ -155,6 +169,54 @@
       "position": 3,
       "titel": "Nutzen von Fachsprache sowie fachspezifischer Darstellungsformen",
       "text": "Die Schüler vertiefen das Arbeiten mit Symbolen zum Darstellen und Auswerten von Sachverhalten. Exemplarisch stellen sie Alltags- und Fachbegriffe gegenüber. Die Schüler nutzen Diagramme zur Deutung physikalischer Sachverhalte. Sie festigen den Umgang mit Tabellen- und Formelsammlungen. Die Schüler vertiefen ihr Leseverständnis fachbezogener Texte und ihre sprachlichen Fähigkeiten zur Darstellung von Lernergebnissen. Dabei nutzen sie traditionelle und digitale Medien.",
+      "nachweis": {}
+    },
+    {
+      "id": "physik-hs-9-auseinandersetzen-mit-physikalischen-und",
+      "stufe": "hs-9",
+      "position": 1,
+      "titel": "Auseinandersetzen mit physikalischen und astronomischen Sachverhalten zur Erschließung der Lebenswelt und zur Entwicklung eines eigenen Weltbildes",
+      "text": "Die Schüler erkennen die Notwendigkeit der bewussten Auseinandersetzung mit der Natur. Sie verstehen, dass die Nutzung naturwissenschaftlicher Erkenntnisse ethisch-moralische Fragen aufwirft und mit Vor- und Nachteilen für das Leben der Menschen verbunden ist. Dadurch vertiefen die Schüler die Erkenntnis, dass der Mensch gegenüber der Natur eine besondere Verantwortung besitzt.\n\nDie Schüler erhalten Einsicht in Phänomene der Halbleitertechnik und deren Anwendungen sowie in das Wirkprinzip von Gleichstrommotor, Wechselstromgenerator und Transformator. Sie kennen die Radioaktivität als eine natürliche Erscheinung und setzen sich mit Nutzen und Gefahren von Kernumwandlungen auseinander. Die Schüler verschaffen sich einen Überblick zur Entwicklung von Vorstellungen zum Aufbau unseres Sonnensystems und betrachten die Erde als Teil des Weltalls. Sie lernen, sich mit einfachen Hilfsmitteln am Sternenhimmel zu orientieren. Die Schüler erweitern ihr Wissen über verschiedene Bewegungsformen und deren Gesetzmäßigkeiten. Sie lernen den Schall und dessen Einfluss auf das menschliche Leben kennen.",
+      "nachweis": {}
+    },
+    {
+      "id": "physik-hs-9-entwickeln-naturwissenschaftlicher-denk-und",
+      "stufe": "hs-9",
+      "position": 2,
+      "titel": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zur Erkenntnisgewinnung und Problemlösung",
+      "text": "Die Schüler verwenden die bekannten geistigen Tätigkeiten zunehmend selbstständig. Sie gewinnen einen Einblick in das Interpretieren von Gleichungen und Diagrammen. Die Schüler experimentieren weitgehend selbstständig und üben sich im kritischen Umgang mit Messwerten. An ausgewählten Beispielen gewinnen sie Informationen mithilfe von Simulationsprogrammen. Die Schüler führen selbstständig Beobachtungen astronomischer Phänomene durch und erkennen Möglichkeiten und Grenzen dieser Methode. Sie nutzen Modelle zur Darstellung von physikalischen und astronomischen Sachverhalten, die sich der unmittelbaren Wahrnehmung entziehen. Die Schüler vertiefen das Verständnis von Zusammenhängen zwischen physikalischen Größen und nutzen Gleichungen. Zur Vereinfachung mathematischer Berechnungen lernen sie Faustregeln kennen.",
+      "nachweis": {}
+    },
+    {
+      "id": "physik-hs-9-nutzen-von-fachsprache-sowie-fachspezifischer",
+      "stufe": "hs-9",
+      "position": 3,
+      "titel": "Nutzen von Fachsprache sowie fachspezifischer Darstellungsformen",
+      "text": "Die Schüler arbeiten zunehmend sicher mit Symbolen. Sie erweitern ihre Fachsprache und üben unter Nutzung fachlicher Kenntnisse zu argumentieren. Die Schüler vertiefen ihr Leseverständnis fachbezogener Texte, ihre Fähigkeiten im Arbeiten mit Diagrammen und zum sprachlichen Darstellen von Lernergebnissen. Dabei nutzen sie traditionelle und digitale Medien.",
+      "nachweis": {}
+    },
+    {
+      "id": "physik-rs-9-auseinandersetzen-mit-physikalischen-und",
+      "stufe": "rs-9",
+      "position": 1,
+      "titel": "Auseinandersetzen mit physikalischen und astronomischen Sachverhalten zur Erschließung der Lebenswelt und zur Entwicklung eines eigenen Weltbildes",
+      "text": "Die Schüler erkennen die Notwendigkeit der bewussten Auseinandersetzung mit der Natur. Sie verstehen, dass die Nutzung naturwissenschaftlicher Erkenntnisse ethisch-moralische Fragen aufwirft und mit Vor- und Nachteilen für das Leben der Menschen verbunden ist. Dadurch vertiefen die Schüler die Erkenntnis, dass der Mensch gegenüber der Natur eine besondere Verantwortung besitzt.\n\nDie Schüler erhalten Einsicht in die physikalischen Grundlagen der Halbleitertechnik. Sie kennen die Radioaktivität als eine natürliche Erscheinung und setzen sich mit Nutzen und Gefahren von Kernumwandlungen auseinander. Die Schüler verschaffen sich einen Überblick über die Entwicklung von Vorstellungen zum Aufbau unseres Sonnensystems und betrachten die Erde als Teil des Weltalls. Sie lernen, sich mit einfachen Hilfsmitteln am Sternenhimmel zu orientieren. Die Schüler erweitern ihr Wissen über verschiedene Bewegungsformen und deren Gesetzmäßigkeiten. Sie können auf Grundlage der Newton’schen Gesetze und des Energieerhaltungssatzes Bewegungsabläufe erklären.",
+      "nachweis": {}
+    },
+    {
+      "id": "physik-rs-9-entwickeln-naturwissenschaftlicher-denk-und",
+      "stufe": "rs-9",
+      "position": 2,
+      "titel": "Entwickeln naturwissenschaftlicher Denk- und Arbeitsweisen zur Erkenntnisgewinnung und Problemlösung",
+      "text": "Die Schüler beherrschen zunehmend die bekannten geistigen Tätigkeiten. Sie üben das inhaltliche Interpretieren von Gleichungen und Diagrammen. Die Schüler experimentieren weitgehend selbstständig und beginnen, Bedingungen für die Durchführung von Experimenten festzulegen. Sie üben sich im kritischen Umgang mit Messwerten und verwenden auch digitale Werkzeuge zur Messwerterfassung und -auswertung. An ausgewählten Beispielen gewinnen sie Informationen mithilfe von Simulationsprogrammen. Die Schüler führen selbstständig Beobachtungen astronomischer Phänomene durch und erkennen Möglichkeiten und Grenzen dieser Methode. Sie nutzen Modelle zur Darstellung von physikalischen und astronomischen Sachverhalten, die sich der unmittelbaren Wahrnehmung entziehen. Die Schüler beherrschen Lösungsalgorithmen bei Berechnungen und erkennen deren Vorteile insbesondere beim Bearbeiten nichtlinearer Zusammenhänge.",
+      "nachweis": {}
+    },
+    {
+      "id": "physik-rs-9-nutzen-von-fachsprache-sowie-fachspezifischer",
+      "stufe": "rs-9",
+      "position": 3,
+      "titel": "Nutzen von Fachsprache sowie fachspezifischer Darstellungsformen",
+      "text": "Die Schüler arbeiten sicher mit Symbolen. Sie wenden die Fachsprache unter Abgrenzung zur Alltagssprache an und üben das Argumentieren unter Nutzung fachlicher Kenntnisse. Die Schüler vertiefen ihr Leseverständnis fachbezogener Texte, ihre Fähigkeiten im Arbeiten mit Diagrammen und das sprachliche Darstellen von Lernergebnissen. Dabei nutzen sie traditionelle und digitale Medien.",
       "nachweis": {}
     }
   ],
@@ -2178,6 +2240,1029 @@
             {
               "id": "physik-rs-8-wb3-einblick-gewinnen-in-die-u3",
               "titel": "Geschichte der Kraftfahrzeugtechnik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-hs-9-lb1",
+      "nummer": 1,
+      "stufe": "hs-9",
+      "titel": "Halbleiterbauelemente und ihre Anwendung",
+      "ustd": 8,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "physik-hs-9-lb1-einblick-gewinnen-in-das-elektrische",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in das elektrische Leitungsmodell für Halbleiter",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb1-einblick-gewinnen-in-das-elektrische-u1",
+              "titel": "Einordnung von Halbleitern"
+            },
+            {
+              "id": "physik-hs-9-lb1-einblick-gewinnen-in-das-elektrische-u2",
+              "titel": "Aufbau der Halbleiter"
+            },
+            {
+              "id": "physik-hs-9-lb1-einblick-gewinnen-in-das-elektrische-u3",
+              "titel": "Strom als gerichtete Bewegung freier Elektronen und Löcher"
+            },
+            {
+              "id": "physik-hs-9-lb1-einblick-gewinnen-in-das-elektrische-u4",
+              "titel": "Widerstandsänderung durch Licht und Temperatur mit SE",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb1-einblick-gewinnen-in-das-elektrische-u4-1",
+                  "titel": "Fotowiderstand"
+                },
+                {
+                  "id": "physik-hs-9-lb1-einblick-gewinnen-in-das-elektrische-u4-2",
+                  "titel": "Heißleiter"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen",
+          "operator": "Kennen",
+          "titel": "Kennen von Halbleiterbauelementen",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen-u1",
+              "titel": "Gleichrichterdiode",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen-u1-1",
+                  "titel": "Sperr- und Durchlassrichtung"
+                },
+                {
+                  "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen-u1-2",
+                  "titel": "Umwandlung von Wechselstrom in Gleichstrom"
+                }
+              ]
+            },
+            {
+              "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen-u2",
+              "titel": "Leuchtdiode",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen-u2-1",
+                  "titel": "Beachtung der Polarität"
+                },
+                {
+                  "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen-u2-2",
+                  "titel": "Umwandlung von elektrischer Energie in Lichtenergie"
+                }
+              ]
+            },
+            {
+              "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen-u3",
+              "titel": "Solarzellen",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen-u3-1",
+                  "titel": "Umwandlung von Sonnenenergie in elektrische Energie"
+                },
+                {
+                  "id": "physik-hs-9-lb1-kennen-von-halbleiterbauelementen-u3-2",
+                  "titel": "SE Solarzelle"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-hs-9-lb2",
+      "nummer": 2,
+      "stufe": "hs-9",
+      "titel": "Erzeugung und Umformung elektrischer Energie",
+      "ustd": 7,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "physik-hs-9-lb2-uebertragen-der-kenntnisse-ueber-die",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse über die magnetische Wirkung des Stromes",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb2-uebertragen-der-kenntnisse-ueber-die-u1",
+              "titel": "Aufbau, Wirkprinzip, Anwendung des Gleichstrommotors"
+            }
+          ]
+        },
+        {
+          "id": "physik-hs-9-lb2-kennen-der-elektromagnetischen-induktion",
+          "operator": "Kennen",
+          "titel": "Kennen der elektromagnetischen Induktion",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb2-kennen-der-elektromagnetischen-induktion-u1",
+              "titel": "Induktionsvorgang"
+            },
+            {
+              "id": "physik-hs-9-lb2-kennen-der-elektromagnetischen-induktion-u2",
+              "titel": "Aufbau, Wirkprinzip, Anwendung des Wechselstromgenerators"
+            },
+            {
+              "id": "physik-hs-9-lb2-kennen-der-elektromagnetischen-induktion-u3",
+              "titel": "Aufbau, Wirkprinzip, Anwendung des Transformators",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb2-kennen-der-elektromagnetischen-induktion-u3-1",
+                  "titel": "SE Transformator"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-hs-9-lb3",
+      "nummer": 3,
+      "stufe": "hs-9",
+      "titel": "Kernumwandlungen – Nutzen und Gefahren",
+      "ustd": 7,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "physik-hs-9-lb3-einblick-gewinnen-in-die-kernphysik",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Kernphysik",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb3-einblick-gewinnen-in-die-kernphysik-u1",
+              "titel": "natürliche Radioaktivität",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb3-einblick-gewinnen-in-die-kernphysik-u1-1",
+                  "titel": "Spontanzerfall"
+                },
+                {
+                  "id": "physik-hs-9-lb3-einblick-gewinnen-in-die-kernphysik-u1-2",
+                  "titel": "Eigenschaften, Wirkungen, Nachweis, Schutz"
+                },
+                {
+                  "id": "physik-hs-9-lb3-einblick-gewinnen-in-die-kernphysik-u1-3",
+                  "titel": "Halbwertszeit"
+                }
+              ]
+            },
+            {
+              "id": "physik-hs-9-lb3-einblick-gewinnen-in-die-kernphysik-u2",
+              "titel": "künstliche Kernumwandlungen"
+            }
+          ]
+        },
+        {
+          "id": "physik-hs-9-lb3-sich-positionieren-zu-anwendungen-der",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Anwendungen der Kernphysik",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb3-sich-positionieren-zu-anwendungen-der-u1",
+              "titel": "Forschung und Medizintechnik"
+            },
+            {
+              "id": "physik-hs-9-lb3-sich-positionieren-zu-anwendungen-der-u2",
+              "titel": "Energiewirtschaft",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb3-sich-positionieren-zu-anwendungen-der-u2-1",
+                  "titel": "Aufbau und Wirkprinzip des Kernreaktors"
+                },
+                {
+                  "id": "physik-hs-9-lb3-sich-positionieren-zu-anwendungen-der-u2-2",
+                  "titel": "Vor- und Nachteile von Kernkraftwerken"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-hs-9-lb4",
+      "nummer": 4,
+      "stufe": "hs-9",
+      "titel": "Kosmos, Erde und Mensch",
+      "ustd": 14,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "physik-hs-9-lb4-einblick-gewinnen-in-die-geschichte-der",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Geschichte der Astronomie",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb4-einblick-gewinnen-in-die-geschichte-der-u1",
+              "titel": "Altertum"
+            },
+            {
+              "id": "physik-hs-9-lb4-einblick-gewinnen-in-die-geschichte-der-u2",
+              "titel": "Geozentrisches Weltbild"
+            },
+            {
+              "id": "physik-hs-9-lb4-einblick-gewinnen-in-die-geschichte-der-u3",
+              "titel": "Heliozentrisches Weltbild"
+            }
+          ]
+        },
+        {
+          "id": "physik-hs-9-lb4-beherrschen-der-orientierung-am",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Orientierung am Sternenhimmel",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb4-beherrschen-der-orientierung-am-u1",
+              "titel": "Horizont, Himmelsnordpol, Zenit"
+            },
+            {
+              "id": "physik-hs-9-lb4-beherrschen-der-orientierung-am-u2",
+              "titel": "Horizontsystem mit drehbarer Sternkarte",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb4-beherrschen-der-orientierung-am-u2-1",
+                  "titel": "Azimut und Höhe"
+                },
+                {
+                  "id": "physik-hs-9-lb4-beherrschen-der-orientierung-am-u2-2",
+                  "titel": "Aufgangs- und Untergangszeit"
+                }
+              ]
+            },
+            {
+              "id": "physik-hs-9-lb4-beherrschen-der-orientierung-am-u3",
+              "titel": "Sterne und Sternbilder mit BA"
+            }
+          ]
+        },
+        {
+          "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems",
+          "operator": "Kennen",
+          "titel": "Kennen unseres Sonnensystems",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u1",
+              "titel": "Sonne als Stern",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u1-1",
+                  "titel": "Sonnenaktivitäten"
+                },
+                {
+                  "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u1-2",
+                  "titel": "Wirkungen auf die Erde"
+                }
+              ]
+            },
+            {
+              "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u2",
+              "titel": "Erde und ihr Mond",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u2-1",
+                  "titel": "Eigenschaften des Mondes"
+                },
+                {
+                  "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u2-2",
+                  "titel": "Finsternisse"
+                },
+                {
+                  "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u2-3",
+                  "titel": "BA Mond"
+                }
+              ]
+            },
+            {
+              "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u3",
+              "titel": "Planeten mit typischen Eigenschaften"
+            },
+            {
+              "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u4",
+              "titel": "Planetoiden, Kometen, Meteoriten"
+            },
+            {
+              "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u5",
+              "titel": "Kepler’sche Gesetze"
+            },
+            {
+              "id": "physik-hs-9-lb4-kennen-unseres-sonnensystems-u6",
+              "titel": "Stellung des Menschen im Weltall"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-hs-9-lb5",
+      "nummer": 5,
+      "stufe": "hs-9",
+      "titel": "Bewegungen und ihre Ursachen",
+      "ustd": 14,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "physik-hs-9-lb5-kennen-von-bewegungen",
+          "operator": "Kennen",
+          "titel": "Kennen von Bewegungen",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb5-kennen-von-bewegungen-u1",
+              "titel": "geradlinig gleichförmige Bewegung mit SE",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb5-kennen-von-bewegungen-u1-1",
+                  "titel": "v(t)Diagramm"
+                }
+              ]
+            },
+            {
+              "id": "physik-hs-9-lb5-kennen-von-bewegungen-u2",
+              "titel": "gleichförmige Kreisbewegung"
+            },
+            {
+              "id": "physik-hs-9-lb5-kennen-von-bewegungen-u3",
+              "titel": "beschleunigte und verzögerte Bewegungen",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb5-kennen-von-bewegungen-u3-1",
+                  "titel": "Beschleunigung"
+                },
+                {
+                  "id": "physik-hs-9-lb5-kennen-von-bewegungen-u3-2",
+                  "titel": "Zusammenhang von Geschwindigkeit, Zeit und Beschleunigung"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physik-hs-9-lb5-uebertragen-der-kenntnisse-auf-reale",
+          "operator": "Übertragen",
+          "titel": "Übertragen der Kenntnisse auf reale Bewegungsabläufe",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb5-uebertragen-der-kenntnisse-auf-reale-u1",
+              "titel": "Momentan- und Durchschnittsgeschwindigkeit"
+            },
+            {
+              "id": "physik-hs-9-lb5-uebertragen-der-kenntnisse-auf-reale-u2",
+              "titel": "vt()Diagramm"
+            },
+            {
+              "id": "physik-hs-9-lb5-uebertragen-der-kenntnisse-auf-reale-u3",
+              "titel": "Zusammenhang von Geschwindigkeit und Bremsweg"
+            },
+            {
+              "id": "physik-hs-9-lb5-uebertragen-der-kenntnisse-auf-reale-u4",
+              "titel": "Trägheitsgesetz"
+            }
+          ]
+        },
+        {
+          "id": "physik-hs-9-lb5-kennen-mechanischer-schwingungen",
+          "operator": "Kennen",
+          "titel": "Kennen mechanischer Schwingungen",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-lb5-kennen-mechanischer-schwingungen-u1",
+              "titel": "Amplitude, Periodendauer, Frequenz"
+            },
+            {
+              "id": "physik-hs-9-lb5-kennen-mechanischer-schwingungen-u2",
+              "titel": "SE Fadenpendel"
+            },
+            {
+              "id": "physik-hs-9-lb5-kennen-mechanischer-schwingungen-u3",
+              "titel": "Schall",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-lb5-kennen-mechanischer-schwingungen-u3-1",
+                  "titel": "Eigenschaften"
+                },
+                {
+                  "id": "physik-hs-9-lb5-kennen-mechanischer-schwingungen-u3-2",
+                  "titel": "Ausbreitung"
+                },
+                {
+                  "id": "physik-hs-9-lb5-kennen-mechanischer-schwingungen-u3-3",
+                  "titel": "Lärmschutz"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-hs-9-wb1",
+      "nummer": 1,
+      "stufe": "hs-9",
+      "titel": "Vielfalt der Musikinstrumente",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "physik-hs-9-wb1-einblick-gewinnen-in-die-schallerzeugung",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Schallerzeugung",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-wb1-einblick-gewinnen-in-die-schallerzeugung-u1",
+              "titel": "Möglichkeiten"
+            },
+            {
+              "id": "physik-hs-9-wb1-einblick-gewinnen-in-die-schallerzeugung-u2",
+              "titel": "Resonanz"
+            },
+            {
+              "id": "physik-hs-9-wb1-einblick-gewinnen-in-die-schallerzeugung-u3",
+              "titel": "Bau einfacher Musikinstrumente"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-hs-9-wb2",
+      "nummer": 2,
+      "stufe": "hs-9",
+      "titel": "Wie die Bilder laufen lernten",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "physik-hs-9-wb2-einblick-gewinnen-in-die-bilderzeugung-bei",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Bilderzeugung bei Film und Fernsehen",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-wb2-einblick-gewinnen-in-die-bilderzeugung-bei-u1",
+              "titel": "Grundlagen der Filmtechnik"
+            },
+            {
+              "id": "physik-hs-9-wb2-einblick-gewinnen-in-die-bilderzeugung-bei-u2",
+              "titel": "Grundlagen der Fernsehtechnik",
+              "unterunterziele": [
+                {
+                  "id": "physik-hs-9-wb2-einblick-gewinnen-in-die-bilderzeugung-bei-u2-1",
+                  "titel": "Aufbau und Wirkungsweise der Elektronenstrahlröhre"
+                },
+                {
+                  "id": "physik-hs-9-wb2-einblick-gewinnen-in-die-bilderzeugung-bei-u2-2",
+                  "titel": "Prinzip der Bilderzeugung"
+                }
+              ]
+            },
+            {
+              "id": "physik-hs-9-wb2-einblick-gewinnen-in-die-bilderzeugung-bei-u3",
+              "titel": "moderne Bildschirmtechnik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-hs-9-wb3",
+      "nummer": 3,
+      "stufe": "hs-9",
+      "titel": "Welt der Farben",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "physik-hs-9-wb3-einblick-gewinnen-in-phaenomene-des-lichtes",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in Phänomene des Lichtes",
+          "unterziele": [
+            {
+              "id": "physik-hs-9-wb3-einblick-gewinnen-in-phaenomene-des-lichtes-u1",
+              "titel": "Totalreflexion mit SE"
+            },
+            {
+              "id": "physik-hs-9-wb3-einblick-gewinnen-in-phaenomene-des-lichtes-u2",
+              "titel": "Lichtzerlegung"
+            },
+            {
+              "id": "physik-hs-9-wb3-einblick-gewinnen-in-phaenomene-des-lichtes-u3",
+              "titel": "additive und subtraktive Farbmischung"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-rs-9-lb1",
+      "nummer": 1,
+      "stufe": "rs-9",
+      "titel": "Leitungsvorgänge in Halbleitern",
+      "ustd": 10,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "physik-rs-9-lb1-kennen-der-eigenleitung-in-halbleitern",
+          "operator": "Kennen",
+          "titel": "Kennen der Eigenleitung in Halbleitern",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb1-kennen-der-eigenleitung-in-halbleitern-u1",
+              "titel": "Aufbau von Halbleitern"
+            },
+            {
+              "id": "physik-rs-9-lb1-kennen-der-eigenleitung-in-halbleitern-u2",
+              "titel": "Art, Freisetzung und Bewegung der Ladungsträger"
+            },
+            {
+              "id": "physik-rs-9-lb1-kennen-der-eigenleitung-in-halbleitern-u3",
+              "titel": "Widerstandsänderung mit SE",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb1-kennen-der-eigenleitung-in-halbleitern-u3-1",
+                  "titel": "Fotowiderstand"
+                },
+                {
+                  "id": "physik-rs-9-lb1-kennen-der-eigenleitung-in-halbleitern-u3-2",
+                  "titel": "Heißleiter mit R()Diagramm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physik-rs-9-lb1-kennen-der-leitungsvorgaenge-in-dotierten",
+          "operator": "Kennen",
+          "titel": "Kennen der Leitungsvorgänge in dotierten Halbleitern",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb1-kennen-der-leitungsvorgaenge-in-dotierten-u1",
+              "titel": "n-Leitung, p-Leitung"
+            },
+            {
+              "id": "physik-rs-9-lb1-kennen-der-leitungsvorgaenge-in-dotierten-u2",
+              "titel": "Halbleiterdiode mit SE",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb1-kennen-der-leitungsvorgaenge-in-dotierten-u2-1",
+                  "titel": "Aufbau"
+                },
+                {
+                  "id": "physik-rs-9-lb1-kennen-der-leitungsvorgaenge-in-dotierten-u2-2",
+                  "titel": "Sperr- und Durchlassrichtung"
+                },
+                {
+                  "id": "physik-rs-9-lb1-kennen-der-leitungsvorgaenge-in-dotierten-u2-3",
+                  "titel": "Leuchtdiode"
+                }
+              ]
+            },
+            {
+              "id": "physik-rs-9-lb1-kennen-der-leitungsvorgaenge-in-dotierten-u3",
+              "titel": "Fotovoltaik",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb1-kennen-der-leitungsvorgaenge-in-dotierten-u3-1",
+                  "titel": "Umwandlung von Sonnenenergie in elektrische Energie"
+                },
+                {
+                  "id": "physik-rs-9-lb1-kennen-der-leitungsvorgaenge-in-dotierten-u3-2",
+                  "titel": "SE Solarzelle"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-rs-9-lb2",
+      "nummer": 2,
+      "stufe": "rs-9",
+      "titel": "Kernumwandlungen – Nutzen und Gefahren",
+      "ustd": 6,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu Nutzen und Gefahren von Kernprozessen",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u1",
+              "titel": "natürliche Radioaktivität",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u1-1",
+                  "titel": ", , Strahlung"
+                },
+                {
+                  "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u1-2",
+                  "titel": "Eigenschaften, Wirkungen, Nachweis, Schutz"
+                },
+                {
+                  "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u1-3",
+                  "titel": "Halbwertszeit"
+                }
+              ]
+            },
+            {
+              "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u2",
+              "titel": "künstliche Kernumwandlungen"
+            },
+            {
+              "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u3",
+              "titel": "Forschung und Medizintechnik"
+            },
+            {
+              "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u4",
+              "titel": "Kernkraftwerk",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u4-1",
+                  "titel": "Aufbau und Wirkungsweise"
+                },
+                {
+                  "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u4-2",
+                  "titel": "Vor- und Nachteile"
+                },
+                {
+                  "id": "physik-rs-9-lb2-sich-positionieren-zu-nutzen-und-gefahren-u4-3",
+                  "titel": "Vergleich mit anderen Kraftwerksarten"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-rs-9-lb3",
+      "nummer": 3,
+      "stufe": "rs-9",
+      "titel": "Kosmos, Erde und Mensch",
+      "ustd": 14,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-geschichte-der",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Geschichte der Astronomie",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-geschichte-der-u1",
+              "titel": "Altertum"
+            },
+            {
+              "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-geschichte-der-u2",
+              "titel": "Geozentrisches Weltbild"
+            },
+            {
+              "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-geschichte-der-u3",
+              "titel": "Heliozentrisches Weltbild"
+            }
+          ]
+        },
+        {
+          "id": "physik-rs-9-lb3-beherrschen-der-orientierung-am",
+          "operator": "Beherrschen",
+          "titel": "Beherrschen der Orientierung am Sternenhimmel",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb3-beherrschen-der-orientierung-am-u1",
+              "titel": "Horizont, Himmelsäquator, Himmelsnordpol, Zenit, Meridian"
+            },
+            {
+              "id": "physik-rs-9-lb3-beherrschen-der-orientierung-am-u2",
+              "titel": "Horizontsystem mit drehbarer Sternkarte",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb3-beherrschen-der-orientierung-am-u2-1",
+                  "titel": "Azimut und Höhe"
+                },
+                {
+                  "id": "physik-rs-9-lb3-beherrschen-der-orientierung-am-u2-2",
+                  "titel": "Aufgangs-, Kulminations- und Untergangszeit"
+                }
+              ]
+            },
+            {
+              "id": "physik-rs-9-lb3-beherrschen-der-orientierung-am-u3",
+              "titel": "Sterne und Sternbilder mit BA"
+            }
+          ]
+        },
+        {
+          "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems",
+          "operator": "Kennen",
+          "titel": "Kennen unseres Sonnensystems",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u1",
+              "titel": "Sonne als Stern",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u1-1",
+                  "titel": "Sonnenaktivitäten"
+                },
+                {
+                  "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u1-2",
+                  "titel": "Wirkungen auf die Erde"
+                }
+              ]
+            },
+            {
+              "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u2",
+              "titel": "Erde und ihr Mond",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u2-1",
+                  "titel": "Eigenschaften des Mondes"
+                },
+                {
+                  "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u2-2",
+                  "titel": "Gezeiten"
+                },
+                {
+                  "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u2-3",
+                  "titel": "Finsternisse"
+                },
+                {
+                  "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u2-4",
+                  "titel": "BA Mond"
+                }
+              ]
+            },
+            {
+              "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u3",
+              "titel": "Planeten mit typischen Eigenschaften"
+            },
+            {
+              "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u4",
+              "titel": "Planetoiden, Kometen, Meteoriten"
+            },
+            {
+              "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u5",
+              "titel": "Bewegungen der Planeten",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u5-1",
+                  "titel": "Kepler’sche Gesetze"
+                },
+                {
+                  "id": "physik-rs-9-lb3-kennen-unseres-sonnensystems-u5-2",
+                  "titel": "Gravitationsgesetz"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-entwicklung-des",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Entwicklung des Weltalls",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-entwicklung-des-u1",
+              "titel": "Entstehung und Entwicklung von Sternen"
+            },
+            {
+              "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-entwicklung-des-u2",
+              "titel": "Entstehung des Weltalls"
+            },
+            {
+              "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-entwicklung-des-u3",
+              "titel": "Stellung des Menschen im Weltall"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-rs-9-lb4",
+      "nummer": 4,
+      "stufe": "rs-9",
+      "titel": "Bewegungen und ihre Ursachen",
+      "ustd": 20,
+      "wahl": false,
+      "lernziele": [
+        {
+          "id": "physik-rs-9-lb4-beurteilen-von-gleichfoermigen-bewegungen",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von gleichförmigen Bewegungen",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb4-beurteilen-von-gleichfoermigen-bewegungen-u1",
+              "titel": "geradlinig gleichförmige Bewegung",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb4-beurteilen-von-gleichfoermigen-bewegungen-u1-1",
+                  "titel": "Weg-Zeit-Gesetz svt,"
+                }
+              ]
+            },
+            {
+              "id": "physik-rs-9-lb4-beurteilen-von-gleichfoermigen-bewegungen-u2",
+              "titel": "gleichförmige Kreisbewegung"
+            }
+          ]
+        },
+        {
+          "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten",
+          "operator": "Beurteilen",
+          "titel": "Beurteilen von gleichmäßig beschleunigten Bewegungen",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten-u1",
+              "titel": "Zusammenhang zwischen Zeit, Weg und Geschwindigkeit",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten-u1-1",
+                  "titel": "physikalische Größe Beschleunigung"
+                },
+                {
+                  "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten-u1-2",
+                  "titel": "Geschwindigkeits-Zeit-Gesetz"
+                },
+                {
+                  "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten-u1-3",
+                  "titel": "vat, v(t)Diagramm"
+                },
+                {
+                  "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten-u1-4",
+                  "titel": "Weg-Zeit-Gesetz"
+                }
+              ]
+            },
+            {
+              "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten-u2",
+              "titel": "freier Fall",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten-u2-1",
+                  "titel": "Fallbeschleunigung"
+                },
+                {
+                  "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten-u2-2",
+                  "titel": "Gültigkeitsbedingungen"
+                }
+              ]
+            },
+            {
+              "id": "physik-rs-9-lb4-beurteilen-von-gleichmaessig-beschleunigten-u3",
+              "titel": "SE gleichmäßig beschleunigte Bewegung"
+            }
+          ]
+        },
+        {
+          "id": "physik-rs-9-lb4-anwenden-der-newton-schen-gesetze-auf",
+          "operator": "Anwenden",
+          "titel": "Anwenden der Newton’schen Gesetze auf Bewegungsvorgänge",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb4-anwenden-der-newton-schen-gesetze-auf-u1",
+              "titel": "Trägheitsgesetz"
+            },
+            {
+              "id": "physik-rs-9-lb4-anwenden-der-newton-schen-gesetze-auf-u2",
+              "titel": "Wechselwirkungsgesetz"
+            },
+            {
+              "id": "physik-rs-9-lb4-anwenden-der-newton-schen-gesetze-auf-u3",
+              "titel": "Newton’sches Grundgesetz Fma"
+            }
+          ]
+        },
+        {
+          "id": "physik-rs-9-lb4-kennen-mechanischer-schwingungen",
+          "operator": "Kennen",
+          "titel": "Kennen mechanischer Schwingungen",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-lb4-kennen-mechanischer-schwingungen-u1",
+              "titel": "Ursachen"
+            },
+            {
+              "id": "physik-rs-9-lb4-kennen-mechanischer-schwingungen-u2",
+              "titel": "Amplitude, Periodendauer, Frequenz"
+            },
+            {
+              "id": "physik-rs-9-lb4-kennen-mechanischer-schwingungen-u3",
+              "titel": "SE Fadenpendel"
+            },
+            {
+              "id": "physik-rs-9-lb4-kennen-mechanischer-schwingungen-u4",
+              "titel": "yt()Diagramm"
+            },
+            {
+              "id": "physik-rs-9-lb4-kennen-mechanischer-schwingungen-u5",
+              "titel": "Energieumwandlungen",
+              "unterunterziele": [
+                {
+                  "id": "physik-rs-9-lb4-kennen-mechanischer-schwingungen-u5-1",
+                  "titel": "potenzielle und kinetische Energie"
+                },
+                {
+                  "id": "physik-rs-9-lb4-kennen-mechanischer-schwingungen-u5-2",
+                  "titel": "ungedämpfte und gedämpfte Schwingungen"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-rs-9-wb1",
+      "nummer": 1,
+      "stufe": "rs-9",
+      "titel": "Utopische Physik",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "physik-rs-9-wb1-sich-positionieren-zu-physikalischen",
+          "operator": "Sich positionieren",
+          "titel": "Sich positionieren zu physikalischen Sachverhalten in Science-Fiction-Literatur und Filmen",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-wb1-sich-positionieren-zu-physikalischen-u1",
+              "titel": "Finden physikalischer Sachverhalte"
+            },
+            {
+              "id": "physik-rs-9-wb1-sich-positionieren-zu-physikalischen-u2",
+              "titel": "physikalische Größen und Vorgänge"
+            },
+            {
+              "id": "physik-rs-9-wb1-sich-positionieren-zu-physikalischen-u3",
+              "titel": "Realitätsbezug"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-rs-9-wb2",
+      "nummer": 2,
+      "stufe": "rs-9",
+      "titel": "Leitungsvorgänge in Röhren",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "physik-rs-9-wb2-einblick-gewinnen-in-die-leitungsvorgaenge",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in die Leitungsvorgänge in Röhren",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-wb2-einblick-gewinnen-in-die-leitungsvorgaenge-u1",
+              "titel": "Elektronenstrahlröhre"
+            },
+            {
+              "id": "physik-rs-9-wb2-einblick-gewinnen-in-die-leitungsvorgaenge-u2",
+              "titel": "Bildröhre von Fernsehgeräten"
+            },
+            {
+              "id": "physik-rs-9-wb2-einblick-gewinnen-in-die-leitungsvorgaenge-u3",
+              "titel": "Röntgenröhre"
+            },
+            {
+              "id": "physik-rs-9-wb2-einblick-gewinnen-in-die-leitungsvorgaenge-u4",
+              "titel": "Leuchterscheinungen in gasgefüllten Röhren"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physik-rs-9-wb3",
+      "nummer": 3,
+      "stufe": "rs-9",
+      "titel": "Werfen und Springen – zusammengesetzte Bewegungen",
+      "ustd": null,
+      "wahl": true,
+      "lernziele": [
+        {
+          "id": "physik-rs-9-wb3-einblick-gewinnen-in-zusammengesetzte",
+          "operator": "Einblick gewinnen",
+          "titel": "Einblick gewinnen in zusammengesetzte Bewegungen im Sport",
+          "unterziele": [
+            {
+              "id": "physik-rs-9-wb3-einblick-gewinnen-in-zusammengesetzte-u1",
+              "titel": "Überlagerung von Bewegungen"
+            },
+            {
+              "id": "physik-rs-9-wb3-einblick-gewinnen-in-zusammengesetzte-u2",
+              "titel": "senkrechter, waagerechter und schräger Wurf"
+            },
+            {
+              "id": "physik-rs-9-wb3-einblick-gewinnen-in-zusammengesetzte-u3",
+              "titel": "weitere äußere Einflüsse"
             }
           ]
         }
