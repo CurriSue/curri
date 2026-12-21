@@ -4,9 +4,9 @@ Curriculum und Lernpfad-Agent für sächsische Oberschul-Lehrpläne.
 
 ## Lernpfad-Agent
 
-Der Managed Agent in `main.py` pflegt eine Lehrplan-Markdown quellentreu in die Lernpfad-Pipeline ein. Pro Durchgang wird genau eine Klassenstufe bearbeitet. Ergebnis sind das aktualisierte Fach-JSON, `pipeline/dist/lernpfad.html`, ein ZIP und ein Prüfbericht als Pull Request.
+Der Managed Agent in `main.py` pflegt eine Lehrplan-Markdown quellentreu in die Lernpfad-Pipeline ein. Pro Durchgang wird genau eine Klassenstufe bearbeitet. Ergebnis sind das aktualisierte Fach-JSON, `pipeline/dist/lernpfad.html` und ein Prüfbericht als Pull Request; ein ZIP wird nur bei ausdrücklichem Bedarf neu erzeugt.
 
-Beim Session-Start wird das Repository nach `/workspace/repo` geklont. Das Skill-Bundle enthält nur die Anweisungen; große Pipeline-Assets werden nicht in den Agent-Kontext geladen.
+Beim Session-Start wird das Repository nach `/workspace/repo` geklont. Das Skill-Bundle enthält `SKILL.md`, `ANWEISUNGEN.md`, den historischen `PROJEKTKONTEXT.md` sowie die Pipeline-Quellen und Fach-JSONs. Generierte Dateien unter `pipeline/dist/`, `__pycache__/` und die Lehrplan-Markdowns unter `sources/` sind nicht im Bundle. Der Agent lädt während eines Durchgangs nur die für Fach und Klasse relevanten Dateien.
 
 ### Arbeitsweise
 

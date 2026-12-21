@@ -32,6 +32,7 @@ OPERATOREN = [
     "Kennen und Beherrschen",
     "Einblick gewinnen",
     "Kennen",
+    "Berechnen",
     "Beurteilen",
     "Sich positionieren",
     "Beherrschen",
