@@ -974,6 +974,9 @@
           "id": "physik-hs-7-lb3-kennen-der-gesetze-fuer-stromstaerke-und",
           "operator": "Kennen",
           "titel": "Kennen der Gesetze für Stromstärke und Spannung",
+          "baut_auf": [
+            "physik-6-lb4-beherrschen-des-aufbaus-von-stromkreisen-nach-s"
+          ],
           "unterziele": [
             {
               "id": "physik-hs-7-lb3-kennen-der-gesetze-fuer-stromstaerke-und-u1",
@@ -1398,6 +1401,9 @@
           "id": "physik-rs-7-lb3-kennen-der-gesetze-fuer-stromstaerke-und",
           "operator": "Kennen",
           "titel": "Kennen der Gesetze für Stromstärke und Spannung im unverzweigten und verzweigten Stromkreis",
+          "baut_auf": [
+            "physik-6-lb4-beherrschen-des-aufbaus-von-stromkreisen-nach-s"
+          ],
           "unterziele": [
             {
               "id": "physik-rs-7-lb3-kennen-der-gesetze-fuer-stromstaerke-und-u1",
@@ -1578,6 +1584,9 @@
           "id": "physik-hs-8-lb1-kennen-des-elektrischen-widerstandes",
           "operator": "Kennen",
           "titel": "Kennen des elektrischen Widerstandes",
+          "baut_auf": [
+            "physik-hs-7-lb3-kennen-der-gesetze-fuer-stromstaerke-und"
+          ],
           "unterziele": [
             {
               "id": "physik-hs-8-lb1-kennen-des-elektrischen-widerstandes-u1",
@@ -1744,6 +1753,9 @@
           "id": "physik-hs-8-lb3-kennen-von-temperaturskalen",
           "operator": "Kennen",
           "titel": "Kennen von Temperaturskalen",
+          "baut_auf": [
+            "physik-6-lb3-beherrschen-der-temperaturmessung"
+          ],
           "unterziele": [
             {
               "id": "physik-hs-8-lb3-kennen-von-temperaturskalen-u1",
@@ -1918,6 +1930,9 @@
           "id": "physik-rs-8-lb1-kennen-des-zusammenhanges-zwischen",
           "operator": "Kennen",
           "titel": "Kennen des Zusammenhanges zwischen Stromstärke und Spannung mit SE",
+          "baut_auf": [
+            "physik-rs-7-lb3-kennen-der-gesetze-fuer-stromstaerke-und"
+          ],
           "unterziele": [
             {
               "id": "physik-rs-8-lb1-kennen-des-zusammenhanges-zwischen-u1",
@@ -2075,6 +2090,9 @@
           "id": "physik-rs-8-lb3-kennen-des-zusammenhanges-zwischen-der",
           "operator": "Kennen",
           "titel": "Kennen des Zusammenhanges zwischen der Temperatur eines Körpers und der Teilchenbewegung",
+          "baut_auf": [
+            "physik-6-lb3-kennen-der-aggregatzustandsaenderungen-auch-spe"
+          ],
           "unterziele": [
             {
               "id": "physik-rs-8-lb3-kennen-des-zusammenhanges-zwischen-der-u1",
@@ -2288,6 +2306,9 @@
           "id": "physik-hs-9-lb1-einblick-gewinnen-in-das-elektrische",
           "operator": "Einblick gewinnen",
           "titel": "Einblick gewinnen in das elektrische Leitungsmodell für Halbleiter",
+          "baut_auf": [
+            "physik-hs-8-lb1-kennen-des-elektrischen-leitungsmodells"
+          ],
           "unterziele": [
             {
               "id": "physik-hs-9-lb1-einblick-gewinnen-in-das-elektrische-u1",
@@ -2490,6 +2511,9 @@
           "id": "physik-hs-9-lb4-einblick-gewinnen-in-die-geschichte-der",
           "operator": "Einblick gewinnen",
           "titel": "Einblick gewinnen in die Geschichte der Astronomie",
+          "baut_auf": [
+            "physik-6-lb1-bertragen-der-kenntnisse-auf-astronomische-sach"
+          ],
           "unterziele": [
             {
               "id": "physik-hs-9-lb4-einblick-gewinnen-in-die-geschichte-der-u1",
@@ -2603,6 +2627,9 @@
           "id": "physik-hs-9-lb5-kennen-von-bewegungen",
           "operator": "Kennen",
           "titel": "Kennen von Bewegungen",
+          "baut_auf": [
+            "physik-6-lb2-beurteilen-von-bewegungen"
+          ],
           "unterziele": [
             {
               "id": "physik-hs-9-lb5-kennen-von-bewegungen-u1",
@@ -2638,6 +2665,9 @@
           "id": "physik-hs-9-lb5-uebertragen-der-kenntnisse-auf-reale",
           "operator": "Übertragen",
           "titel": "Übertragen der Kenntnisse auf reale Bewegungsabläufe",
+          "baut_auf": [
+            "physik-hs-7-lb1-beurteilen-von-kraeften"
+          ],
           "unterziele": [
             {
               "id": "physik-hs-9-lb5-uebertragen-der-kenntnisse-auf-reale-u1",
@@ -2801,6 +2831,9 @@
           "id": "physik-rs-9-lb1-kennen-der-eigenleitung-in-halbleitern",
           "operator": "Kennen",
           "titel": "Kennen der Eigenleitung in Halbleitern",
+          "baut_auf": [
+            "physik-rs-8-lb1-kennen-des-zusammenhanges-zwischen"
+          ],
           "unterziele": [
             {
               "id": "physik-rs-9-lb1-kennen-der-eigenleitung-in-halbleitern-u1",
@@ -2944,6 +2977,9 @@
           "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-geschichte-der",
           "operator": "Einblick gewinnen",
           "titel": "Einblick gewinnen in die Geschichte der Astronomie",
+          "baut_auf": [
+            "physik-6-lb1-bertragen-der-kenntnisse-auf-astronomische-sach"
+          ],
           "unterziele": [
             {
               "id": "physik-rs-9-lb3-einblick-gewinnen-in-die-geschichte-der-u1",
@@ -3086,6 +3122,9 @@
           "id": "physik-rs-9-lb4-beurteilen-von-gleichfoermigen-bewegungen",
           "operator": "Beurteilen",
           "titel": "Beurteilen von gleichförmigen Bewegungen",
+          "baut_auf": [
+            "physik-6-lb2-beurteilen-von-bewegungen"
+          ],
           "unterziele": [
             {
               "id": "physik-rs-9-lb4-beurteilen-von-gleichfoermigen-bewegungen-u1",
@@ -3154,6 +3193,9 @@
           "id": "physik-rs-9-lb4-anwenden-der-newton-schen-gesetze-auf",
           "operator": "Anwenden",
           "titel": "Anwenden der Newton’schen Gesetze auf Bewegungsvorgänge",
+          "baut_auf": [
+            "physik-rs-7-lb1-beurteilen-von-kraeften"
+          ],
           "unterziele": [
             {
               "id": "physik-rs-9-lb4-anwenden-der-newton-schen-gesetze-auf-u1",

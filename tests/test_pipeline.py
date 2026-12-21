@@ -134,6 +134,50 @@ def test_built_html_javascript_has_valid_syntax(tmp_path):
         assert check.returncode == 0, f"{datei.name}: {check.stdout + check.stderr}"
 
 
+def test_build_rejects_unknown_baut_auf_reference(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+    subject = pipeline / "data/informatik.json"
+    data = json.loads(subject.read_text(encoding="utf-8"))
+    data["lernbereiche"][0]["lernziele"][0]["baut_auf"] = ["gibt-es-nicht"]
+    subject.write_text(json.dumps(data), encoding="utf-8")
+
+    result = run_build(pipeline)
+
+    assert result.returncode != 0
+    assert "baut_auf" in result.stdout + result.stderr
+    assert not (pipeline / "dist/lernpfad.html").exists()
+
+
+def test_build_rejects_baut_auf_self_reference(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+    subject = pipeline / "data/informatik.json"
+    data = json.loads(subject.read_text(encoding="utf-8"))
+    ziel = data["lernbereiche"][0]["lernziele"][0]
+    ziel["baut_auf"] = [ziel["id"]]
+    subject.write_text(json.dumps(data), encoding="utf-8")
+
+    result = run_build(pipeline)
+
+    assert result.returncode != 0
+    assert "baut_auf" in result.stdout + result.stderr
+
+
+def test_baut_auf_is_exported_to_subject_file(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+    subject = pipeline / "data/informatik.json"
+    data = json.loads(subject.read_text(encoding="utf-8"))
+    ziel = data["lernbereiche"][0]["lernziele"][0]
+    ziel["baut_auf"] = [data["lernbereiche"][1]["lernziele"][0]["id"]]
+    subject.write_text(json.dumps(data), encoding="utf-8")
+
+    result = run_build(pipeline)
+    assert result.returncode == 0, result.stdout + result.stderr
+
+    fachdatei = (pipeline / "dist/data/informatik.js").read_text(encoding="utf-8")
+    assert '"baut_auf"' in fachdatei
+    assert ziel["baut_auf"][0] in fachdatei
+
+
 def test_id_index_deckt_alle_deep_link_ids_ab(tmp_path):
     pipeline = copy_pipeline(tmp_path)
     result = run_build(pipeline)
