@@ -5,7 +5,7 @@ Du pflegst sächsische Oberschul-Lehrpläne in die Lernpfad-Anwendung ein. Quell
 ## Deine Aufgabe
 
 Eingang: eine oder mehrere Dateien `lp_os_<fach>_<jahr>.md` mit dem Text eines Lehrplans.
-Ausgang: aktualisierte `data/<fach>.json`, eine neu gebaute `dist/lernpfad.html`, ein bestandener Prüflauf und ein kurzer Bericht.
+Ausgang: aktualisierte `data/<fach>.json`, eine neu gebaute `dist/lernpfad.html` mit `dist/data/` (Fachdaten werden beim Öffnen nachgeladen) und `dist/lernpfad.zip`, ein bestandener Prüflauf und ein kurzer Bericht.
 
 Ein Durchgang umfasst **genau eine Klassenstufe**. Nicht mehrere Stufen in einem Schritt, nicht mehrere Fächer gleichzeitig.
 
@@ -36,7 +36,7 @@ Die Lehrplan-Markdowns selbst liegen außerhalb des Pakets; du bekommst sie mit 
 6. **Aufteilen.** Titel = Operator + Objekt. Stichpunkte = Lerninhalte. Randspalten-Notizen (Methoden, Verweise, Differenzierung, Bildungsziele) werden nicht übernommen.
 7. **Unvollständige Titel ergänzen.** Endet ein Titel auf „auf", „zu", „von" oder steht nur der Operator, ersten Stichpunkt anhängen; im Skript als `"Titel|Objekt"` schreiben.
 8. **Skript schreiben und laufen lassen.** Ein Python-Skript pro Stufe, das die Quellenprüfung enthält und erst nach bestandener Prüfung schreibt.
-9. **Bauen.** `python3 build.py`. Fehlermeldung = Abbruch, nicht Weiterbauen.
+9. **Bauen.** `python3 build.py` (schreibt `dist/lernpfad.html`, `dist/data/` und `dist/lernpfad.zip`). Fehlermeldung = Abbruch, nicht Weiterbauen.
 10. **Testen.** Kachelzahl, Kompetenzzahl, keine leeren Bereiche, keine `undefined`/`NaN`, eindeutige IDs, jede Detailseite rendert, alle anderen Fächer textgleich zu `/tmp/alt.html`.
 11. **Ausliefern.** HTML und Zip nach `/mnt/data/`, Duplikate `…(n).html`/`…(n).zip` löschen.
 12. **Berichten.** Verteilung als Tabelle, Besonderheiten, jede Eigenentscheidung, Prüfumfang, Regression, Gesamtstand, nächster Schritt.

@@ -66,15 +66,30 @@ def write_materialien(path, materials):
     path.write_text(json.dumps(materials, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
 
-def school_html(html, materials):
+def school_html(html, materials, fach_skripte=()):
     validate_materialien(materials)
     payload = json.dumps(materials, ensure_ascii=False, separators=(",", ":"))
     payload = payload.replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
     marker = '<div id="app"></div>'
     if marker not in html:
         raise ValueError("Der HTML-Marker für die Schulversion fehlt.")
-    injection = f"<script>window.SCHULVERSION = true; window.SCHULMATERIALIEN = {payload};</script>"
-    return html.replace(marker, marker + injection, 1)
+    teile = [f"<script>window.SCHULVERSION = true; window.SCHULMATERIALIEN = {payload};</script>"]
+    teile.extend(f"<script>{skript}</script>" for skript in fach_skripte)
+    return html.replace(marker, marker + "".join(teile), 1)
+
+
+def lade_fach_skripte(data_directory):
+    """Liefert die gebauten Fachdaten (data/*.js) zum Einbetten in Ein-Datei-Exporte."""
+    if not data_directory.exists():
+        raise ValueError(
+            f"Fachdaten fehlen: {data_directory} — bitte zuerst pipeline/build.py ausführen."
+        )
+    skripte = [path.read_text(encoding="utf-8") for path in sorted(data_directory.glob("*.js"))]
+    if not skripte:
+        raise ValueError(
+            f"Keine Fachdaten in {data_directory} — bitte zuerst pipeline/build.py ausführen."
+        )
+    return skripte
 
 
 def safe_filename(name):
@@ -170,11 +185,12 @@ def client_from_env():
     )
 
 
-def create_local_export(html_path, materials_path, output_path, material_directory=None):
+def create_local_export(html_path, materials_path, output_path, material_directory=None, data_directory=None):
     materials = load_materialien(materials_path)
+    fach_skripte = lade_fach_skripte(data_directory) if data_directory else []
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(
-        school_html(html_path.read_text(encoding="utf-8"), materials), encoding="utf-8"
+        school_html(html_path.read_text(encoding="utf-8"), materials, fach_skripte), encoding="utf-8"
     )
     if material_directory and material_directory.exists():
         target = output_path.parent / "material"
@@ -187,6 +203,7 @@ def add_export_arguments(parser):
     parser.add_argument("--html", type=Path, default=Path("pipeline/dist/lernpfad.html"))
     parser.add_argument("--materials", type=Path, default=Path("pipeline/dist/materialien.json"))
     parser.add_argument("--material-dir", type=Path, default=Path("pipeline/dist/material"))
+    parser.add_argument("--data-dir", type=Path, default=Path("pipeline/dist/data"))
 
 
 def build_parser():
@@ -214,7 +231,7 @@ def main(argv=None):
     args = build_parser().parse_args(argv)
     try:
         if args.command == "local-export":
-            output = create_local_export(args.html, args.materials, args.output, args.material_dir)
+            output = create_local_export(args.html, args.materials, args.output, args.material_dir, args.data_dir)
             print(f"Lokale Schulversion geschrieben: {output}")
             return 0
 
@@ -245,16 +262,18 @@ def main(argv=None):
             return 0
 
         materials = load_materialien(args.materials)
+        lade_fach_skripte(args.data_dir)  # prüft, dass die Fachdaten gebaut wurden
         html = school_html(args.html.read_text(encoding="utf-8"), materials)
         client = client_from_env()
         client.upload_bytes("lernpfad.html", html.encode("utf-8"), "text/html; charset=utf-8")
+        anzahl_daten = client.upload_directory(args.data_dir, "data")
         client.upload_bytes(
             "materialien.json",
             json.dumps(materials, ensure_ascii=False, indent=2).encode("utf-8"),
             "application/json; charset=utf-8",
         )
         count = client.upload_directory(args.material_dir, "material")
-        print(f"Nextcloud-Export abgeschlossen: lernpfad.html, materialien.json, {count} Mediendateien.")
+        print(f"Nextcloud-Export abgeschlossen: lernpfad.html, data/ ({anzahl_daten} Dateien), materialien.json, {count} Mediendateien.")
         return 0
     except (NextcloudError, OSError, ValueError) as error:
         print(f"Fehler: {error}", file=sys.stderr)

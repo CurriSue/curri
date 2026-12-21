@@ -2,6 +2,7 @@ import json
 import re
 import shutil
 import subprocess
+import zipfile
 from pathlib import Path
 
 import pytest
@@ -64,6 +65,23 @@ def test_baseline_build(tmp_path):
     assert "Physik" in html
     assert "folgt" in html
 
+    # Fachinhalte werden nicht mehr in die HTML eingebettet, sondern liegen
+    # als nachladbare Dateien unter dist/data/.
+    informatik = json.loads((pipeline / "data/informatik.json").read_text(encoding="utf-8"))
+    lernziel_titel = informatik["lernbereiche"][0]["lernziele"][0]["titel"]
+    assert lernziel_titel not in html
+    fachdatei = pipeline / "dist/data/informatik.js"
+    assert fachdatei.exists()
+    assert lernziel_titel in fachdatei.read_text(encoding="utf-8")
+    assert (pipeline / "dist/data/index.js").exists()
+
+    with zipfile.ZipFile(pipeline / "dist/lernpfad.zip") as archiv:
+        assert set(archiv.namelist()) >= {
+            "lernpfad.html",
+            "data/informatik.js",
+            "data/index.js",
+        }
+
 
 def test_build_rejects_invalid_subject_without_output(tmp_path):
     pipeline = copy_pipeline(tmp_path)
@@ -77,6 +95,7 @@ def test_build_rejects_invalid_subject_without_output(tmp_path):
     assert result.returncode != 0
     assert "lernbereiche" in result.stdout + result.stderr
     assert not (pipeline / "dist/lernpfad.html").exists()
+    assert not (pipeline / "dist/data").exists()
 
 
 def test_built_html_javascript_has_valid_syntax(tmp_path):
@@ -96,3 +115,37 @@ def test_built_html_javascript_has_valid_syntax(tmp_path):
     )
 
     assert check.returncode == 0, check.stdout + check.stderr
+
+    for datei in sorted((pipeline / "dist/data").glob("*.js")):
+        check = subprocess.run(
+            ["node", "-e", "new Function(require('fs').readFileSync(0, 'utf8'))"],
+            input=datei.read_text(encoding="utf-8"),
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        assert check.returncode == 0, f"{datei.name}: {check.stdout + check.stderr}"
+
+
+def test_id_index_deckt_alle_deep_link_ids_ab(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+    result = run_build(pipeline)
+    assert result.returncode == 0, result.stdout + result.stderr
+
+    roh = (pipeline / "dist/data/index.js").read_text(encoding="utf-8").strip()
+    praefix = "window.CURRI_ID_INDEX = "
+    assert roh.startswith(praefix) and roh.endswith(";")
+    index = json.loads(roh[len(praefix):-1])
+
+    for path in sorted((PIPELINE / "data").glob("*.json")):
+        fach_id = path.stem
+        daten = json.loads(path.read_text(encoding="utf-8"))
+        for bereich in daten["lernbereiche"]:
+            for lernziel in bereich["lernziele"]:
+                assert index[lernziel["id"]] == fach_id
+                for unterziel in lernziel["unterziele"]:
+                    assert index[unterziel["id"]] == fach_id
+                    for unterunterziel in unterziel.get("unterunterziele", []):
+                        assert index[unterunterziel["id"]] == fach_id
+        for kompetenz in daten.get("kompetenzen", []):
+            assert index[kompetenz["id"]] == fach_id

@@ -24,6 +24,19 @@ uv run pytest
 uv run agents info
 ```
 
+## Build-Ausgabe
+
+`python3 pipeline/build.py` prüft alle Fachdaten und schreibt:
+
+- `dist/lernpfad.html` — die Seite mit dem Fächer-Register, ohne Fachinhalte
+- `dist/data/<fach>.js` — Fachdaten, werden beim Öffnen eines Fachs nachgeladen
+- `dist/data/index.js` — ID-Index für Deep-Links (`#/ziel`, `#/uebung`, `#/kompetenz`)
+- `dist/lernpfad.zip` — HTML plus `data/`-Ordner zum Ausliefern
+
+Die „Schulversion“ bleibt eine einzelne HTML-Datei: `local-export` bettet die
+Fachdaten ein, der Export-Button im Browser lädt sie vorher und bettet sie ein.
+Der Nextcloud-Export lädt den `data/`-Ordner mit hoch.
+
 ## Schulmaterial und Nextcloud
 
 Die Erarbeitung-/Übungsseite enthält Materialsuche und eine lokale Materialverwaltung. MUNDO erhält automatisch Suchbegriffe; für MeSax wird der Lehrkontext kopiert, da kein öffentlicher Deep Link bekannt ist. Die Schulversion kann als HTML exportiert oder mit `pipeline/nextcloud.py` erstellt werden.
@@ -58,6 +71,9 @@ Schulversion, Materialdaten und Mediendateien nach Nextcloud exportieren:
 ```bash
 python3 pipeline/nextcloud.py export
 ```
+
+Der Export lädt `lernpfad.html`, den `data/`-Ordner mit den Fachdaten,
+`materialien.json` und die Mediendateien hoch.
 
 Die Standarddateien liegen unter `pipeline/dist/`; Mediendateien werden unter `material/` abgelegt. Nextcloud benötigt HTTPS und einen WebDAV-Zugang mit App-Passwort.
 

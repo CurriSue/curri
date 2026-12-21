@@ -10,7 +10,10 @@ Quellen:
   template/shell.html   HTML + CSS + JS, enthält den Marker /*__FAECHER__*/
 
 Ziel:
-  dist/lernpfad.html    fertige, eigenständige Seite
+  dist/lernpfad.html    Seite mit Fächer-Register, ohne Fachinhalte
+  dist/data/<fach>.js   Fachdaten, werden beim Öffnen eines Fachs nachgeladen
+  dist/data/index.js    ID-Index für Deep-Links (#/ziel, #/uebung, #/kompetenz)
+  dist/lernpfad.zip     HTML plus data/-Ordner zum Ausliefern
 
 Das Skript prüft die Daten und bricht bei strukturellen Fehlern ab, damit
 kein unvollständiger Datensatz in die Auslieferung gerät.
@@ -19,12 +22,16 @@ import io
 import json
 import os
 import sys
+import zipfile
 
 BASIS = os.path.dirname(os.path.abspath(__file__))
 REGISTER = os.path.join(BASIS, "faecher.json")
 DATEN = os.path.join(BASIS, "data")
 VORLAGE = os.path.join(BASIS, "template", "shell.html")
-ZIEL = os.path.join(BASIS, "dist", "lernpfad.html")
+DIST = os.path.join(BASIS, "dist")
+DATEN_OUT = os.path.join(DIST, "data")
+ZIEL = os.path.join(DIST, "lernpfad.html")
+ZIP_ZIEL = os.path.join(DIST, "lernpfad.zip")
 MARKER = "/*__FAECHER__*/[]"
 
 # Operatoren des sächsischen Lehrplans (Grundlagenteil).
@@ -95,10 +102,10 @@ def pruefe_fach(fach, daten, fehler, warnungen, ids):
             if not ziel.get("id"):
                 fehler.append("%s / %s: Lernziel ohne id (%s)" % (name, bname, zname))
             if not isinstance(ziel.get("unterziele"), list):
-                fehler.append("%s / %s: 'unterziele' fehlt" % (name, zname))
+                fehler.append("%s / %s: 'unterziele' fehlt" % (name, bname, zname))
             if ziel.get("operator") not in OPERATOREN:
                 warnungen.append("%s / %s: Operator %r nicht in der Liste" % (
-                    name, zname, ziel.get("operator")))
+                    name, bname, ziel.get("operator")))
 
             for kennung in [ziel.get("id")] + [
                 u.get("id") for u in ziel.get("unterziele", [])
@@ -126,7 +133,7 @@ def pruefe_fach(fach, daten, fehler, warnungen, ids):
         stufen_ids = [stufe.get("id") for stufe in daten.get("stufen", [])]
         if kompetenz.get("stufe") and stufen_ids and kompetenz["stufe"] not in stufen_ids:
             warnungen.append("%s: Kompetenz in Stufe %r, die es nicht gibt" % (
-                name, kompetenz["stufe"]))
+                name, kompetenz.get("stufe")))
 
     return {
         "klassen": klassen,
@@ -138,9 +145,84 @@ def pruefe_fach(fach, daten, fehler, warnungen, ids):
     }
 
 
+def js_sicher(objekt):
+    """JSON so in Skripte/HTML einbetten, dass kein Script-Breakout möglich ist."""
+    text = json.dumps(objekt, ensure_ascii=False)
+    return text.replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
+
+
 def js_array(faecher):
-    text = json.dumps(faecher, ensure_ascii=False, indent=2)
+    text = js_sicher(faecher)
     return "\n".join("  " + zeile for zeile in text.split("\n"))
+
+
+def fach_basis(eintrag):
+    return {
+        "id": eintrag["id"],
+        "titel": eintrag["titel"],
+        "schulart": eintrag.get("schulart", "Oberschule Sachsen"),
+        "icon": eintrag["icon"],
+        "verfuegbar": False,
+    }
+
+
+def fach_objekt(eintrag, daten):
+    """Vollständiges Fachobjekt für die nachzuladende Daten-Datei."""
+    fach = fach_basis(eintrag)
+    fach["verfuegbar"] = True
+    for feld in ("stufen", "kompetenzen", "lernbereiche"):
+        if feld in daten:
+            fach[feld] = daten[feld]
+    return fach
+
+
+def ableite_stufen(lernbereiche):
+    """Stufen wie im Frontend aus den Lernbereichen ableiten."""
+    stufen = []
+    gesehen = set()
+    for bereich in lernbereiche:
+        stufe = bereich.get("stufe")
+        if stufe and stufe not in gesehen:
+            gesehen.add(stufe)
+            stufen.append({"id": stufe, "titel": "Klasse %s" % stufe})
+    return stufen
+
+
+def fach_zusammenfassung(eintrag, daten, kennzahlen):
+    """Nur die Angaben für die Fächerliste; die Inhalte werden nachgeladen."""
+    lernbereiche = daten.get("lernbereiche") or []
+    fach = fach_basis(eintrag)
+    fach.update({
+        "verfuegbar": True,
+        "stufen": daten.get("stufen") or ableite_stufen(lernbereiche),
+        "pflicht": kennzahlen["pflicht"],
+        "wahl": kennzahlen["wahl"],
+        "ziele": kennzahlen["ziele"],
+        "hatInhalte": bool(lernbereiche),
+    })
+    return fach
+
+
+def id_index(fach_id, daten):
+    """Alle IDs, über die Deep-Links das Fach erreichen, mapped auf die Fach-ID."""
+    index = {}
+    for bereich in daten.get("lernbereiche") or []:
+        for lernziel in bereich.get("lernziele") or []:
+            index[lernziel["id"]] = fach_id
+            for unterziel in lernziel.get("unterziele") or []:
+                index[unterziel["id"]] = fach_id
+                for unterunterziel in unterziel.get("unterunterziele") or []:
+                    index[unterunterziel["id"]] = fach_id
+    for kompetenz in daten.get("kompetenzen") or []:
+        index[kompetenz["id"]] = fach_id
+    return index
+
+
+def schreibe_fachdatei(fach_id, objekt):
+    inhalt = "window.CURRI_DATA = window.CURRI_DATA || {};\n"
+    inhalt += "window.CURRI_DATA[%s] = %s;\n" % (json.dumps(fach_id), js_sicher(objekt))
+    with io.open(os.path.join(DATEN_OUT, fach_id + ".js"), "w", encoding="utf-8") as datei:
+        datei.write(inhalt)
 
 
 def main():
@@ -149,7 +231,7 @@ def main():
         sys.exit("faecher.json muss eine Liste sein.")
 
     fehler, warnungen, ids = [], [], {}
-    faecher, bericht = [], []
+    faecher, fachdateien, index, bericht = [], {}, {}, []
 
     for eintrag in register:
         for feld in ("id", "titel", "icon"):
@@ -159,28 +241,20 @@ def main():
             fehler.append("Fach doppelt im Register: %s" % eintrag["id"])
             continue
 
-        fach = {
-            "id": eintrag["id"],
-            "titel": eintrag["titel"],
-            "schulart": eintrag.get("schulart", "Oberschule Sachsen"),
-            "icon": eintrag["icon"],
-            "verfuegbar": False,
-            "lernbereiche": [],
-        }
-
         pfad = os.path.join(DATEN, eintrag["id"] + ".json")
         if os.path.exists(pfad):
             daten = lies(pfad)
             kennzahlen = pruefe_fach(eintrag, daten, fehler, warnungen, ids)
-            fach["verfuegbar"] = True
-            for feld in ("stufen", "kompetenzen", "lernbereiche"):
-                if feld in daten:
-                    fach[feld] = daten[feld]
             bericht.append((eintrag["titel"], kennzahlen))
+            if kennzahlen is not None:
+                faecher.append(fach_zusammenfassung(eintrag, daten, kennzahlen))
+                fachdateien[eintrag["id"]] = fach_objekt(eintrag, daten)
+                index.update(id_index(eintrag["id"], daten))
+            else:
+                faecher.append(fach_basis(eintrag))
         else:
+            faecher.append(fach_basis(eintrag))
             bericht.append((eintrag["titel"], None))
-
-        faecher.append(fach)
 
     # ---------------------------------------------------------------- Bericht
     print("Fach                     Klassen    P+W  Lernziele  Bloecke  Kompetenzen")
@@ -215,10 +289,24 @@ def main():
         sys.exit("Marker %s muss genau einmal in der Vorlage stehen." % MARKER)
 
     html = vorlage.replace(MARKER, js_array(faecher))
-    if not os.path.isdir(os.path.dirname(ZIEL)):
-        os.makedirs(os.path.dirname(ZIEL))
+    if not os.path.isdir(DATEN_OUT):
+        os.makedirs(DATEN_OUT)
+    for alt in os.listdir(DATEN_OUT):
+        if alt.endswith(".js"):
+            os.remove(os.path.join(DATEN_OUT, alt))
+
     with io.open(ZIEL, "w", encoding="utf-8") as datei:
         datei.write(html)
+    for fach_id, objekt in fachdateien.items():
+        schreibe_fachdatei(fach_id, objekt)
+    with io.open(os.path.join(DATEN_OUT, "index.js"), "w", encoding="utf-8") as datei:
+        datei.write("window.CURRI_ID_INDEX = %s;\n" % js_sicher(index))
+
+    with zipfile.ZipFile(ZIP_ZIEL, "w", zipfile.ZIP_DEFLATED) as archiv:
+        archiv.write(ZIEL, "lernpfad.html")
+        for name in sorted(os.listdir(DATEN_OUT)):
+            if name.endswith(".js"):
+                archiv.write(os.path.join(DATEN_OUT, name), "data/" + name)
 
     print("\nGeschrieben: %s (%d KB, %d Fächer, %d mit Inhalten)" % (
         os.path.relpath(ZIEL, BASIS),
@@ -226,6 +314,9 @@ def main():
         len(faecher),
         sum(1 for f in faecher if f["verfuegbar"]),
     ))
+    print("Fachdaten: %s (%d Fachdateien + index.js)" % (
+        os.path.relpath(DATEN_OUT, BASIS), len(fachdateien)))
+    print("Archiv: %s" % os.path.relpath(ZIP_ZIEL, BASIS))
 
 
 if __name__ == "__main__":
