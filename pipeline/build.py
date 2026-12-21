@@ -10,10 +10,11 @@ Quellen:
   template/shell.html   HTML + CSS + JS, enthält den Marker /*__FAECHER__*/
 
 Ziel:
-  dist/lernpfad.html    Seite mit Fächer-Register, ohne Fachinhalte
-  dist/data/<fach>.js   Fachdaten, werden beim Öffnen eines Fachs nachgeladen
-  dist/data/index.js    ID-Index für Deep-Links (#/ziel, #/uebung, #/kompetenz)
-  dist/lernpfad.zip     HTML plus data/-Ordner zum Ausliefern
+  dist/lernpfad.html           Seite mit Fächer-Register, ohne Fachinhalte
+  dist/data/<fach>.js          Fachdaten, werden beim Öffnen eines Fachs nachgeladen
+  dist/data/index.js           ID-Index für Deep-Links (#/ziel, #/uebung, #/kompetenz)
+  dist/lernpfad.zip            HTML plus data/-Ordner zum Ausliefern
+  dist/lernpfad-standalone.html  Eigenständige Einzeldatei mit allen Daten eingebettet
 
 Das Skript prüft die Daten und bricht bei strukturellen Fehlern ab, damit
 kein unvollständiger Datensatz in die Auslieferung gerät.
@@ -32,7 +33,9 @@ DIST = os.path.join(BASIS, "dist")
 DATEN_OUT = os.path.join(DIST, "data")
 ZIEL = os.path.join(DIST, "lernpfad.html")
 ZIP_ZIEL = os.path.join(DIST, "lernpfad.zip")
+STANDALONE_ZIEL = os.path.join(DIST, "lernpfad-standalone.html")
 MARKER = "/*__FAECHER__*/[]"
+APP_MARKER = '<div id="app"></div>'
 
 # Operatoren des sächsischen Lehrplans (Grundlagenteil).
 OPERATOREN = [
@@ -225,6 +228,27 @@ def schreibe_fachdatei(fach_id, objekt):
         datei.write(inhalt)
 
 
+def schreibe_standalone(html, fachdateien, index):
+    """Eigenständige Einzeldatei: Index und alle Fachdaten fest eingebettet.
+
+    Diese Version lädt keine externen Dateien und funktioniert auch beim
+    Öffnen per Doppelklick (file://), etwa in Browsern, die das Nachladen
+    lokaler Skripte blockieren.
+    """
+    teile = ["<script>window.CURRI_ID_INDEX = %s;</script>" % js_sicher(index)]
+    for fach_id, objekt in fachdateien.items():
+        teile.append(
+            "<script>window.CURRI_DATA = window.CURRI_DATA || {};\n"
+            "window.CURRI_DATA[%s] = %s;</script>" % (json.dumps(fach_id), js_sicher(objekt))
+        )
+    if APP_MARKER not in html:
+        sys.exit("Marker %s fehlt in der HTML." % APP_MARKER)
+    # Erste Vorkommen ist das echte div im Body; weitere Treffer stecken in JS-Strings.
+    eigenstaendig = html.replace(APP_MARKER, APP_MARKER + "".join(teile), 1)
+    with io.open(STANDALONE_ZIEL, "w", encoding="utf-8") as datei:
+        datei.write(eigenstaendig)
+
+
 def main():
     register = lies(REGISTER)
     if not isinstance(register, list):
@@ -308,6 +332,8 @@ def main():
             if name.endswith(".js"):
                 archiv.write(os.path.join(DATEN_OUT, name), "data/" + name)
 
+    schreibe_standalone(html, fachdateien, index)
+
     print("\nGeschrieben: %s (%d KB, %d Fächer, %d mit Inhalten)" % (
         os.path.relpath(ZIEL, BASIS),
         len(html.encode("utf-8")) // 1024,
@@ -317,6 +343,7 @@ def main():
     print("Fachdaten: %s (%d Fachdateien + index.js)" % (
         os.path.relpath(DATEN_OUT, BASIS), len(fachdateien)))
     print("Archiv: %s" % os.path.relpath(ZIP_ZIEL, BASIS))
+    print("Eigenständige Einzeldatei: %s" % os.path.relpath(STANDALONE_ZIEL, BASIS))
 
 
 if __name__ == "__main__":

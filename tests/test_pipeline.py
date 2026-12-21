@@ -82,6 +82,13 @@ def test_baseline_build(tmp_path):
             "data/index.js",
         }
 
+    # Eigenständige Einzeldatei mit allen Daten eingebettet.
+    standalone = pipeline / "dist/lernpfad-standalone.html"
+    assert standalone.exists()
+    standalone_html = standalone.read_text(encoding="utf-8")
+    assert 'window.CURRI_DATA["informatik"]' in standalone_html
+    assert "window.CURRI_ID_INDEX" in standalone_html
+
 
 def test_build_rejects_invalid_subject_without_output(tmp_path):
     pipeline = copy_pipeline(tmp_path)
