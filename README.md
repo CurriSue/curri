@@ -32,6 +32,7 @@ uv run agents info
 - `dist/data/<fach>.js` — Fachdaten, werden beim Öffnen eines Fachs nachgeladen
 - `dist/data/index.js` — ID-Index für Deep-Links (`#/ziel`, `#/uebung`, `#/kompetenz`)
 - `dist/lernpfad.zip` — HTML plus `data/`-Ordner zum Ausliefern
+- `dist/lernpfad-standalone.html` — eigenständige Einzeldatei mit allen Daten eingebettet (Doppelklick, ohne externe Ladungen)
 
 Die „Schulversion“ bleibt eine einzelne HTML-Datei: `local-export` bettet die
 Fachdaten ein, der Export-Button im Browser lädt sie vorher und bettet sie ein.
