@@ -1735,7 +1735,7 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
       '<div class="material-actions">' +
       '<a class="button" href="' + esc(mundo) + '" target="_blank" rel="noopener noreferrer">MUNDO suchen</a>' +
       '<button type="button" class="button" data-material-action="mesax" data-block-id="' + blockId + '">MeSax Kontext</button>' +
-      '<button type="button" class="button button--primary" data-material-action="add" data-block-id="' + blockId + '">Material hinzufügen</button>' +
+      '<button type="button" class="button" data-material-action="ki-vorschlag" data-block-id="' + blockId + '">KI-Vorschlag</button>' +
       '</div>' +
       '<p class="meta mt-2">MUNDO-Suche: ' + esc(query) + '</p>' +
       materialList(fund.block.id) +
@@ -1799,6 +1799,22 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
     copyText(materialContext(fund));
     window.open("https://mediathek.mesax.de/", "_blank", "noopener,noreferrer");
     showMaterialStatus("Der Lehrkontext wurde zum Einfügen in die MeSax-Suche kopiert.");
+  }
+
+  function openKiVorschlag(blockId) {
+    var fund = findBlock(blockId);
+    if (!fund) return;
+    var lehrplan = curriculumMarkdown(fund.fach, { type: "fach" });
+    if (!lehrplan) {
+      showMaterialStatus("Der Fachlehrplan konnte nicht geladen werden.");
+      return;
+    }
+    var prompt = lehrplan +
+      "\n\nErstelle eine Erarbeitung sowie Übungen für das Lernziel " +
+      fund.lernziel.titel +
+      ". Erarbeitung und Übungen müssen zum Lehrplan passen.";
+    window.open("https://ais-chat.schule/?prompt=" + encodeURIComponent(prompt), "_blank", "noopener,noreferrer");
+    showMaterialStatus("KI-Vorschlag wird in ais-chat.schule geöffnet.");
   }
 
   function downloadFile(content, filename, type) {
@@ -2015,6 +2031,7 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
     var action = trigger.getAttribute("data-material-action");
     if (action === "add") openMaterialDialog(trigger.getAttribute("data-block-id"));
     if (action === "mesax") openMesax(trigger.getAttribute("data-block-id"));
+    if (action === "ki-vorschlag") openKiVorschlag(trigger.getAttribute("data-block-id"));
     if (action === "cancel") closeMaterialDialog();
     if (action === "export") exportSchoolVersion();
     if (action === "delete") {
