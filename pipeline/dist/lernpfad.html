@@ -56,6 +56,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
+    width: 100%;
     height: 60px;
     padding: 0 16px;
     margin: 0 auto;
@@ -1093,7 +1094,7 @@
       ? breadcrumbsHtml(options.breadcrumbs)
       : back + '<h1 class="apptitle" title="' + esc(options.title) + '">' + esc(options.title) + "</h1>";
     return (
-      '<header class="topbar"><div class="topbar-inner ' + options.width + '">' +
+      '<header class="topbar"><div class="topbar-inner">' +
       schulartSelect +
       navigation +
       "</div></header>"
@@ -1113,6 +1114,12 @@
     });
   }
 
+  function schulartFuerFach(fach) {
+    return SCHULARTEN.filter(function (schulart) {
+      return schulart.register === fach.schulart || schulart.titel === fach.schulart;
+    })[0] || findSchulart(STANDARD_SCHULART);
+  }
+
   function breadcrumbsHtml(eintraege) {
     return '<nav class="breadcrumbs" aria-label="Breadcrumbs">' + eintraege.map(function (eintrag, index) {
       var trennzeichen = index ? '<span class="breadcrumb-separator" aria-hidden="true">&lt;</span>' : "";
@@ -1129,7 +1136,12 @@
 
   function fachBreadcrumbs(fach, stufe, bereich) {
     var fachHref = "#/fach/" + encodeURIComponent(fach.id);
-    var eintraege = [{ titel: fach.titel, href: fachHref }];
+    var schulart = schulartFuerFach(fach);
+    var faecherHref = schulart.id === STANDARD_SCHULART ? "#/" : "#/schulart/" + encodeURIComponent(schulart.id);
+    var eintraege = [
+      { titel: "Fächer", href: faecherHref },
+      { titel: fach.titel, href: fachHref }
+    ];
     if (stufe) {
       var stufeHref = fachHref + "/" + encodeURIComponent(stufe);
       eintraege.push({ titel: stufeTitel(fach, stufe), href: stufeHref });
@@ -1285,7 +1297,7 @@
     return {
       title: fach.titel + (gewaehlt ? " \u00b7 " + gewaehlt.titel : ""),
       html:
-        topbar({ title: fach.titel, width: "wide", breadcrumbs: fachBreadcrumbs(fach, gewaehlt ? gewaehlt.id : null) }) +
+        topbar({ title: fach.titel, width: "wide", schulart: schulartFuerFach(fach), breadcrumbs: fachBreadcrumbs(fach, gewaehlt ? gewaehlt.id : null) }) +
         '<main class="main wide">' +
         '<p class="meta">' + esc(fach.schulart) + " \u00b7 " + esc(zaehler) + "</p>" +
         '<nav class="klassentabs" style="--tabcount:' + Math.min(stufen.length, 9) + '" aria-label="Klassenstufe w\u00e4hlen">' + tabs + "</nav>" +
@@ -1339,6 +1351,7 @@
         topbar({
           title: title,
           width: "narrow",
+          schulart: schulartFuerFach(fund.fach),
           breadcrumbs: fachBreadcrumbs(fund.fach, bereich.stufe, bereich)
         }) +
         '<main class="main narrow">' +
@@ -1633,6 +1646,7 @@
         topbar({
           title: title,
           width: "narrow",
+          schulart: schulartFuerFach(fund.fach),
           breadcrumbs: fachBreadcrumbs(fund.fach, fund.bereich.stufe, fund.bereich).concat([
             { titel: fund.lernziel.titel, href: "#/ziel/" + encodeURIComponent(fund.lernziel.id) },
             { titel: titel }
@@ -1679,6 +1693,7 @@
         topbar({
           title: "Kompetenz",
           width: "narrow",
+          schulart: schulartFuerFach(fund.fach),
           breadcrumbs: fachBreadcrumbs(fund.fach, fund.stufe).concat([
             { titel: kompetenz.titel }
           ])
