@@ -67,6 +67,21 @@
     text-overflow: ellipsis;
     white-space: nowrap;
   }
+  .school-select {
+    flex: 0 1 260px;
+    min-width: 0;
+    min-height: 40px;
+    margin-right: 4px;
+    padding: 4px 8px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: var(--card);
+    color: var(--foreground);
+    font: inherit;
+    font-size: 15px;
+    cursor: pointer;
+  }
+  .school-select:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
   .back {
     display: inline-flex;
     align-items: center;
@@ -455,6 +470,29 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
      Aktuell befüllt: Klasse 7, Lernbereich 2 "Repräsentation von Daten".
      --------------------------------------------------------------- */
   var FAECHER =   [{"id": "informatik", "titel": "Informatik", "schulart": "Oberschule Sachsen", "icon": "code", "verfuegbar": true, "stufen": [{"id": "7", "titel": "Klasse 7", "klassen": [7]}, {"id": "8", "titel": "Klasse 8", "klassen": [8]}, {"id": "9", "titel": "Klasse 9", "klassen": [9]}, {"id": "10", "titel": "Klasse 10", "klassen": [10]}], "pflicht": 8, "wahl": 12, "ziele": 40, "hatInhalte": true}, {"id": "mathematik", "titel": "Mathematik", "schulart": "Oberschule Sachsen", "icon": "math", "verfuegbar": true, "stufen": [{"id": "5", "titel": "Klasse 5"}, {"id": "6", "titel": "Klasse 6"}, {"id": "hs-7", "titel": "Klasse 7 (HS)"}, {"id": "hs-8", "titel": "Klasse 8 (HS)"}, {"id": "hs-9", "titel": "Klasse 9 (HS)"}, {"id": "rs-7", "titel": "Klasse 7 (RS)"}, {"id": "rs-8", "titel": "Klasse 8 (RS)"}, {"id": "rs-9", "titel": "Klasse 9 (RS)"}, {"id": "rs-10", "titel": "Klasse 10 (RS)"}], "pflicht": 40, "wahl": 27, "ziele": 194, "hatInhalte": true}, {"id": "deutsch", "titel": "Deutsch", "schulart": "Oberschule Sachsen", "icon": "book", "verfuegbar": true, "stufen": [{"id": "5", "titel": "Klasse 5", "klassen": [5]}, {"id": "6", "titel": "Klasse 6", "klassen": [6]}, {"id": "hs-7", "titel": "Klasse 7 (HS)", "klassen": [7]}, {"id": "hs-8", "titel": "Klasse 8 (HS)", "klassen": [8]}, {"id": "hs-9", "titel": "Klasse 9 (HS)", "klassen": [9]}, {"id": "rs-7", "titel": "Klasse 7 (RS)", "klassen": [7]}, {"id": "rs-8", "titel": "Klasse 8 (RS)", "klassen": [8]}, {"id": "rs-9", "titel": "Klasse 9 (RS)", "klassen": [9]}, {"id": "rs-10", "titel": "Klasse 10 (RS)", "klassen": [10]}], "pflicht": 51, "wahl": 27, "ziele": 274, "hatInhalte": true}, {"id": "englisch", "titel": "Englisch", "schulart": "Oberschule Sachsen", "icon": "languages", "verfuegbar": true, "stufen": [{"id": "kl5-6", "titel": "Klasse 5/6", "klassen": [5, 6]}, {"id": "hs-7-9", "titel": "Klasse 7–9 (HS)", "klassen": [7, 8, 9], "gang": "HS"}, {"id": "rs-7-8", "titel": "Klasse 7/8 (RS)", "klassen": [7, 8], "gang": "RS"}, {"id": "rs-9-10", "titel": "Klasse 9/10 (RS)", "klassen": [9, 10], "gang": "RS"}], "pflicht": 40, "wahl": 20, "ziele": 244, "hatInhalte": true}, {"id": "physik", "titel": "Physik", "schulart": "Oberschule Sachsen", "icon": "atom", "verfuegbar": true, "stufen": [{"id": "6", "titel": "Klasse 6", "klassen": [6]}, {"id": "hs-7", "titel": "Klasse 7 (HS)", "klassen": [7]}, {"id": "rs-7", "titel": "Klasse 7 (RS)", "klassen": [7]}, {"id": "hs-8", "titel": "Klasse 8 (HS)", "klassen": [8]}, {"id": "rs-8", "titel": "Klasse 8 (RS)", "klassen": [8]}, {"id": "hs-9", "titel": "Klasse 9 (HS)", "klassen": [9]}, {"id": "rs-9", "titel": "Klasse 9 (RS)", "klassen": [9]}, {"id": "rs-10", "titel": "Klasse 10 (RS)", "klassen": [10]}], "pflicht": 29, "wahl": 24, "ziele": 115, "hatInhalte": true}, {"id": "biologie", "titel": "Biologie", "schulart": "Oberschule Sachsen", "icon": "leaf", "verfuegbar": true, "stufen": [{"id": "5", "titel": "Klasse 5"}, {"id": "6", "titel": "Klasse 6"}, {"id": "7", "titel": "Klasse 7"}, {"id": "8", "titel": "Klasse 8"}, {"id": "9", "titel": "Klasse 9"}, {"id": "10", "titel": "Klasse 10"}], "pflicht": 17, "wahl": 18, "ziele": 95, "hatInhalte": true}, {"id": "geographie", "titel": "Geographie", "schulart": "Oberschule Sachsen", "icon": "globe", "verfuegbar": true, "stufen": [{"id": "5", "titel": "Klasse 5", "klassen": [5]}, {"id": "6", "titel": "Klasse 6", "klassen": [6]}, {"id": "7", "titel": "Klasse 7", "klassen": [7]}, {"id": "8", "titel": "Klasse 8", "klassen": [8]}, {"id": "9", "titel": "Klasse 9", "klassen": [9]}, {"id": "10", "titel": "Klasse 10", "klassen": [10]}], "pflicht": 26, "wahl": 19, "ziele": 116, "hatInhalte": true}, {"id": "geschichte", "titel": "Geschichte", "schulart": "Oberschule Sachsen", "icon": "landmark", "verfuegbar": true, "stufen": [{"id": "5", "titel": "Klasse 5", "klassen": [5]}, {"id": "6", "titel": "Klasse 6", "klassen": [6]}, {"id": "7", "titel": "Klasse 7", "klassen": [7]}, {"id": "8", "titel": "Klasse 8", "klassen": [8]}, {"id": "9", "titel": "Klasse 9", "klassen": [9]}, {"id": "10", "titel": "Klasse 10", "klassen": [10]}], "pflicht": 26, "wahl": 6, "ziele": 84, "hatInhalte": true}];
+  var SCHULARTEN = [
+    { id: "kindergarten", titel: "Kindergarten", ebene: 0 },
+    { id: "grundschule", titel: "Grundschule", ebene: 0 },
+    { id: "oberschule", titel: "Oberschule", ebene: 0, register: "Oberschule Sachsen" },
+    { id: "oberschule-hauptschulbildungsgang", titel: "nur Hauptschulbildungsgang", ebene: 1 },
+    { id: "oberschule-realschulbildungsgang", titel: "nur Realschulbildungsgang", ebene: 1 },
+    { id: "gymnasium", titel: "Gymnasium", ebene: 0 },
+    { id: "foerder-lernen", titel: "Föderschule Lernen", ebene: 0 },
+    { id: "foerder-koerper", titel: "Förderschule Körper", ebene: 0 },
+    { id: "foerder-sehen", titel: "Förderschule Sehen", ebene: 0 },
+    { id: "berufliches-gymnasium", titel: "berufliches Gymnasium", ebene: 0 },
+    { id: "berufsschule", titel: "Berufsschule", ebene: 0 },
+    { id: "berufsschule-nach-66", titel: "Berufsschule nach §66", ebene: 1 },
+    { id: "berufsgrundbildung", titel: "Berufsgrundbildung", ebene: 1 },
+    { id: "berufsvorbereitung-ba", titel: "Berufsvorbereitung BA", ebene: 1 },
+    { id: "bvj", titel: "BVJ", ebene: 1 },
+    { id: "duale-berufsausbildung", titel: "duale Berufsausbildung", ebene: 1 },
+    { id: "berufsfachschule", titel: "Berufsfachschule", ebene: 0 },
+    { id: "berufsschule-duale-ba", titel: "Berufsschule duale BA", ebene: 0 },
+    { id: "fachoberschule", titel: "Fachoberschule", ebene: 0 },
+    { id: "fachschule", titel: "Fachschule", ebene: 0 }
+  ];
+  var STANDARD_SCHULART = "oberschule";
   window.CURRI_DATA = window.CURRI_DATA || {};
   window.CURRI_ID_INDEX = window.CURRI_ID_INDEX || null;
   var SCHULMATERIALIEN = window.SCHULMATERIALIEN || [];
@@ -1034,16 +1072,41 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
       ? '<a class="back" href="' + options.back.href + '" aria-label="' + esc(options.back.label) + '">' +
         icon("arrow", 24) + "</a>"
       : "";
+    var schulartSelect = options.schulart
+      ? '<select class="school-select" data-school-select aria-label="Schulart">' +
+        SCHULARTEN.map(function (eintrag) {
+          var indent = eintrag.ebene ? "\u00a0\u00a0\u00a0\u00a0" : "";
+          return '<option value="' + esc(eintrag.id) + '"' +
+            (eintrag.id === options.schulart.id ? " selected" : "") + ">" +
+            esc(indent + eintrag.titel) + "</option>";
+        }).join("") +
+        "</select>"
+      : "";
     return (
       '<header class="topbar"><div class="topbar-inner ' + options.width + '">' +
       back +
+      schulartSelect +
       '<h1 class="apptitle" title="' + esc(options.title) + '">' + esc(options.title) + "</h1>" +
       "</div></header>"
     );
   }
 
-  function viewSubjects() {
-    var rows = FAECHER.map(function (fach) {
+  function findSchulart(schulartId) {
+    return SCHULARTEN.filter(function (schulart) {
+      return schulart.id === schulartId;
+    })[0] || null;
+  }
+
+  function faecherFuerSchulart(schulart) {
+    var registerName = schulart.register || schulart.titel;
+    return FAECHER.filter(function (fach) {
+      return fach.schulart === registerName;
+    });
+  }
+
+  function viewSubjects(schulartId) {
+    var schulart = findSchulart(schulartId) || findSchulart(STANDARD_SCHULART);
+    var rows = faecherFuerSchulart(schulart).map(function (fach) {
       var iconTile =
         '<span class="icon-tile icon--' + fach.icon + '">' + icon(fach.icon, 22) + "</span>";
 
@@ -1075,13 +1138,20 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
       );
     }).join("");
 
+    var inhalt = rows
+      ? '<ul class="subjects">' + rows + "</ul>" +
+        '<p class="hint">Weitere Fächer folgen</p>'
+      : '<div class="dashed">' +
+        '<p class="dashed-title">Noch keine Fachlehrpläne</p>' +
+        '<p class="meta">Für diese Schulart folgen die Fächer.</p>' +
+        "</div>";
+
     return {
-      title: "Fächer",
+      title: "Fächer · " + schulart.titel,
       html:
-        topbar({ title: "Fächer", width: "medium" }) +
+        topbar({ title: "Fächer", width: "medium", schulart: schulart }) +
         '<main class="main medium">' +
-        '<ul class="subjects">' + rows + "</ul>" +
-        '<p class="hint">Weitere Fächer folgen</p>' +
+        inhalt +
         "</main>"
     };
   }
@@ -1672,7 +1742,17 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
     });
 
     if (!teile.length) {
-      zeige(viewSubjects());
+      zeige(viewSubjects(STANDARD_SCHULART));
+      return;
+    }
+
+    if (teile[0] === "schulart" && teile[1]) {
+      var schulart = findSchulart(teile[1]);
+      if (!schulart) {
+        zeige(viewNotFound());
+        return;
+      }
+      zeige(viewSubjects(schulart.id));
       return;
     }
 
@@ -1728,9 +1808,15 @@ window.CURRI_DATA["geschichte"] = {"id": "geschichte", "titel": "Geschichte", "s
     });
   }
 
+  function handleSchoolChange(event) {
+    if (!event.target.matches || !event.target.matches("[data-school-select]")) return;
+    window.location.hash = "#/schulart/" + encodeURIComponent(event.target.value);
+  }
+
   document.addEventListener("click", handleMaterialClick);
   document.getElementById("material-form").addEventListener("submit", handleMaterialSubmit);
   document.addEventListener("change", handleMaterialChange);
+  document.addEventListener("change", handleSchoolChange);
   window.addEventListener("hashchange", render);
   if (!window.location.hash) window.location.replace("#/");
   render();
