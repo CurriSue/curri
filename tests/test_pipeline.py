@@ -159,6 +159,8 @@ def test_startseite_is_built(tmp_path):
         'href="#/start"',
     ]:
         assert text in html
+    assert 'if (options.start) schulartSelect = "";' in html
+    assert "topbar-navigation" in html
 
 
 def test_build_rejects_invalid_subject_without_output(tmp_path):
