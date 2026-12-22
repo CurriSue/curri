@@ -64,6 +64,7 @@
   }
   .topbar-navigation {
     position: absolute;
+    z-index: 1;
     top: 0;
     bottom: 0;
     left: 50%;
@@ -97,6 +98,7 @@
   .breadcrumb-separator { color: var(--muted-foreground); }
   .school-select {
     position: absolute;
+    z-index: 2;
     top: 50%;
     left: 16px;
     flex: 0 1 160px;
@@ -106,7 +108,7 @@
     transform: translateY(-50%);
     padding: 4px 20px 4px 0;
     border: 0;
-    background: transparent;
+    background: var(--background);
     color: var(--foreground);
     font: inherit;
     font-size: 19px;
@@ -133,6 +135,7 @@
   }
   .home-link {
     position: absolute;
+    z-index: 2;
     top: 50%;
     right: 16px;
     display: inline-flex;
