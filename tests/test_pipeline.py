@@ -139,6 +139,26 @@ def test_breadcrumbs_are_built(tmp_path):
     assert '<div class="topbar-inner">' in html
 
 
+def test_topbar_text_is_not_clipped(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+    result = run_build(pipeline)
+    assert result.returncode == 0, result.stdout + result.stderr
+    html = (pipeline / "dist/lernpfad.html").read_text(encoding="utf-8")
+
+    navigation = re.search(r"  \.topbar-navigation \{(.*?)\}", html, re.DOTALL).group(1)
+    breadcrumbs = re.search(r"  \.breadcrumbs \{(.*?)\}", html, re.DOTALL).group(1)
+    apptitle = re.search(r"  \.apptitle \{(.*?)\}", html, re.DOTALL).group(1)
+
+    assert "position: static" in navigation
+    assert "position: absolute" not in navigation
+    assert "flex-wrap: wrap" in breadcrumbs
+    assert "overflow-x: auto" not in breadcrumbs
+    assert "overflow-wrap: anywhere" in apptitle
+    assert "text-overflow: ellipsis" not in apptitle
+    assert "white-space: nowrap" not in apptitle
+    assert "@media (max-width: 639px)" in html
+
+
 def test_startseite_is_built(tmp_path):
     pipeline = copy_pipeline(tmp_path)
 
