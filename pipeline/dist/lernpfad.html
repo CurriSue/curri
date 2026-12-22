@@ -529,6 +529,62 @@
   .dialog label { display: block; margin-top: 12px; font-size: 15px; font-weight: 600; }
   .dialog input, .dialog select { display: block; width: 100%; margin-top: 4px; padding: 10px; border: 1px solid var(--border); border-radius: 6px; background: var(--card); color: var(--foreground); font: inherit; }
   .dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 20px; }
+
+  .subject-row { display: flex; align-items: center; gap: 6px; }
+  .subject-row .subject { flex: 1 1 auto; min-width: 0; }
+  .curriculum-actions { display: inline-flex; align-items: center; gap: 2px; flex: none; }
+  .icon-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    background: transparent;
+    color: var(--muted-foreground);
+    cursor: pointer;
+  }
+  .icon-button:hover { background: var(--accent); border-color: var(--border-soft); color: var(--foreground); }
+  .icon-button:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+  .icon-button:disabled { cursor: default; opacity: 0.4; }
+  .icon-button:disabled:hover { background: transparent; border-color: transparent; }
+  .section-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+  .section-heading-text { min-width: 0; }
+  .section-heading > .curriculum-actions { margin-top: 2px; }
+  .print-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .print-actions .button { gap: 8px; }
+  .print-view { max-width: 900px; }
+  .print-header { padding-bottom: 20px; border-bottom: 2px solid var(--foreground); margin-bottom: 24px; }
+  .print-title { font-size: 28px; line-height: 1.2; text-wrap: balance; }
+  .print-stufe + .print-stufe { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--border-soft); }
+  .print-kompetenzen { margin-top: 20px; }
+  .print-kompetenz { margin-top: 16px; break-inside: avoid; }
+  .print-kompetenz-titel { font-size: 18px; line-height: 1.35; }
+  .print-bereich { margin-top: 24px; }
+  .print-lernziele { display: flex; flex-direction: column; gap: 12px; margin-top: 12px; }
+  .print-lernziel { break-inside: avoid; }
+  .print-lernziel-titel { font-size: 16px; line-height: 1.35; }
+  .print-unterziele { margin-top: 6px; padding-left: 22px; list-style: disc; }
+  .print-unterziele ul { margin-top: 4px; list-style: circle; }
+  .print-unterziele li { display: list-item; padding-left: 0; }
+  .print-unterziele li::before { content: none; }
+  .print-nachweis { margin-top: 12px; padding: 12px; border: 1px solid var(--border-soft); }
+  .print-nachweis h4 { font-size: 16px; }
+  .print-nachweis p { margin-top: 6px; font-size: 15px; }
+
+  @media print {
+    .topbar, .no-print { display: none !important; }
+    body { font-size: 11pt; line-height: 1.35; }
+    .main { max-width: none; padding: 0; margin: 0; }
+    .print-view { max-width: none; }
+    .print-header { margin-bottom: 18px; }
+    .print-title { font-size: 22pt; }
+    .print-stufe + .print-stufe { break-before: page; margin-top: 0; padding-top: 0; border-top: 0; }
+    .print-kompetenz, .print-lernziel { break-inside: avoid; }
+    .print-unterziele { list-style: disc; }
+  }
 </style>
 </head>
 <body>
@@ -1003,9 +1059,11 @@
 
     return (
       '<section class="mt-8">' +
+      '<div class="section-heading"><div class="section-heading-text">' +
       '<p class="eyebrow">Ziele \u00b7 ' + esc(stufeTitel(fach, stufe)) + "</p>" +
       '<h2 class="h2 mt-1">Kompetenzen</h2>' +
       '<p class="meta mt-1">Die fachlichen Ziele des Lehrplans f\u00fcr diese Klassenstufe. Hinter jeder Kompetenz steckt ein Kompetenznachweis, der sie pr\u00fcft.</p>' +
+      "</div>" + curriculumActions(fach, { type: "stufe", stufe: stufe }) + "</div>" +
       '<ul class="kompetenzen">' + rows + "</ul>" +
       "</section>"
     );
@@ -1159,7 +1217,9 @@
     languages: '<path d="M5 8h12"/><path d="M9 4v4"/><path d="M7 8c0 4-2 7-4 8"/><path d="M11 8c1 4 5 8 9 9"/><path d="M13 19h8"/>',
     atom: '<circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/>',
     leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/>',
-    home: '<path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/>'
+    home: '<path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/>',
+    print: '<path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>',
+    download: '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/>'
   };
 
   function icon(name, size, className) {
@@ -1168,6 +1228,93 @@
       '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" ' +
       'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[name] || ICONS.dot) + "</svg>"
     );
+  }
+
+  function findBereichIn(fach, bereichId) {
+    for (var i = 0; i < (fach.lernbereiche || []).length; i += 1) {
+      if (fach.lernbereiche[i].id === bereichId) return fach.lernbereiche[i];
+    }
+    return null;
+  }
+
+  function curriculumDataAttrs(fach, scope) {
+    var attrs = 'data-fach-id="' + esc(fach.id) + '" data-scope-type="' + esc(scope.type) + '"';
+    if (scope.stufe) attrs += ' data-stufe="' + esc(scope.stufe) + '"';
+    if (scope.bereichId) attrs += ' data-bereich-id="' + esc(scope.bereichId) + '"';
+    return attrs;
+  }
+
+  function curriculumLabels(fach, scope) {
+    if (scope.type === "stufe") {
+      var grade = stufeTitel(fach, scope.stufe);
+      return {
+        print: "Fachlehrplan " + fach.titel + " " + grade + " drucken",
+        download: "Fachlehrplan " + fach.titel + " " + grade + " als .md herunterladen"
+      };
+    }
+    if (scope.type === "bereich") {
+      return { print: "Lernbereich drucken", download: "Lernbereich als .md herunterladen" };
+    }
+    return { print: "Lehrplan drucken", download: "Lehrplan als .md herunterladen" };
+  }
+
+  function curriculumActionTitle(fach, scope, label) {
+    if (scope.type === "bereich") {
+      var bereich = findBereichIn(fach, scope.bereichId);
+      return bereich ? label + ": " + bereich.titel : label;
+    }
+    if (scope.type === "fach") return label + ": " + fach.titel;
+    return label;
+  }
+
+  function curriculumActions(fach, scope, disabled) {
+    var labels = curriculumLabels(fach, scope);
+    var attrs = curriculumDataAttrs(fach, scope);
+    var disabledAttr = disabled ? " disabled" : "";
+    var printTitle = curriculumActionTitle(fach, scope, labels.print);
+    var downloadTitle = curriculumActionTitle(fach, scope, labels.download);
+    return '<div class="curriculum-actions no-print">' +
+      '<button type="button" class="icon-button" data-curriculum-action="print" ' + attrs +
+      ' aria-label="' + esc(printTitle) + '" title="' + esc(printTitle) + '"' + disabledAttr + '>' +
+      icon("print", 18) + "</button>" +
+      '<button type="button" class="icon-button" data-curriculum-action="markdown" ' + attrs +
+      ' aria-label="' + esc(downloadTitle) + '" title="' + esc(downloadTitle) + '"' + disabledAttr + '>' +
+      icon("download", 18) + "</button></div>";
+  }
+
+  function curriculumHash(fachId, scope) {
+    var hash = "#/druck/" + encodeURIComponent(fachId);
+    if (scope.type === "stufe") hash += "/stufe/" + encodeURIComponent(scope.stufe);
+    if (scope.type === "bereich") hash += "/bereich/" + encodeURIComponent(scope.bereichId);
+    return hash;
+  }
+
+  function curriculumScopeFromRoute(teile) {
+    if (teile.length === 2) return { type: "fach" };
+    if (teile.length === 4 && teile[2] === "stufe" && teile[3]) {
+      return { type: "stufe", stufe: teile[3] };
+    }
+    if (teile.length === 4 && teile[2] === "bereich" && teile[3]) {
+      return { type: "bereich", bereichId: teile[3] };
+    }
+    return { type: "invalid" };
+  }
+
+  function curriculumScopeFromTrigger(trigger) {
+    var type = trigger.getAttribute("data-scope-type") || "fach";
+    var scope = { type: type };
+    if (type === "stufe") scope.stufe = trigger.getAttribute("data-stufe");
+    if (type === "bereich") scope.bereichId = trigger.getAttribute("data-bereich-id");
+    return scope;
+  }
+
+  function curriculumBackHash(fach, scope) {
+    if (scope.type === "stufe") return "#/fach/" + encodeURIComponent(fach.id) + "/" + encodeURIComponent(scope.stufe);
+    if (scope.type === "bereich") {
+      var bereich = findBereichIn(fach, scope.bereichId);
+      if (bereich) return "#/fach/" + encodeURIComponent(fach.id) + "/" + encodeURIComponent(bereich.stufe);
+    }
+    return "#/fach/" + encodeURIComponent(fach.id);
   }
 
   /* ---------------------------------------------------------------
@@ -1294,16 +1441,17 @@
     var rows = faecherFuerSchulart(schulart).map(function (fach) {
       var iconTile =
         '<span class="icon-tile icon--' + fach.icon + '">' + icon(fach.icon, 22) + "</span>";
+      var actions = curriculumActions(fach, { type: "fach" }, !fach.verfuegbar);
 
       if (!fach.verfuegbar) {
         return (
-          "<li><div class=\"subject subject--soon\">" + iconTile +
+          '<li class="subject-row"><div class="subject subject--soon">' + iconTile +
           '<span class="subject-text">' +
           '<span class="subject-name">' + esc(fach.titel) + "</span>" +
           '<span class="subject-meta">' + esc(fach.schulart) + "</span>" +
           "</span>" +
           '<span class="badge badge--solid">folgt</span>' +
-          "</div></li>"
+          "</div>" + actions + "</li>"
         );
       }
 
@@ -1312,14 +1460,14 @@
         ? [spanne, "Inhalte folgen"].filter(Boolean).join(" · ")
         : [spanne, bereicheLabelZaehler(fach.pflicht, fach.wahl), fach.ziele ? goalLabel(fach.ziele) : "Lernziele folgen"].filter(Boolean).join(" · ");
       return (
-        "<li><a class=\"subject\" href=\"#/fach/" + encodeURIComponent(fach.id) + "\">" +
+        '<li class="subject-row"><a class="subject" href="#/fach/' + encodeURIComponent(fach.id) + '">' +
         iconTile +
         '<span class="subject-text">' +
         '<span class="subject-name">' + esc(fach.titel) + "</span>" +
         '<span class="subject-meta">' + esc(fach.schulart) + " · " + esc(meta) + "</span>" +
         "</span>" +
         icon("chevron", 20, "chev") +
-        "</a></li>"
+        "</a>" + actions + "</li>"
       );
     }).join("");
 
@@ -1411,10 +1559,14 @@
       return (
         trenner +
         "<section class=\"mt-6\">" +
+        '<div class="section-heading"><div class="section-heading-text">' +
         '<p class="eyebrow">' + esc(bereichKicker(bereich)) +
         (bereich.wahl ? " \u00b7 Wahlcharakter" : "") + "</p>" +
         '<h2 class="h2 mt-1">' + esc(bereich.titel) + "</h2>" +
         '<p class="meta mt-1">' + esc(kennzahlen) + "</p>" +
+        "</div>" + curriculumActions(fach, {
+          type: "bereich", stufe: bereich.stufe, bereichId: bereich.id
+        }) + "</div>" +
         inhalt +
         "</section>"
       );
@@ -1650,6 +1802,143 @@
     window.setTimeout(function () { URL.revokeObjectURL(url); }, 0);
   }
 
+  function markdownHeading(level, text) {
+    return new Array(level + 1).join("#") + " " + text;
+  }
+
+  function markdownNachweis(nachweis, lines, level) {
+    if (!nachweis) return;
+    lines.push(markdownHeading(level, "Kompetenznachweis"), "");
+    if (typeof nachweis === "string") {
+      lines.push(nachweis, "");
+      return;
+    }
+    [
+      ["aufgabe", "Aufgabe"],
+      ["bearbeitung", "Bearbeitung"],
+      ["rueckmeldung", "Rückmeldung"]
+    ].forEach(function (teil) {
+      if (nachweis[teil[0]]) lines.push("**" + teil[1] + ":** " + nachweis[teil[0]], "");
+    });
+  }
+
+  function markdownKompetenz(kompetenz, lines, level) {
+    lines.push(markdownHeading(level, kompetenz.position + ". " + kompetenz.titel), "");
+    if (kompetenz.text) lines.push(kompetenz.text, "");
+    (kompetenz.abschnitte || []).forEach(function (abschnitt) {
+      if (abschnitt.titel) lines.push(markdownHeading(level + 1, abschnitt.titel), "");
+      if (abschnitt.text) lines.push(abschnitt.text, "");
+      if (abschnitt.punkte && abschnitt.punkte.length) {
+        abschnitt.punkte.forEach(function (punkt) { lines.push("- " + punkt); });
+        lines.push("");
+      }
+    });
+    markdownNachweis(kompetenz.nachweis, lines, level + 1);
+  }
+
+  function markdownLernziele(bereich, lines, level) {
+    if (!bereich.lernziele.length) {
+      lines.push("Lernziele folgen.", "");
+      return;
+    }
+    bereich.lernziele.forEach(function (ziel, index) {
+      lines.push(markdownHeading(level, "Lernziel " + (index + 1) + ": " + ziel.titel), "");
+      if (ziel.operator) lines.push("**Operator:** " + ziel.operator, "");
+      if (ziel.unterziele && ziel.unterziele.length) {
+        lines.push(markdownHeading(level + 1, "Unterziele"), "");
+        ziel.unterziele.forEach(function (unterziel) {
+          lines.push("- " + unterziel.titel);
+          (unterziel.unterunterziele || []).forEach(function (unterunterziel) {
+            lines.push("  - " + unterunterziel.titel);
+          });
+        });
+        lines.push("");
+      }
+    });
+  }
+
+  function markdownBereich(bereich, lines, level) {
+    lines.push(markdownHeading(level, bereichKicker(bereich) + ": " + bereich.titel), "");
+    if (bereich.ustd) lines.push("**Unterrichtsstunden:** " + bereich.ustd, "");
+    if (bereich.wahl) lines.push("**Wahlbereich**", "");
+    markdownLernziele(bereich, lines, level + 1);
+  }
+
+  function curriculumMarkdown(fach, scope) {
+    var lines = [];
+    if (scope.type === "bereich") {
+      var bereich = findBereichIn(fach, scope.bereichId);
+      if (!bereich) return null;
+      lines.push("# " + bereichKicker(bereich) + ": " + bereich.titel, "");
+      lines.push("**Fachlehrplan:** " + fach.titel + "  ");
+      lines.push("**Schulart:** " + fach.schulart + "  ");
+      lines.push("**Klassenstufe:** " + stufeTitel(fach, bereich.stufe), "");
+      if (bereich.ustd) lines.push("**Unterrichtsstunden:** " + bereich.ustd, "");
+      if (bereich.wahl) lines.push("**Wahlbereich**", "");
+      markdownLernziele(bereich, lines, 2);
+      return lines.join("\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
+    }
+    if (scope.type !== "fach" && scope.type !== "stufe") return null;
+    if (scope.type === "stufe") {
+      var vorhanden = stufenOf(fach).some(function (stufe) { return stufe.id === scope.stufe; });
+      if (!vorhanden) return null;
+    }
+
+    var title = "Fachlehrplan " + fach.titel;
+    if (scope.type === "stufe") title += " · " + stufeTitel(fach, scope.stufe);
+    lines.push("# " + title, "");
+    lines.push("**Schulart:** " + fach.schulart, "");
+    var stufen = scope.type === "stufe"
+      ? [{ id: scope.stufe, titel: stufeTitel(fach, scope.stufe) }]
+      : stufenOf(fach);
+    stufen.forEach(function (stufe) {
+      lines.push("", markdownHeading(2, stufe.titel || "Klasse " + stufe.id), "");
+      var kompetenzen = kompetenzenInStufe(fach, stufe.id);
+      var bereiche = bereicheInStufe(fach, stufe.id);
+      if (kompetenzen.length) {
+        lines.push("### Kompetenzen", "");
+        kompetenzen.forEach(function (kompetenz) { markdownKompetenz(kompetenz, lines, 4); });
+      }
+      bereiche.forEach(function (bereich) { markdownBereich(bereich, lines, 3); });
+      if (!kompetenzen.length && !bereiche.length) lines.push("Inhalte folgen.", "");
+    });
+    return lines.join("\n").replace(/\n{3,}/g, "\n\n").trim() + "\n";
+  }
+
+  function curriculumFilename(fach, scope) {
+    var parts = ["fachlehrplan", fach.id];
+    if (scope.type === "stufe") parts.push("klasse-" + scope.stufe);
+    if (scope.type === "bereich") parts.push("lernbereich-" + scope.bereichId);
+    return parts.join("-").replace(/[^a-zA-Z0-9äöüÄÖÜß-]+/g, "-") + ".md";
+  }
+
+  function withCurriculumData(fachId, callback) {
+    var zusammenfassung = findFach(fachId);
+    if (!zusammenfassung || !zusammenfassung.verfuegbar) {
+      window.alert("Der Lehrplan ist noch nicht verfügbar.");
+      return;
+    }
+    if (window.CURRI_DATA[fachId]) {
+      callback(window.CURRI_DATA[fachId]);
+      return;
+    }
+    ladeFach(fachId, function (fehler) {
+      if (fehler) window.alert("Der Lehrplan konnte nicht geladen werden.");
+      else callback(window.CURRI_DATA[fachId]);
+    });
+  }
+
+  function downloadCurriculum(fachId, scope) {
+    withCurriculumData(fachId, function (fach) {
+      var markdown = curriculumMarkdown(fach, scope);
+      if (!markdown) {
+        window.alert("Dieser Lehrplan-Abschnitt konnte nicht exportiert werden.");
+        return;
+      }
+      downloadFile(markdown, curriculumFilename(fach, scope), "text/markdown;charset=utf-8");
+    });
+  }
+
   function jsEinbetten(objekt) {
     return JSON.stringify(objekt)
       .replace(/&/g, "\\u0026")
@@ -1849,6 +2138,132 @@
     };
   }
 
+  function printNachweisHtml(nachweis) {
+    if (!nachweis) return "";
+    var inhalt;
+    if (typeof nachweis === "string") {
+      inhalt = "<p>" + esc(nachweis) + "</p>";
+    } else {
+      inhalt = [
+        ["aufgabe", "Aufgabe"],
+        ["bearbeitung", "Bearbeitung"],
+        ["rueckmeldung", "Rückmeldung"]
+      ].map(function (teil) {
+        return nachweis[teil[0]]
+          ? "<p><strong>" + esc(teil[1]) + ":</strong> " + esc(nachweis[teil[0]]) + "</p>"
+          : "";
+      }).join("");
+    }
+    return '<section class="print-nachweis"><h4>Kompetenznachweis</h4>' + inhalt + "</section>";
+  }
+
+  function printKompetenzHtml(kompetenz) {
+    return '<article class="print-kompetenz">' +
+      '<h3 class="print-kompetenz-titel">' + esc(kompetenz.position + ". " + kompetenz.titel) + "</h3>" +
+      rahmenHtml(kompetenz) + printNachweisHtml(kompetenz.nachweis) + "</article>";
+  }
+
+  function printUnterzieleHtml(ziel) {
+    if (!ziel.unterziele || !ziel.unterziele.length) return "";
+    return '<ul class="print-unterziele">' + ziel.unterziele.map(function (unterziel) {
+      var unterunterziele = unterziel.unterunterziele || [];
+      var kinder = unterunterziele.length
+        ? "<ul>" + unterunterziele.map(function (unterunterziel) {
+            return "<li>" + esc(unterunterziel.titel) + "</li>";
+          }).join("") + "</ul>"
+        : "";
+      return "<li>" + esc(unterziel.titel) + kinder + "</li>";
+    }).join("") + "</ul>";
+  }
+
+  function printLernzielHtml(ziel, index) {
+    return '<li class="print-lernziel">' +
+      '<h4 class="print-lernziel-titel">Lernziel ' + (index + 1) + ": " + esc(ziel.titel) + "</h4>" +
+      (ziel.operator ? '<p class="meta mt-1">' + esc(ziel.operator) + "</p>" : "") +
+      printUnterzieleHtml(ziel) + "</li>";
+  }
+
+  function printBereichHtml(bereich, showHeading) {
+    var heading = showHeading === false ? "" :
+      '<p class="eyebrow">' + esc(bereichKicker(bereich)) + "</p>" +
+      '<h2 class="h2 mt-1">' + esc(bereich.titel) + "</h2>";
+    var meta = [
+      bereich.ustd ? bereich.ustd + " Ustd." : null,
+      goalLabel(bereich.lernziele.length),
+      bereich.wahl ? "Wahlbereich" : null
+    ].filter(Boolean).join(" · ");
+    var ziele = bereich.lernziele.length
+      ? '<ol class="print-lernziele">' + bereich.lernziele.map(printLernzielHtml).join("") + "</ol>"
+      : '<p class="meta mt-3">Lernziele folgen</p>';
+    return '<section class="print-bereich">' + heading +
+      (meta ? '<p class="meta mt-1">' + esc(meta) + "</p>" : "") + ziele + "</section>";
+  }
+
+  function printStufeHtml(fach, stufe, showHeading) {
+    var kompetenzen = kompetenzenInStufe(fach, stufe.id);
+    var bereiche = bereicheInStufe(fach, stufe.id);
+    var html = '<section class="print-stufe">';
+    if (showHeading !== false) {
+      html += '<h2 class="h2">' + esc(stufe.titel || "Klasse " + stufe.id) + "</h2>";
+    }
+    html += kompetenzen.length
+      ? '<section class="print-kompetenzen"><h3 class="eyebrow">Kompetenzen</h3>' +
+        kompetenzen.map(printKompetenzHtml).join("") + "</section>"
+      : '<p class="meta mt-4">Keine Kompetenzen hinterlegt.</p>';
+    html += bereiche.length
+      ? bereiche.map(function (bereich) { return printBereichHtml(bereich, true); }).join("")
+      : '<p class="meta mt-4">Keine Lernbereiche hinterlegt.</p>';
+    return html + "</section>";
+  }
+
+  function viewDruck(fach, scope) {
+    var bereich = scope.type === "bereich" ? findBereichIn(fach, scope.bereichId) : null;
+    if (scope.type === "invalid" || (scope.type === "bereich" && !bereich)) return viewNotFound();
+    if (scope.type === "stufe" && !stufenOf(fach).some(function (stufe) { return stufe.id === scope.stufe; })) {
+      return viewNotFound();
+    }
+
+    var title = "Fachlehrplan " + fach.titel;
+    if (scope.type === "stufe") title += " · " + stufeTitel(fach, scope.stufe);
+    if (scope.type === "bereich") title = "Lernbereich: " + bereich.titel;
+    var content;
+    if (scope.type === "bereich") {
+      content = printBereichHtml(bereich, false);
+    } else {
+      var stufen = scope.type === "stufe"
+        ? [{ id: scope.stufe, titel: stufeTitel(fach, scope.stufe) }]
+        : stufenOf(fach);
+      content = stufen.map(function (stufe) {
+        return printStufeHtml(fach, stufe, scope.type === "fach");
+      }).join("");
+    }
+
+    var back = curriculumBackHash(fach, scope);
+    var labels = curriculumLabels(fach, scope);
+    var downloadTitle = curriculumActionTitle(fach, scope, labels.download);
+    return {
+      title: title + " · Druckansicht",
+      html:
+        topbar({
+          title: "Druckansicht", width: "wide", schulart: schulartFuerFach(fach),
+          back: { href: back, label: "Zurück" }
+        }) +
+        '<main class="main wide print-view">' +
+        '<div class="print-actions no-print">' +
+        '<button type="button" class="button button--primary" data-curriculum-action="browser-print">' +
+        icon("print", 18) + " Drucken</button>" +
+        '<button type="button" class="button" data-curriculum-action="markdown" ' +
+        curriculumDataAttrs(fach, scope) + ' aria-label="' + esc(downloadTitle) + '">' +
+        icon("download", 18) + " Als .md herunterladen</button>" +
+        '<a class="button" href="' + esc(back) + '">Zurück</a></div>' +
+        '<header class="print-header"><p class="eyebrow">Druckansicht</p>' +
+        '<h1 class="print-title">' + esc(title) + "</h1>" +
+        '<p class="meta mt-2">' + esc(fach.titel + " · " + fach.schulart) +
+        (bereich ? " · " + esc(stufeTitel(fach, bereich.stufe)) : "") + "</p></header>" +
+        content + "</main>"
+    };
+  }
+
   function viewNotFound() {
     return {
       title: "Nicht gefunden",
@@ -1901,6 +2316,7 @@
   }
 
   function viewAusRoute(teile, fach) {
+    if (teile[0] === "druck") return viewDruck(fach, curriculumScopeFromRoute(teile));
     if (teile[0] === "fach") return viewFach(fach, teile[2] || null);
     if (teile[0] === "ziel" && teile[1]) {
       var fund = findLernzielIn(fach, teile[1]);
@@ -1966,7 +2382,7 @@
       });
     }
 
-    if (teile[0] === "fach" && teile[1]) {
+    if ((teile[0] === "fach" || teile[0] === "druck") && teile[1]) {
       mitFach(teile[1]);
       return;
     }
@@ -2000,6 +2416,23 @@
     });
   }
 
+  function handleCurriculumClick(event) {
+    var trigger = event.target.closest ? event.target.closest("[data-curriculum-action]") : null;
+    if (!trigger) return;
+    event.preventDefault();
+    event.stopPropagation();
+    var action = trigger.getAttribute("data-curriculum-action");
+    if (action === "browser-print") {
+      window.print();
+      return;
+    }
+    var fachId = trigger.getAttribute("data-fach-id");
+    if (!fachId) return;
+    var scope = curriculumScopeFromTrigger(trigger);
+    if (action === "markdown") downloadCurriculum(fachId, scope);
+    if (action === "print") window.location.hash = curriculumHash(fachId, scope);
+  }
+
   function handleSchoolChange(event) {
     if (!event.target.matches || !event.target.matches("[data-school-select]")) return;
     window.location.hash = event.target.value === ALLE_SCHULARTEN
@@ -2007,6 +2440,7 @@
       : "#/schulart/" + encodeURIComponent(event.target.value);
   }
 
+  document.addEventListener("click", handleCurriculumClick);
   document.addEventListener("click", handleMaterialClick);
   document.getElementById("material-form").addEventListener("submit", handleMaterialSubmit);
   document.addEventListener("change", handleMaterialChange);
