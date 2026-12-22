@@ -97,6 +97,67 @@
     cursor: pointer;
   }
   .school-select:focus-visible { outline: 3px solid var(--ring); outline-offset: 2px; }
+  .brand {
+    display: flex;
+    align-items: baseline;
+    flex: 0 1 auto;
+    min-width: 0;
+    white-space: nowrap;
+  }
+  .brand-name {
+    color: var(--border);
+    font-size: 19px;
+    font-weight: 700;
+  }
+  .brand-subtitle {
+    color: var(--border);
+    font-size: 13px;
+    font-weight: 400;
+  }
+  .home-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    margin-left: auto;
+    flex: none;
+    border-radius: 8px;
+    color: var(--muted-foreground);
+  }
+  .home-link:hover { background: var(--accent); color: var(--foreground); }
+  .start-main { background: var(--background); }
+  .start-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 640px;
+    margin: 0 auto;
+  }
+  .start-tile {
+    padding: 20px;
+    border: 1px solid var(--border-soft);
+    border-radius: 8px;
+    background: var(--card);
+  }
+  .start-tile-title {
+    color: var(--foreground);
+    font-size: 19px;
+    font-weight: 700;
+  }
+  .start-tile-schools {
+    margin-top: 8px;
+    color: var(--muted-foreground);
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+  .start-tile-schools a {
+    color: inherit;
+    text-decoration: underline;
+    text-decoration-color: var(--border-soft);
+  }
+  .start-tile-schools a:hover { color: var(--foreground); }
   .back {
     display: inline-flex;
     align-items: center;
@@ -485,6 +546,7 @@
     { id: "oberschule-hauptschulbildungsgang", titel: "nur Hauptschulbildungsgang", ebene: 1 },
     { id: "oberschule-realschulbildungsgang", titel: "nur Realschulbildungsgang", ebene: 1 },
     { id: "gymnasium", titel: "Gymnasium", ebene: 0 },
+    { id: "foerder-allgemein", titel: "Förderschule", ebene: 0 },
     { id: "foerder-lernen", titel: "Föderschule Lernen", ebene: 0 },
     { id: "foerder-koerper", titel: "Förderschule Körper", ebene: 0 },
     { id: "foerder-sehen", titel: "Förderschule Sehen", ebene: 0 },
@@ -500,7 +562,14 @@
     { id: "fachoberschule", titel: "Fachoberschule", ebene: 0 },
     { id: "fachschule", titel: "Fachschule", ebene: 0 }
   ];
+  var START_STUFEN = [
+    { titel: "Elementarstufe", trennzeichen: ", ", schulen: ["kindergarten"] },
+    { titel: "Primarstufe", trennzeichen: " | ", schulen: ["grundschule", "foerder-allgemein"] },
+    { titel: "Sekundarstufe 1", trennzeichen: ", ", schulen: ["oberschule", "gymnasium", "foerder-allgemein"] },
+    { titel: "Sekundarstufe 2", trennzeichen: ", ", schulen: ["gymnasium", "berufliches-gymnasium", "berufsschule", "berufsfachschule", "berufsschule-duale-ba", "fachoberschule", "fachschule"] }
+  ];
   var STANDARD_SCHULART = "oberschule";
+  var ALLE_SCHULARTEN = "alle-schularten";
   window.CURRI_DATA = window.CURRI_DATA || {};
   window.CURRI_ID_INDEX = window.CURRI_ID_INDEX || null;
   var SCHULMATERIALIEN = window.SCHULMATERIALIEN || [];
@@ -1061,7 +1130,8 @@
     book: '<path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/>',
     languages: '<path d="M5 8h12"/><path d="M9 4v4"/><path d="M7 8c0 4-2 7-4 8"/><path d="M11 8c1 4 5 8 9 9"/><path d="M13 19h8"/>',
     atom: '<circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/>',
-    leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/>'
+    leaf: '<path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/>',
+    home: '<path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M9 20v-6h6v6"/>'
   };
 
   function icon(name, size, className) {
@@ -1083,20 +1153,33 @@
     var schulart = options.schulart || findSchulart(STANDARD_SCHULART);
     var schulartSelect =
       '<select class="school-select" data-school-select aria-label="Schulart">' +
+      '<option value="' + ALLE_SCHULARTEN + '"' + (options.start ? " selected" : "") + ">alle Schularten</option>" +
       SCHULARTEN.map(function (eintrag) {
         var indent = eintrag.ebene ? "\u00a0\u00a0\u00a0\u00a0" : "";
         return '<option value="' + esc(eintrag.id) + '"' +
-          (eintrag.id === schulart.id ? " selected" : "") + ">" +
+          (!options.start && eintrag.id === schulart.id ? " selected" : "") + ">" +
           esc(indent + eintrag.titel) + "</option>";
       }).join("") +
       "</select>";
-    var navigation = options.breadcrumbs
-      ? breadcrumbsHtml(options.breadcrumbs)
-      : back + '<h1 class="apptitle" title="' + esc(options.title) + '">' + esc(options.title) + "</h1>";
+    var branding = options.start
+      ? '<a class="brand" href="#/start" aria-label="CurriSax Startseite">' +
+        '<span class="brand-name">CurriSax</span>' +
+        '<span class="brand-subtitle"> - interaktive Lehrpläne</span></a>'
+      : "";
+    var navigation = options.start
+      ? ""
+      : options.breadcrumbs
+        ? breadcrumbsHtml(options.breadcrumbs)
+        : back + '<h1 class="apptitle" title="' + esc(options.title) + '">' + esc(options.title) + "</h1>";
+    var homeLink =
+      '<a class="home-link" href="#/start" aria-label="Startseite" title="Startseite">' +
+      icon("home", 24) + "</a>";
     return (
       '<header class="topbar"><div class="topbar-inner">' +
+      branding +
       schulartSelect +
       navigation +
+      homeLink +
       "</div></header>"
     );
   }
@@ -1137,7 +1220,7 @@
   function fachBreadcrumbs(fach, stufe, bereich) {
     var fachHref = "#/fach/" + encodeURIComponent(fach.id);
     var schulart = schulartFuerFach(fach);
-    var faecherHref = schulart.id === STANDARD_SCHULART ? "#/" : "#/schulart/" + encodeURIComponent(schulart.id);
+    var faecherHref = "#/schulart/" + encodeURIComponent(schulart.id);
     var eintraege = [
       { titel: "Fächer", href: faecherHref },
       { titel: fach.titel, href: fachHref }
@@ -1148,6 +1231,30 @@
       if (bereich) eintraege.push({ titel: bereichKicker(bereich), href: stufeHref, linkAufAktuell: true });
     }
     return eintraege;
+  }
+
+  function viewStart() {
+    var tiles = START_STUFEN.slice().reverse().map(function (stufe) {
+      var schulen = stufe.schulen.map(function (id, index) {
+        var schulart = findSchulart(id);
+        var trennzeichen = index ? esc(stufe.trennzeichen) : "";
+        return trennzeichen + '<a href="#/schulart/' + encodeURIComponent(schulart.id) + '">' +
+          esc(schulart.titel) + "</a>";
+      }).join("");
+      return '<section class="start-tile">' +
+        '<h2 class="start-tile-title">' + esc(stufe.titel) + "</h2>" +
+        '<p class="start-tile-schools">' + schulen + "</p>" +
+        "</section>";
+    }).join("");
+    return {
+      title: "CurriSax",
+      documentTitle: "CurriSax - interaktive Lehrpläne",
+      html:
+        topbar({ title: "CurriSax", start: true }) +
+        '<main class="main start-main"><div class="start-grid" aria-label="Schulstufen">' +
+        tiles +
+        "</div></main>"
+    };
   }
 
   function viewSubjects(schulartId) {
@@ -1717,7 +1824,7 @@
         topbar({ title: "Nicht gefunden", width: "narrow", back: { href: "#/", label: "Zurück" } }) +
         '<main class="main narrow">' +
         '<p class="meta">Diesen Eintrag gibt es nicht.</p>' +
-        '<p class="mt-4"><a class="badge" href="#/">Zu den Fächern</a></p>' +
+        '<p class="mt-4"><a class="badge" href="#/schulart/oberschule">Zu den Fächern</a></p>' +
         "</main>"
     };
   }
@@ -1729,7 +1836,7 @@
 
   function zeige(view) {
     document.getElementById("app").innerHTML = view.html;
-    document.title = view.title + " · Lernpfad Informatik";
+    document.title = view.documentTitle || view.title + " · Lernpfad Informatik";
     window.scrollTo(0, 0);
   }
 
@@ -1746,7 +1853,7 @@
       title: "Fehler",
       html: topbar({ title: "Fehler", width: "narrow", back: { href: "#/", label: "Zurück" } }) +
         '<main class="main narrow"><p class="meta">Die Lehrplandaten konnten nicht geladen werden.</p>' +
-        '<p class="mt-4"><a class="badge" href="#/">Zu den Fächern</a></p></main>'
+        '<p class="mt-4"><a class="badge" href="#/schulart/oberschule">Zu den Fächern</a></p></main>'
     };
   }
 
@@ -1790,7 +1897,12 @@
     });
 
     if (!teile.length) {
-      zeige(viewSubjects(STANDARD_SCHULART));
+      zeige(viewStart());
+      return;
+    }
+
+    if (teile[0] === "start") {
+      zeige(viewStart());
       return;
     }
 
@@ -1858,7 +1970,9 @@
 
   function handleSchoolChange(event) {
     if (!event.target.matches || !event.target.matches("[data-school-select]")) return;
-    window.location.hash = "#/schulart/" + encodeURIComponent(event.target.value);
+    window.location.hash = event.target.value === ALLE_SCHULARTEN
+      ? "#/start"
+      : "#/schulart/" + encodeURIComponent(event.target.value);
   }
 
   document.addEventListener("click", handleMaterialClick);
@@ -1866,7 +1980,7 @@
   document.addEventListener("change", handleMaterialChange);
   document.addEventListener("change", handleSchoolChange);
   window.addEventListener("hashchange", render);
-  if (!window.location.hash) window.location.replace("#/");
+  if (!window.location.hash) window.location.replace("#/start");
   render();
 })();
 </script>
