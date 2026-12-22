@@ -134,6 +134,8 @@ def test_breadcrumbs_are_built(tmp_path):
     assert 'aria-label="Breadcrumbs"' in html
     assert "function fachBreadcrumbs" in html
     assert "breadcrumb-separator" in html
+    assert '{ titel: "Fächer", href:' in html
+    assert '<div class="topbar-inner">' in html
 
 
 def test_build_rejects_invalid_subject_without_output(tmp_path):
