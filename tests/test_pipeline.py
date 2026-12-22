@@ -98,7 +98,8 @@ def test_schularten_dropdown_is_built(tmp_path):
     assert result.returncode == 0, result.stdout + result.stderr
     html = (pipeline / "dist/lernpfad.html").read_text(encoding="utf-8")
     assert "data-school-select" in html
-    assert 'window.location.hash = "#/schulart/"' in html
+    assert '#/schulart/' in html
+    assert '#/start' in html
     for titel in [
         "Kindergarten",
         "Grundschule",
@@ -136,6 +137,28 @@ def test_breadcrumbs_are_built(tmp_path):
     assert "breadcrumb-separator" in html
     assert '{ titel: "Fächer", href:' in html
     assert '<div class="topbar-inner">' in html
+
+
+def test_startseite_is_built(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+
+    result = run_build(pipeline)
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    html = (pipeline / "dist/lernpfad.html").read_text(encoding="utf-8")
+    for text in [
+        "CurriSax",
+        " - interaktive Lehrpläne",
+        "alle Schularten",
+        "Elementarstufe",
+        "Primarstufe",
+        "Sekundarstufe 1",
+        "Sekundarstufe 2",
+        "foerder-allgemein",
+        'class="home-link"',
+        'href="#/start"',
+    ]:
+        assert text in html
 
 
 def test_build_rejects_invalid_subject_without_output(tmp_path):
