@@ -90,6 +90,40 @@ def test_baseline_build(tmp_path):
     assert "window.CURRI_ID_INDEX" in standalone_html
 
 
+def test_schularten_dropdown_is_built(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+
+    result = run_build(pipeline)
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    html = (pipeline / "dist/lernpfad.html").read_text(encoding="utf-8")
+    assert "data-school-select" in html
+    assert 'window.location.hash = "#/schulart/"' in html
+    for titel in [
+        "Kindergarten",
+        "Grundschule",
+        "Oberschule",
+        "nur Hauptschulbildungsgang",
+        "nur Realschulbildungsgang",
+        "Gymnasium",
+        "Föderschule Lernen",
+        "Förderschule Körper",
+        "Förderschule Sehen",
+        "berufliches Gymnasium",
+        "Berufsschule",
+        "Berufsschule nach §66",
+        "Berufsgrundbildung",
+        "Berufsvorbereitung BA",
+        "BVJ",
+        "duale Berufsausbildung",
+        "Berufsfachschule",
+        "Berufsschule duale BA",
+        "Fachoberschule",
+        "Fachschule",
+    ]:
+        assert titel in html
+
+
 def test_build_rejects_invalid_subject_without_output(tmp_path):
     pipeline = copy_pipeline(tmp_path)
     subject = pipeline / "data/informatik.json"
