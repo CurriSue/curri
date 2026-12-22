@@ -124,6 +124,18 @@ def test_schularten_dropdown_is_built(tmp_path):
         assert titel in html
 
 
+def test_breadcrumbs_are_built(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+
+    result = run_build(pipeline)
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    html = (pipeline / "dist/lernpfad.html").read_text(encoding="utf-8")
+    assert 'aria-label="Breadcrumbs"' in html
+    assert "function fachBreadcrumbs" in html
+    assert "breadcrumb-separator" in html
+
+
 def test_build_rejects_invalid_subject_without_output(tmp_path):
     pipeline = copy_pipeline(tmp_path)
     subject = pipeline / "data/informatik.json"

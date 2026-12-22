@@ -67,6 +67,20 @@
     text-overflow: ellipsis;
     white-space: nowrap;
   }
+  .breadcrumbs {
+    display: flex;
+    align-items: center;
+    flex: 1 1 auto;
+    gap: 6px;
+    min-width: 0;
+    overflow-x: auto;
+    white-space: nowrap;
+    font-size: 15px;
+  }
+  .breadcrumbs a { color: var(--muted-foreground); }
+  .breadcrumbs a:hover { color: var(--foreground); text-decoration: underline; }
+  .breadcrumb-current { font-weight: 600; }
+  .breadcrumb-separator { color: var(--muted-foreground); }
   .school-select {
     flex: 0 1 260px;
     min-width: 0;
@@ -95,6 +109,7 @@
     transition: background-color 0.15s ease, color 0.15s ease;
   }
   .back:hover { background: var(--accent); color: var(--foreground); }
+  .school-select + .back { margin-left: 0; }
 
   /* Raster */
   .medium { max-width: 820px; }
@@ -1064,21 +1079,23 @@
       ? '<a class="back" href="' + options.back.href + '" aria-label="' + esc(options.back.label) + '">' +
         icon("arrow", 24) + "</a>"
       : "";
-    var schulartSelect = options.schulart
-      ? '<select class="school-select" data-school-select aria-label="Schulart">' +
-        SCHULARTEN.map(function (eintrag) {
-          var indent = eintrag.ebene ? "\u00a0\u00a0\u00a0\u00a0" : "";
-          return '<option value="' + esc(eintrag.id) + '"' +
-            (eintrag.id === options.schulart.id ? " selected" : "") + ">" +
-            esc(indent + eintrag.titel) + "</option>";
-        }).join("") +
-        "</select>"
-      : "";
+    var schulart = options.schulart || findSchulart(STANDARD_SCHULART);
+    var schulartSelect =
+      '<select class="school-select" data-school-select aria-label="Schulart">' +
+      SCHULARTEN.map(function (eintrag) {
+        var indent = eintrag.ebene ? "\u00a0\u00a0\u00a0\u00a0" : "";
+        return '<option value="' + esc(eintrag.id) + '"' +
+          (eintrag.id === schulart.id ? " selected" : "") + ">" +
+          esc(indent + eintrag.titel) + "</option>";
+      }).join("") +
+      "</select>";
+    var navigation = options.breadcrumbs
+      ? breadcrumbsHtml(options.breadcrumbs)
+      : back + '<h1 class="apptitle" title="' + esc(options.title) + '">' + esc(options.title) + "</h1>";
     return (
       '<header class="topbar"><div class="topbar-inner ' + options.width + '">' +
-      back +
       schulartSelect +
-      '<h1 class="apptitle" title="' + esc(options.title) + '">' + esc(options.title) + "</h1>" +
+      navigation +
       "</div></header>"
     );
   }
@@ -1094,6 +1111,31 @@
     return FAECHER.filter(function (fach) {
       return fach.schulart === registerName;
     });
+  }
+
+  function breadcrumbsHtml(eintraege) {
+    return '<nav class="breadcrumbs" aria-label="Breadcrumbs">' + eintraege.map(function (eintrag, index) {
+      var trennzeichen = index ? '<span class="breadcrumb-separator" aria-hidden="true">&lt;</span>' : "";
+      var label = esc(eintrag.titel);
+      var istLetztes = index === eintraege.length - 1;
+      var istAktuell = istLetztes && !eintrag.linkAufAktuell;
+      var istLink = eintrag.href && (!istLetztes || eintrag.linkAufAktuell);
+      var inhalt = istLink
+        ? '<a href="' + esc(eintrag.href) + '">' + label + "</a>"
+        : '<span' + (istAktuell ? ' class="breadcrumb-current" aria-current="page"' : "") + ">" + label + "</span>";
+      return trennzeichen + inhalt;
+    }).join("") + "</nav>";
+  }
+
+  function fachBreadcrumbs(fach, stufe, bereich) {
+    var fachHref = "#/fach/" + encodeURIComponent(fach.id);
+    var eintraege = [{ titel: fach.titel, href: fachHref }];
+    if (stufe) {
+      var stufeHref = fachHref + "/" + encodeURIComponent(stufe);
+      eintraege.push({ titel: stufeTitel(fach, stufe), href: stufeHref });
+      if (bereich) eintraege.push({ titel: bereichKicker(bereich), href: stufeHref, linkAufAktuell: true });
+    }
+    return eintraege;
   }
 
   function viewSubjects(schulartId) {
@@ -1243,7 +1285,7 @@
     return {
       title: fach.titel + (gewaehlt ? " \u00b7 " + gewaehlt.titel : ""),
       html:
-        topbar({ title: fach.titel, width: "wide", back: { href: "#/", label: "Zur\u00fcck" } }) +
+        topbar({ title: fach.titel, width: "wide", breadcrumbs: fachBreadcrumbs(fach, gewaehlt ? gewaehlt.id : null) }) +
         '<main class="main wide">' +
         '<p class="meta">' + esc(fach.schulart) + " \u00b7 " + esc(zaehler) + "</p>" +
         '<nav class="klassentabs" style="--tabcount:' + Math.min(stufen.length, 9) + '" aria-label="Klassenstufe w\u00e4hlen">' + tabs + "</nav>" +
@@ -1297,10 +1339,7 @@
         topbar({
           title: title,
           width: "narrow",
-          back: {
-            href: "#/fach/" + encodeURIComponent(fund.fach.id) + "/" + encodeURIComponent(fund.bereich.stufe),
-            label: "Zurück"
-          }
+          breadcrumbs: fachBreadcrumbs(fund.fach, bereich.stufe, bereich)
         }) +
         '<main class="main narrow">' +
         '<p class="eyebrow">' + esc(bereichKicker(bereich)) + " · " +
@@ -1594,7 +1633,10 @@
         topbar({
           title: title,
           width: "narrow",
-          back: { href: "#/ziel/" + encodeURIComponent(fund.lernziel.id), label: "Zurück" }
+          breadcrumbs: fachBreadcrumbs(fund.fach, fund.bereich.stufe, fund.bereich).concat([
+            { titel: fund.lernziel.titel, href: "#/ziel/" + encodeURIComponent(fund.lernziel.id) },
+            { titel: titel }
+          ])
         }) +
         '<main class="main narrow">' +
         '<p class="eyebrow">Teil des Lernziels</p>' +
@@ -1637,10 +1679,9 @@
         topbar({
           title: "Kompetenz",
           width: "narrow",
-          back: {
-            href: "#/fach/" + encodeURIComponent(fund.fach.id) + "/" + encodeURIComponent(fund.stufe),
-            label: "Zurück"
-          }
+          breadcrumbs: fachBreadcrumbs(fund.fach, fund.stufe).concat([
+            { titel: kompetenz.titel }
+          ])
         }) +
         '<main class="main narrow">' +
         '<p class="eyebrow">' + esc(stufeTitel(fund.fach, fund.stufe)) + " · Kompetenz " + fund.position + " von " + fund.anzahl + "</p>" +
