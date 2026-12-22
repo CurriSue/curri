@@ -273,3 +273,24 @@ def test_id_index_deckt_alle_deep_link_ids_ab(tmp_path):
                         assert index[unterunterziel["id"]] == fach_id
         for kompetenz in daten.get("kompetenzen", []):
             assert index[kompetenz["id"]] == fach_id
+
+
+def test_print_and_markdown_exports_are_built(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+    result = run_build(pipeline)
+    assert result.returncode == 0, result.stdout + result.stderr
+
+    html = (pipeline / "dist/lernpfad.html").read_text(encoding="utf-8")
+    for text in [
+        'data-curriculum-action="print"',
+        'data-curriculum-action="markdown"',
+        "function curriculumMarkdown",
+        "function viewDruck",
+        "window.print()",
+        "@media print",
+        "#/druck/",
+        "Lehrplan drucken",
+        "Lernbereich drucken",
+        "Als .md herunterladen",
+    ]:
+        assert text in html
