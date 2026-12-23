@@ -16,12 +16,29 @@ Beim Session-Start wird das Repository nach `/workspace/repo` geklont. Das Skill
 
 Die fachlichen Regeln stehen in `ANWEISUNGEN.md` und `skills/lehrplan-einpflegen/SKILL.md`.
 
+## Gesamtimport aller Schularten
+
+`frontend_import/` enthält den deterministischen Konverter, den unattended-Agenten `lehrplan-frontend-agent` und den Workflow `lehrplan-frontend-import`. Operator-Lehrpläne und Lernfeld-Lehrpläne werden unterstützt; nicht erkannte Dokumente werden vollständig als Fallback übernommen.
+
+Für unattended Runs wird die **Organisation App Connection** von GitHub verwendet. Eine workspace-gemeinsame Credential `curri-workspace` ist nicht erforderlich.
+
+Lokaler Backfill:
+
+```bash
+cd frontend_import
+uv run python -m curriculum.cli backfill --sources ../sources --pipeline ../pipeline
+```
+
+Der Workflow akzeptiert Push-Events auf `main` sowie manuelle Backfills mit `backfill`, `prefix`, `offset`, `limit` und `batch_size`. Der initiale Backfill kann mit `limit: 1000` und `batch_size: 1000` als ein gebündelter Draft-PR ausgeführt werden.
+
 ## Lokale Prüfung
 
 ```bash
 uv sync
 uv run pytest
 uv run agents info
+
+(cd frontend_import && uv sync --frozen && uv run pytest && uv run agents info)
 ```
 
 ## Build-Ausgabe

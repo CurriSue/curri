@@ -22,3 +22,5 @@ jobs:
       - run: uv sync --frozen
       - run: uv run pytest
       - run: uv run agents info
+      - run: cd frontend_import && uv sync --frozen && uv run pytest && uv run agents info
+      - run: cd frontend_import && uv run python -c "import worker; from curriculum.workflow import LehrplanFrontendImport"

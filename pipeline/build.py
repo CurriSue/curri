@@ -118,7 +118,7 @@ def pruefe_fach(fach, daten, fehler, warnungen, ids):
                     fehler.append("%s / %s: 'baut_auf' verweist auf das Lernziel selbst (%s)" % (name, bname, zname))
             if not isinstance(ziel.get("unterziele"), list):
                 fehler.append("%s / %s: 'unterziele' fehlt" % (name, bname, zname))
-            if ziel.get("operator") not in OPERATOREN:
+            if ziel.get("operator") and ziel.get("operator") not in OPERATOREN:
                 warnungen.append("%s / %s: Operator %r nicht in der Liste" % (
                     name, bname, ziel.get("operator")))
 
@@ -179,20 +179,24 @@ def js_array(faecher):
 
 
 def fach_basis(eintrag):
-    return {
+    fach = {
         "id": eintrag["id"],
         "titel": eintrag["titel"],
         "schulart": eintrag.get("schulart", "Oberschule Sachsen"),
         "icon": eintrag["icon"],
         "verfuegbar": False,
     }
+    for feld in ("quelle", "lehrplanjahr", "kontext"):
+        if eintrag.get(feld) is not None:
+            fach[feld] = eintrag[feld]
+    return fach
 
 
 def fach_objekt(eintrag, daten):
     """Vollständiges Fachobjekt für die nachzuladende Daten-Datei."""
     fach = fach_basis(eintrag)
     fach["verfuegbar"] = True
-    for feld in ("stufen", "kompetenzen", "lernbereiche"):
+    for feld in ("stufen", "kompetenzen", "lernbereiche", "metadaten"):
         if feld in daten:
             fach[feld] = daten[feld]
     return fach
