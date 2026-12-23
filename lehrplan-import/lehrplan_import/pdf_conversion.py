@@ -17,6 +17,10 @@ class ConversionError(RuntimeError):
     pass
 
 
+class OcrReviewRequired(ConversionError):
+    pass
+
+
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as handle:
@@ -58,7 +62,11 @@ def extract_pages(pdf_path: Path, ocr: bool = True) -> tuple[list[str], int]:
     try:
         for page in document:
             text = page.get_text("text").strip()
-            if ocr and len(text) < 20 and page.get_images():
+            if len(text) < 20 and page.get_images():
+                if not ocr:
+                    raise OcrReviewRequired(
+                        "PDF benötigt OCR; die automatische Konvertierung ist nicht erlaubt."
+                    )
                 text = _ocr_page(page).strip()
                 ocr_pages += 1
             pages.append(text)
@@ -127,6 +135,10 @@ def convert_pdf(
 ) -> dict[str, Any]:
     pdf_hash = sha256_file(pdf_path)
     pages, ocr_pages = extract_pages(pdf_path, ocr=ocr)
+    if ocr_pages:
+        raise OcrReviewRequired(
+            f"PDF enthält {ocr_pages} OCR-seitige Seite(n); manuelle Prüfung erforderlich."
+        )
     body = "\n\n---\n\n".join(page for page in pages if page)
     metadata = metadata_for(entry, pdf_hash)
     frontmatter = yaml.safe_dump(metadata, allow_unicode=True, sort_keys=False).strip()
@@ -146,3 +158,88 @@ def convert_pdf(
         "ocr_pages": ocr_pages,
         "characters": len(body),
     }
+
+
+def _read_markdown(path: Path) -> tuple[dict[str, Any], str]:
+    text = path.read_text(encoding="utf-8")
+    match = re.match(r"\A---\n(.*?)\n---\n", text, flags=re.DOTALL)
+    if not match:
+        raise ConversionError(f"Markdown-Frontmatter fehlt: {path.name}")
+    metadata = yaml.safe_load(match.group(1)) or {}
+    if not isinstance(metadata, dict):
+        raise ConversionError(f"Markdown-Frontmatter ist ungültig: {path.name}")
+    return metadata, text[match.end() :]
+
+
+def _render_markdown(metadata: dict[str, Any], body: str) -> str:
+    frontmatter = yaml.safe_dump(metadata, allow_unicode=True, sort_keys=False).strip()
+    return f"---\n{frontmatter}\n---\n{body}"
+
+
+def _pdf_text_body(body: str) -> str:
+    return re.sub(r"\A\s*# [^\n]*\n", "", body, count=1)
+
+
+def deduplicate_markdown(
+    results: list[dict[str, Any]],
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]]]:
+    groups: dict[str, list[dict[str, Any]]] = {}
+    for result in results:
+        groups.setdefault(result["sha256"], []).append(result)
+
+    unique_results: list[dict[str, Any]] = []
+    duplicates: list[dict[str, Any]] = []
+    for group in groups.values():
+        canonical = group[0]
+        if len(group) == 1:
+            unique_results.append(canonical)
+            continue
+
+        canonical_path = Path(canonical["path"])
+        metadata, body = _read_markdown(canonical_path)
+        additional_sources = []
+        contexts = list(metadata.get("kontexte") or [])
+        for duplicate in group[1:]:
+            duplicate_path = Path(duplicate["path"])
+            duplicate_metadata, duplicate_body = _read_markdown(duplicate_path)
+            if _pdf_text_body(duplicate_body) != _pdf_text_body(body):
+                raise ConversionError("Identische PDFs haben unterschiedliche Textextraktion.")
+            additional_sources.append(duplicate_metadata)
+            for context in duplicate_metadata.get("kontexte") or []:
+                if context not in contexts:
+                    contexts.append(context)
+
+        metadata["zusaetzliche_quellen"] = additional_sources
+        if contexts:
+            metadata["kontexte"] = contexts
+        metadata["dedupliziert"] = True
+        metadata["quelle_anzahl"] = len(group)
+        merged_markdown = _render_markdown(metadata, body)
+        merged_markdown = redact_sensitive_values(merged_markdown)
+        assert_no_sensitive_values(merged_markdown)
+        canonical_path.write_text(merged_markdown, encoding="utf-8")
+
+        duplicate_sources = []
+        for duplicate in group[1:]:
+            duplicate_path = Path(duplicate["path"])
+            duplicate_path.unlink()
+            duplicate_source = {
+                "quelle": duplicate["source"],
+                "source_id": duplicate["source_id"],
+                "filename": duplicate["filename"],
+            }
+            duplicate_sources.append(duplicate_source)
+            duplicates.append(
+                {
+                    "sha256": canonical["sha256"],
+                    "behalten": canonical["filename"],
+                    "entfernt": duplicate["filename"],
+                    "quelle": duplicate["source"],
+                    "source_id": duplicate["source_id"],
+                }
+            )
+        canonical = dict(canonical)
+        canonical["duplicate_sources"] = duplicate_sources
+        unique_results.append(canonical)
+
+    return unique_results, duplicates

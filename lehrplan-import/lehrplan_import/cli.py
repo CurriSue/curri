@@ -9,7 +9,7 @@ from pathlib import Path
 from typing import Any
 
 from .downloader import KMKDownloader, LandesportalDownloader
-from .pdf_conversion import convert_pdf
+from .pdf_conversion import OcrReviewRequired, convert_pdf, deduplicate_markdown
 from .selection import filename_for, select_entries
 
 
@@ -58,18 +58,43 @@ def run_import(
             result["filename"] = filename_for(entry)
             results.append(result)
         except Exception as error:
-            errors.append(
-                {
-                    "source": entry["source"],
-                    "source_id": entry["source_id"],
-                    "title": entry["title"],
-                    "error": str(error),
-                }
-            )
+            error_entry = {
+                "source": entry["source"],
+                "source_id": entry["source_id"],
+                "title": entry["title"],
+                "error": str(error),
+            }
+            if isinstance(error, OcrReviewRequired):
+                error_entry["error_type"] = "ocr_review_required"
+                error_entry["review_required"] = True
+            errors.append(error_entry)
+
+    duplicates = []
+    try:
+        results, duplicates = deduplicate_markdown(results)
+    except Exception as error:
+        for result in results:
+            Path(result["path"]).unlink(missing_ok=True)
+        results = []
+        errors.append(
+            {
+                "source": "import",
+                "source_id": None,
+                "title": "PDF-Deduplizierung",
+                "error": str(error),
+                "error_type": "deduplication_failed",
+            }
+        )
+
     report = {
         "selection": selection_report,
         "requested": len(selected),
         "converted": len(results),
+        "deduplicated": len(duplicates),
+        "duplicates": duplicates,
+        "ocr_review_required": sum(
+            1 for error in errors if error.get("error_type") == "ocr_review_required"
+        ),
         "errors": errors,
         "results": results,
         "output_dir": str(output_dir),

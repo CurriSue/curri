@@ -56,8 +56,7 @@ agent = agents.Agent(
         rules=(
             agents.PermissionRule(tools=("file_system.*",), decision="allow"),
             agents.PermissionRule(tools=("skill.*",), decision="allow"),
-            agents.PermissionRule(tools=("bash.*",), decision="allow"),
-            agents.PermissionRule(tools=("process.*",), decision="allow"),
+            agents.PermissionRule(tools=("bash.*", "process.*"), decision="ask"),
             agents.PermissionRule(tools=GITHUB_READ_TOOLS, decision="allow"),
             agents.PermissionRule(tools=GITHUB_WRITE_TOOLS, decision="ask"),
         ),
