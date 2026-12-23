@@ -16,12 +16,29 @@ Beim Session-Start wird das Repository nach `/workspace/repo` geklont. Das Skill
 
 Die fachlichen Regeln stehen in `ANWEISUNGEN.md` und `skills/lehrplan-einpflegen/SKILL.md`.
 
+## Automatischer Lehrplan-Import
+
+- `ingestion_agent/` enthält den neuen unattended-Agenten `lehrplan-ingestion-agent`. Er arbeitet mit Deployment-Identität und ohne interaktive Genehmigungen; der manuelle `lernpfad-agent` bleibt unverändert.
+- `workflow/` enthält den durable Workflow `lehrplan-einpflegen`. Er filtert Pushes auf `main`, erkennt Klassenstufen, startet eine Agent-Session je Stufe und meldet Fehler als GitHub-Issue.
+- Für den Betrieb wird in Studio eine workspace-gemeinsame GitHub-Credential mit dem Namen `curri-workspace` benötigt. Der Trigger verwendet ein GitHub-Webhook-Secret; Secrets werden nicht im Repository gespeichert.
+
+Der initiale Backfill startet manuell über den Workflow `lehrplan-einpflegen`, beispielsweise mit:
+
+```json
+{"backfill": true, "offset": 0, "max_files": 5}
+```
+
+Die Antwort enthält `naechster_offset` für den nächsten Batch. Neue oder geänderte `sources/*.md` auf `main` werden danach automatisch verarbeitet.
+
 ## Lokale Prüfung
 
 ```bash
 uv sync
 uv run pytest
 uv run agents info
+
+(cd ingestion_agent && uv sync --frozen && uv run pytest && uv run agents info)
+(cd workflow && uv sync --frozen && uv run pytest)
 ```
 
 ## Build-Ausgabe

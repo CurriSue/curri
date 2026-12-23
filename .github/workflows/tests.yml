@@ -22,3 +22,5 @@ jobs:
       - run: uv sync --frozen
       - run: uv run pytest
       - run: uv run agents info
+      - run: cd ingestion_agent && uv sync --frozen && uv run pytest && uv run agents info
+      - run: cd workflow && uv sync --frozen && uv run pytest

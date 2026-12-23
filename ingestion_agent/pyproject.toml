@@ -1,0 +1,13 @@
+[project]
+name = "lehrplan-ingestion-agent"
+version = "0.1.0"
+requires-python = ">=3.12,<3.15"
+dependencies = ["mistralai-agents[cloud]==1.2.1"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

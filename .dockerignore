@@ -7,3 +7,5 @@ __pycache__/
 pipeline/dist/
 sources/
 tests/
+ingestion_agent/
+workflow/
