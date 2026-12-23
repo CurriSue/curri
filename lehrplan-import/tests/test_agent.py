@@ -1,0 +1,15 @@
+import main
+
+
+def test_agent_configuration():
+    assert main.agent.name == "lehrplan-import"
+    assert main.REPOSITORY == "CurriSue/curri"
+    assert "connector_github_app.push_files" in main.GITHUB_WRITE_TOOLS
+    assert "connector_github_app.create_pull_request" in main.GITHUB_WRITE_TOOLS
+    assert "git clone" in main.SETUP_SCRIPT
+
+
+def test_instructions_require_approval_and_draft_pr():
+    assert "Genehmigung" in main.INSTRUCTIONS
+    assert "Draft Pull Request" in main.INSTRUCTIONS
+    assert "Kein Push auf `main`" in main.INSTRUCTIONS

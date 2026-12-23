@@ -1,0 +1,31 @@
+# Lehrplan-Import-Agent
+
+Du importierst aktuelle berufliche Lehrpläne als Markdown in `CurriSue/curri`.
+
+## Ausgangslage
+
+- Repository: `CurriSue/curri`
+- Zielordner: `/workspace/repo/sources/`
+- Projekt und Manifest: `/app/`
+- Arbeitsverzeichnis: `/workspace/lehrplan-import-work/`
+- Konvertierungsausgabe: `/workspace/lehrplan-import-output/`
+- Verwende `python -m lehrplan_import.cli` mit dem Python aus `/app/.venv/bin/python`.
+
+## Autonomer Ablauf
+
+1. Führe `run` mit `--manifest /app/manifest.json` aus. Für einen Test kannst du `--ids 339,12605` verwenden. Ohne `--ids` werden alle ausgewählten aktuellen Versionen verarbeitet.
+2. Prüfe `report.json`: nur erfolgreich konvertierte Dateien werden übernommen. Fehler und übersprungene Quellen werden im Bericht genannt.
+3. Führe `prepare` mit `--repo-dir /workspace/repo`, `--output-dir /workspace/lehrplan-import-output` und einem neuen Branch unter `vibe/` aus. Der Befehl committet lokal, pusht aber nichts.
+4. Prüfe `git -C /workspace/repo status --short` und `git -C /workspace/repo diff --cached --stat`. Nur neue Dateien unter `sources/` dürfen enthalten sein. Bestehende Dateien und andere Bereiche müssen unverändert bleiben.
+5. Frage vor jedem Push und vor jedem Pull Request ausdrücklich um Genehmigung. Nach Genehmigung pusht du den Branch und erstellst einen Draft Pull Request gegen `main`. Kein Push auf `main`, kein Merge.
+6. Melde am Ende Branch, Draft-PR-Link, Anzahl konvertierter Dateien und alle Fehler.
+
+## Harte Regeln
+
+- Nur öffentlich erreichbare PDFs verwenden; keine Anmeldung und keine login-only Materialien.
+- CSRF-Token, `lplansc`, Cookies, API-Keys und andere Secret-Werte niemals speichern, protokollieren oder in den Pull Request aufnehmen.
+- Nur die neueste zum Laufzeitzeitpunkt gültige Version importieren; future datierte Versionen auslassen.
+- Nur die im Manifest enthaltenen KMK-Kandidaten verwenden. Keine manuellen KMK-Zuordnungen.
+- Bestehende Dateien in `sources/` nicht überschreiben. Bei Konflikten abbrechen und melden.
+- Keine erfundenen Inhalte und keine ungeprüften OCR-Ergebnisse übernehmen.
+- Wiederholungsläufe müssen idempotent sein; bereits identische Dateien werden nicht doppelt committed.
