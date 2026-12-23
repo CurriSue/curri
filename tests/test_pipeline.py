@@ -314,3 +314,29 @@ def test_print_and_markdown_exports_are_built(tmp_path):
         "Als .md herunterladen",
     ]:
         assert text in html
+
+
+def test_optional_operator_text_and_source_metadata_are_supported(tmp_path):
+    pipeline = copy_pipeline(tmp_path)
+    subject = pipeline / "data/informatik.json"
+    data = json.loads(subject.read_text(encoding="utf-8"))
+    goal = data["lernbereiche"][0]["lernziele"][0]
+    goal.pop("operator", None)
+    goal["text"] = "Quelltext ohne Operator"
+    subject.write_text(json.dumps(data), encoding="utf-8")
+
+    register_path = pipeline / "faecher.json"
+    register = json.loads(register_path.read_text(encoding="utf-8"))
+    register[0]["quelle"] = "sources/beispiel.md"
+    register[0]["lehrplanjahr"] = "2024"
+    register_path.write_text(json.dumps(register), encoding="utf-8")
+
+    result = run_build(pipeline)
+
+    assert result.returncode == 0, result.stdout + result.stderr
+    html = (pipeline / "dist/lernpfad.html").read_text(encoding="utf-8")
+    fachdatei = (pipeline / "dist/data/informatik.js").read_text(encoding="utf-8")
+    assert "Quelltext ohne Operator" in fachdatei
+    assert "sources/beispiel.md" in html
+    assert "2024" in html
+    assert "undefined" not in fachdatei

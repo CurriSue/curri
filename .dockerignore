@@ -7,3 +7,5 @@ __pycache__/
 pipeline/dist/
 sources/
 tests/
+frontend_import/
+lehrplan-import/
