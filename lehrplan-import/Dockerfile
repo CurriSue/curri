@@ -6,8 +6,6 @@ RUN apt-get update \
       git \
       curl \
       gh \
-      tesseract-ocr \
-      tesseract-ocr-deu \
  && rm -rf /var/lib/apt/lists/*
 
 ENV UV_COMPILE_BYTECODE=1 \

@@ -5,6 +5,7 @@ import pytest
 
 from lehrplan_import.pdf_conversion import (
     ConversionError,
+    _ocr_page,
     assert_no_sensitive_values,
     convert_pdf,
 )
@@ -46,6 +47,21 @@ def test_invalid_pdf_is_rejected(tmp_path: Path):
 
     with pytest.raises(ConversionError):
         convert_pdf(pdf_path, entry(), tmp_path / "out", ocr=False)
+
+
+def test_ocr_page_reads_rapidocr_text(monkeypatch):
+    class Output:
+        txts = ("Erste Zeile", "Zweite Zeile")
+
+    monkeypatch.setattr(
+        "lehrplan_import.pdf_conversion._ocr_engine",
+        lambda: lambda image: Output(),
+    )
+    document = fitz.open()
+    page = document.new_page()
+
+    assert _ocr_page(page) == "Erste Zeile\nZweite Zeile"
+    document.close()
 
 
 def test_sensitive_values_are_rejected():

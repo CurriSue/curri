@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import io
 import re
+from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
@@ -24,16 +25,25 @@ def sha256_file(path: Path) -> str:
     return digest.hexdigest()
 
 
+@lru_cache(maxsize=1)
+def _ocr_engine():
+    from rapidocr import RapidOCR
+
+    return RapidOCR()
+
+
 def _ocr_page(page: fitz.Page) -> str:
     try:
-        import pytesseract
+        import numpy as np
         from PIL import Image
-    except ImportError as error:
-        raise ConversionError("OCR-Abhängigkeiten sind nicht installiert.") from error
-    try:
+
         pixmap = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
         image = Image.open(io.BytesIO(pixmap.tobytes("png")))
-        return pytesseract.image_to_string(image, lang="deu+eng")
+        output = _ocr_engine()(np.array(image))
+        texts = getattr(output, "txts", ())
+        return "\n".join(texts)
+    except ImportError as error:
+        raise ConversionError("OCR-Abhängigkeiten sind nicht installiert.") from error
     except Exception as error:
         raise ConversionError(f"OCR fehlgeschlagen: {error}") from error
 
