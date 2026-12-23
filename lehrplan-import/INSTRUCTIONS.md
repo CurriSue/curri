@@ -6,14 +6,15 @@ Du importierst aktuelle berufliche Lehrpläne als Markdown in `CurriSue/curri`.
 
 - Repository: `CurriSue/curri`
 - Zielordner: `/workspace/repo/sources/`
-- Projekt und Manifest: `/app/`
+- Projektverzeichnis: `PROJECT_DIR=$(cat /workspace/lehrplan-import-project)`; das Setup wählt automatisch `main` oder den Implementierungs-Branch.
+- Manifest: `$PROJECT_DIR/manifest.json`
 - Arbeitsverzeichnis: `/workspace/lehrplan-import-work/`
 - Konvertierungsausgabe: `/workspace/lehrplan-import-output/`
-- Verwende `python -m lehrplan_import.cli` mit dem Python aus `/app/.venv/bin/python`.
+- Verwende `$PROJECT_DIR/.venv/bin/python -m lehrplan_import.cli`; führe vorher `cd "$PROJECT_DIR" && uv sync --frozen` aus.
 
 ## Autonomer Ablauf
 
-1. Führe `run` mit `--manifest /app/manifest.json` aus. Für einen Test kannst du `--ids 339,12605` verwenden. Ohne `--ids` werden alle ausgewählten aktuellen Versionen verarbeitet.
+1. Führe `run` mit `--manifest "$PROJECT_DIR/manifest.json"` aus. Für einen Test kannst du `--ids 339,12605` verwenden. Ohne `--ids` werden alle ausgewählten aktuellen Versionen verarbeitet.
 2. Prüfe `report.json`: nur erfolgreich konvertierte Dateien werden übernommen. Fehler und übersprungene Quellen werden im Bericht genannt.
 3. Führe `prepare` mit `--repo-dir /workspace/repo`, `--output-dir /workspace/lehrplan-import-output` und einem neuen Branch unter `vibe/` aus. Der Befehl committet lokal, pusht aber nichts.
 4. Prüfe `git -C /workspace/repo status --short` und `git -C /workspace/repo diff --cached --stat`. Nur neue Dateien unter `sources/` dürfen enthalten sein. Bestehende Dateien und andere Bereiche müssen unverändert bleiben.

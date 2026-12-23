@@ -6,8 +6,17 @@ from mistralai import agents
 ROOT = Path(__file__).resolve().parent
 REPOSITORY = "CurriSue/curri"
 SETUP_SCRIPT = """
-rm -rf /workspace/repo /workspace/lehrplan-import-work /workspace/lehrplan-import-output
+rm -rf /workspace/repo /workspace/lehrplan-import-src /workspace/lehrplan-import-work /workspace/lehrplan-import-output
 git clone --depth 1 https://github.com/CurriSue/curri.git /workspace/repo
+if [ -f /workspace/repo/lehrplan-import/manifest.json ]; then
+  printf '%s\\n' /workspace/repo/lehrplan-import > /workspace/lehrplan-import-project
+else
+  git clone --depth 1 --branch vibe/lehrplan-import-3ef636 https://github.com/CurriSue/curri.git /workspace/lehrplan-import-src
+  printf '%s\\n' /workspace/lehrplan-import-src/lehrplan-import > /workspace/lehrplan-import-project
+fi
+PROJECT_DIR=$(cat /workspace/lehrplan-import-project)
+cd "$PROJECT_DIR"
+uv sync --frozen
 mkdir -p /workspace/lehrplan-import-work /workspace/lehrplan-import-output
 git config --global user.name 'lehrplan-import[bot]'
 git config --global user.email 'lehrplan-import@users.noreply.github.com'
