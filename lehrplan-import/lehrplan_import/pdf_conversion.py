@@ -40,7 +40,7 @@ def _ocr_page(page: fitz.Page) -> str:
         pixmap = page.get_pixmap(matrix=fitz.Matrix(2, 2), alpha=False)
         image = Image.open(io.BytesIO(pixmap.tobytes("png")))
         output = _ocr_engine()(np.array(image))
-        texts = getattr(output, "txts", ())
+        texts = getattr(output, "txts", ()) or ()
         return "\n".join(texts)
     except ImportError as error:
         raise ConversionError("OCR-Abhängigkeiten sind nicht installiert.") from error
@@ -58,7 +58,7 @@ def extract_pages(pdf_path: Path, ocr: bool = True) -> tuple[list[str], int]:
     try:
         for page in document:
             text = page.get_text("text").strip()
-            if ocr and len(text) < 20:
+            if ocr and len(text) < 20 and page.get_images():
                 text = _ocr_page(page).strip()
                 ocr_pages += 1
             pages.append(text)
@@ -96,13 +96,24 @@ def metadata_for(entry: dict[str, Any], pdf_hash: str) -> dict[str, Any]:
     return {key: value for key, value in metadata.items() if value is not None}
 
 
+def redact_sensitive_values(text: str) -> str:
+    patterns = (
+        (r"\b(lplansc|lplanmatsc|token)=[^\s&\"']+", lambda match: f"{match.group(1)}=[redacted]"),
+        (r"\b(csrf|api[_-]?key)([:=])[^\s&\"']+", lambda match: f"{match.group(1)}{match.group(2)}[redacted]"),
+        (r"(authorization:\s*bearer\s+)[^\s]+", lambda match: f"{match.group(1)}[redacted]"),
+    )
+    for pattern, replace in patterns:
+        text = re.sub(pattern, replace, text, flags=re.I)
+    return text
+
+
 def assert_no_sensitive_values(markdown: str) -> None:
     patterns = (
-        r"lplansc=",
-        r"token=[a-fA-F0-9]{16,}",
-        r"csrf",
-        r"authorization:\s*bearer",
-        r"api[_-]?key\s*[:=]",
+        r"lplansc=(?!\[redacted\])[^\s&\"']+",
+        r"token=(?!\[redacted\])[a-fA-F0-9]{16,}",
+        r"csrf=(?!\[redacted\])[^\s&\"']+",
+        r"authorization:\s*bearer\s+(?!\[redacted\])\S+",
+        r"api[_-]?key\s*[:=](?!\[redacted\])[^\s&\"']+",
     )
     if any(re.search(pattern, markdown, re.I) for pattern in patterns):
         raise ConversionError("Möglicher Secret-Wert in der konvertierten Datei erkannt.")
@@ -120,6 +131,7 @@ def convert_pdf(
     metadata = metadata_for(entry, pdf_hash)
     frontmatter = yaml.safe_dump(metadata, allow_unicode=True, sort_keys=False).strip()
     markdown = f"---\n{frontmatter}\n---\n\n# {entry['title']}\n\n{body}\n"
+    markdown = redact_sensitive_values(markdown)
     assert_no_sensitive_values(markdown)
     output_dir.mkdir(parents=True, exist_ok=True)
     output_path = output_dir / filename_for(entry)

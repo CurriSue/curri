@@ -106,10 +106,34 @@ class LandesportalDownloader:
         self._token = match.group(1)
         return self._token
 
+    def _search_queries(self, entry: dict[str, Any]) -> list[str]:
+        titles = entry.get("search_titles", []) or [entry["title"]]
+        stopwords = {
+            "für", "und", "der", "die", "das", "mit", "im", "in", "des",
+            "den", "dem", "ein", "eine", "eines", "von", "zu", "am", "auf",
+            "nach", "bei", "oder", "sowie",
+        }
+        queries: list[str] = []
+        seen: set[str] = set()
+        for title in titles:
+            words = re.findall(r"[\wÄÖÜäöüß-]+", title)
+            candidates = [title]
+            candidates.extend(part.strip() for part in title.split("/") if part.strip())
+            candidates.extend(words)
+            candidates.extend(" ".join(words[index:index + 2]) for index in range(min(4, max(0, len(words) - 1))))
+            for candidate in candidates:
+                candidate = candidate.strip()
+                key = candidate.casefold()
+                if len(candidate) < 3 or key in seen or candidate.casefold() in stopwords:
+                    continue
+                seen.add(key)
+                queries.append(candidate)
+        return queries[:20]
+
     def _detail_url(self, entry: dict[str, Any]) -> str | None:
         source_id = int(entry["source_id"])
         token = self._get_token()
-        for title in entry.get("search_titles", []) or [entry["title"]]:
+        for title in self._search_queries(entry):
             response = _retry_request(
                 self.session,
                 "POST",
@@ -141,6 +165,9 @@ class LandesportalDownloader:
             source_id,
             sleep=self.sleep,
         )
+        if detail.content.startswith(b"%PDF"):
+            destination.write_bytes(_check_pdf(detail, source_id))
+            return destination
         links = [html.unescape(link) for link in re.findall(r"href=[\"']([^\"']+)[\"']", detail.text)]
         file_links = [
             link

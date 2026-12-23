@@ -1,6 +1,6 @@
 from pathlib import Path
 
-from lehrplan_import.downloader import KMKDownloader
+from lehrplan_import.downloader import KMKDownloader, LandesportalDownloader
 
 
 class FakeResponse:
@@ -32,3 +32,17 @@ def test_kmk_downloader_uses_public_download_id(tmp_path: Path):
     params = session.calls[0][2]["params"]
     assert params["tx_fedownloads_single[download]"] == "12605"
     assert params["type"] == "150"
+
+
+def test_landesportal_search_has_short_fallbacks():
+    downloader = LandesportalDownloader(session=FakeSession())
+    entry = {
+        "source_id": 857,
+        "title": "Ökologischer Landbau",
+        "search_titles": ["Ökologischer Landbau"],
+    }
+
+    queries = downloader._search_queries(entry)
+
+    assert "Ökologischer Landbau" in queries
+    assert "Landbau" in queries

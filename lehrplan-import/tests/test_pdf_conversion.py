@@ -8,6 +8,8 @@ from lehrplan_import.pdf_conversion import (
     _ocr_page,
     assert_no_sensitive_values,
     convert_pdf,
+    extract_pages,
+    redact_sensitive_values,
 )
 
 
@@ -62,6 +64,50 @@ def test_ocr_page_reads_rapidocr_text(monkeypatch):
 
     assert _ocr_page(page) == "Erste Zeile\nZweite Zeile"
     document.close()
+
+
+def test_blank_pages_do_not_trigger_ocr(tmp_path: Path, monkeypatch):
+    pdf_path = tmp_path / "blank-page.pdf"
+    document = fitz.open()
+    page = document.new_page()
+    page.insert_text((72, 72), "Lehrplan\n" + "\n".join(["Text"] * 30))
+    document.new_page()
+    document.save(pdf_path)
+    document.close()
+    monkeypatch.setattr(
+        "lehrplan_import.pdf_conversion._ocr_page",
+        lambda page: (_ for _ in ()).throw(AssertionError("OCR sollte nicht aufgerufen werden")),
+    )
+
+    pages, ocr_pages = extract_pages(pdf_path, ocr=True)
+
+    assert len(pages) == 2
+    assert ocr_pages == 0
+
+
+def test_ocr_none_is_treated_as_empty(monkeypatch):
+    class Output:
+        txts = None
+
+    monkeypatch.setattr(
+        "lehrplan_import.pdf_conversion._ocr_engine",
+        lambda: lambda image: Output(),
+    )
+    document = fitz.open()
+    page = document.new_page()
+
+    assert _ocr_page(page) == ""
+    document.close()
+
+
+def test_source_tokens_are_redacted():
+    text = "https://example.invalid/?token=0123456789abcdef&lplansc=secret"
+
+    redacted = redact_sensitive_values(text)
+
+    assert "token=[redacted]" in redacted
+    assert "lplansc=[redacted]" in redacted
+    assert_no_sensitive_values(redacted)
 
 
 def test_sensitive_values_are_rejected():
