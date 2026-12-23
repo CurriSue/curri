@@ -7,6 +7,37 @@ kmk_download_id: 49273
 datum: 29.09.2023
 landeslisten_bezug: Umwelttechnologe für Abwasserbewirtschaftung, 1./2. Aj.
 landeslisten_seite: 24
+zusaetzliche_quellen:
+- title: Umwelttechnologe für Kreislauf- und Abfallwirtschaft und Umwelttechnologin
+    für Kreislauf- und Abfallwirtschaft
+  quelle: kmk
+  lehrplanjahr: 2023
+  sha256: fcdec359d3ac10c5c03637acd60495e4ea2359c83bb9b9741ad138ba85b87429
+  kmk_download_id: 49274
+  datum: 29.09.2023
+  landeslisten_bezug: Umwelttechnologe für Kreislauf- und Abfallwirtschaft, 1./2.
+    Aj.
+  landeslisten_seite: 24
+- title: Umwelttechnologe für Rohrleitungsnetze und Industrieanlagen und Umwelttechnologin
+    für Rohrleitungsnetze und Industrieanlagen
+  quelle: kmk
+  lehrplanjahr: 2023
+  sha256: fcdec359d3ac10c5c03637acd60495e4ea2359c83bb9b9741ad138ba85b87429
+  kmk_download_id: 49275
+  datum: 29.09.2023
+  landeslisten_bezug: Umwelttechnologe für Rohrleitungsnetze und Industrieanlagen,
+    1./2. Aj.
+  landeslisten_seite: 24
+- title: Umwelttechnologe für Wasserversorgung und Umwelttechnologin für Wasserversorgung
+  quelle: kmk
+  lehrplanjahr: 2023
+  sha256: fcdec359d3ac10c5c03637acd60495e4ea2359c83bb9b9741ad138ba85b87429
+  kmk_download_id: 49276
+  datum: 29.09.2023
+  landeslisten_bezug: Umwelttechnologe für Wasserversorgung, 1./2. Aj.
+  landeslisten_seite: 24
+dedupliziert: true
+quelle_anzahl: 4
 ---
 
 # Umwelttechnologe für Abwasserbewirtschaftung und Umwelttechnologin für Abwasserbewirtschaftung

@@ -7,6 +7,26 @@ kmk_download_id: 47953
 datum: 17.12.2021
 landeslisten_bezug: Fachmann für Systemgastronomie
 landeslisten_seite: 17
+zusaetzliche_quellen:
+- title: Fachmann für Restaurants und Veranstaltungsgastronomie und Fachfrau für Restaurants
+    und Veranstaltungsgastronomie
+  quelle: kmk
+  lehrplanjahr: 2021
+  sha256: dace807ce75304aebdb3b54f1e92341d09d76a5a6a849e04e9c80be11b83e8cf
+  kmk_download_id: 48170
+  datum: 17.12.2021
+  landeslisten_bezug: Fachmann für Restaurants und Veranstaltungsgastronomie
+  landeslisten_seite: 17
+- title: Fachkraft Gastronomie
+  quelle: kmk
+  lehrplanjahr: 2021
+  sha256: dace807ce75304aebdb3b54f1e92341d09d76a5a6a849e04e9c80be11b83e8cf
+  kmk_download_id: 48172
+  datum: 17.12.2021
+  landeslisten_bezug: Fachkraft für Gastronomie
+  landeslisten_seite: 16
+dedupliziert: true
+quelle_anzahl: 3
 ---
 
 # Fachmann für Systemgastronomie und Fachfrau für Systemgastronomie

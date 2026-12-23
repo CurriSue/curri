@@ -7,6 +7,17 @@ kmk_download_id: 12865
 datum: 14.06.2007
 landeslisten_bezug: Sport- und Fitnesskaufmann
 landeslisten_seite: 23
+zusaetzliche_quellen:
+- title: Sportfachmann und Sportfachfrau
+  quelle: kmk
+  lehrplanjahr: 2007
+  sha256: 9d63409d3f8edc725b821f5646d7a06681a9e88053479968b0329c81d260cbc2
+  kmk_download_id: 12866
+  datum: 14.06.2007
+  landeslisten_bezug: Sportfachmann
+  landeslisten_seite: 22
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Sport- und Fitnesskaufmann und Sport- und Fitnesskauffrau

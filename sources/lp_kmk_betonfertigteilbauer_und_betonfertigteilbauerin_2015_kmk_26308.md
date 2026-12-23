@@ -7,6 +7,17 @@ kmk_download_id: 26308
 datum: 26.03.2015
 landeslisten_bezug: Betonfertigteilbauer, 2./3. Aj.
 landeslisten_seite: 15
+zusaetzliche_quellen:
+- title: Werksteinhersteller und Werksteinherstellerin
+  quelle: kmk
+  lehrplanjahr: 2015
+  sha256: 8027751a98f824d35086bbcf3de5a88f982ff272debf4a06f0b9648e74f52b2d
+  kmk_download_id: 26309
+  datum: 26.03.2015
+  landeslisten_bezug: Werksteinhersteller, 2./3. Aj.
+  landeslisten_seite: 24
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Betonfertigteilbauer und Betonfertigteilbauerin

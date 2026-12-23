@@ -13,6 +13,25 @@ kontexte:
   fachbereich: null
   fachrichtung: null
   schwerpunkt: null
+- &id001
+  school_type: Berufsschule
+  school_type_id: 20
+  bildungsgang: Berufsschule - duale Berufsausbildung
+  bereich: Berufsbezogener Bereich
+  fach: Ausbaufacharbeiter
+  fachbereich: null
+  fachrichtung: null
+  schwerpunkt: null
+zusaetzliche_quellen:
+- title: Ausbaufacharbeiter
+  quelle: landesschulportal
+  lehrplanjahr: 2004
+  sha256: 26e20e5c73a17fbb8365714df60f472c4b88af36887f026fdf2de8a2bbe7a4c4
+  detail_id: 784
+  kontexte:
+  - *id001
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Zimmerer

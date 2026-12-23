@@ -7,6 +7,17 @@ kmk_download_id: 45009
 datum: 13.12.2019
 landeslisten_bezug: Fachinformatiker
 landeslisten_seite: 16
+zusaetzliche_quellen:
+- title: IT-System-Elektroniker und IT-System-Elektronikerin
+  quelle: kmk
+  lehrplanjahr: 2019
+  sha256: de2d80f1d3bc3eb9b1b842d65067d095db9368320e288bbda62480b85d733655
+  kmk_download_id: 45011
+  datum: 13.12.2019
+  landeslisten_bezug: IT-System-Elektroniker
+  landeslisten_seite: 19
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Fachinformatiker und Fachinformatikerin

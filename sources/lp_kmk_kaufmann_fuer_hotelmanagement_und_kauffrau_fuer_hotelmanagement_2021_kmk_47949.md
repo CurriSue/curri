@@ -7,6 +7,17 @@ kmk_download_id: 47949
 datum: 17.12.2021
 landeslisten_bezug: Kaufmann für Hotelmanagement
 landeslisten_seite: 20
+zusaetzliche_quellen:
+- title: Hotelfachmann und Hotelfachfrau
+  quelle: kmk
+  lehrplanjahr: 2021
+  sha256: 06c1412d5bcbf79be38254aabd405b8fa77ed98c2489322739d242b756ccde54
+  kmk_download_id: 48171
+  datum: 17.12.2021
+  landeslisten_bezug: Hotelfachmann
+  landeslisten_seite: 19
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Kaufmann für Hotelmanagement und Kauffrau für Hotelmanagement

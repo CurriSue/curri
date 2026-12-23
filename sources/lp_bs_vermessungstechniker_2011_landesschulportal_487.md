@@ -14,6 +14,25 @@ kontexte:
   fachbereich: null
   fachrichtung: null
   schwerpunkt: null
+- &id001
+  school_type: Berufsschule
+  school_type_id: 20
+  bildungsgang: Berufsschule - duale Berufsausbildung
+  bereich: Berufsbezogener Bereich
+  fach: Verfahrenstechnologe Metall
+  fachbereich: null
+  fachrichtung: null
+  schwerpunkt: null
+zusaetzliche_quellen:
+- title: Verfahrenstechnologe Metall
+  quelle: landesschulportal
+  lehrplanjahr: 2020
+  sha256: afa082ec443499be4654cdc82ecc1edeee3de2c00eb9f63e1a3c88fca586463f
+  detail_id: 517
+  kontexte:
+  - *id001
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Vermessungstechniker

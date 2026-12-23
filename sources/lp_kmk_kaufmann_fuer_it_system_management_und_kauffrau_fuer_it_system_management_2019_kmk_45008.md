@@ -7,6 +7,17 @@ kmk_download_id: 45008
 datum: 13.12.2019
 landeslisten_bezug: Kaufmann für IT-System-Management
 landeslisten_seite: 20
+zusaetzliche_quellen:
+- title: Kaufmann für Digitalisierungsmanagement und Kauffrau für Digitalisierungsmanagement
+  quelle: kmk
+  lehrplanjahr: 2019
+  sha256: 73955324f10e9a707884e0b89bcc16b5c821ae1ab8413e267f692ecc3e8b3626
+  kmk_download_id: 45010
+  datum: 13.12.2019
+  landeslisten_bezug: Kaufmann für Digitalisierungsmanagement
+  landeslisten_seite: 19
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Kaufmann für IT-System-Management und Kauffrau für IT-System-Management

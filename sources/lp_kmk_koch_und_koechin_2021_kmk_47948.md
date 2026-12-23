@@ -7,6 +7,17 @@ kmk_download_id: 47948
 datum: 17.12.2021
 landeslisten_bezug: Koch
 landeslisten_seite: 20
+zusaetzliche_quellen:
+- title: Fachkraft Küche
+  quelle: kmk
+  lehrplanjahr: 2021
+  sha256: 08efbc17c2baf51e66c61ac00236c2ced41f682d72b7e9ff2d1911c42811a017
+  kmk_download_id: 48169
+  datum: 17.12.2021
+  landeslisten_bezug: Fachkraft Küche
+  landeslisten_seite: 17
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Koch und Köchin

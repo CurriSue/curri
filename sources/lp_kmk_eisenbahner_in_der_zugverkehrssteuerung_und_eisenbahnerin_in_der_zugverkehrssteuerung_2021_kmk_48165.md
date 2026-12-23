@@ -7,6 +7,18 @@ kmk_download_id: 48165
 datum: 17.12.2021
 landeslisten_bezug: Eisenbahner in der Zugverkehrssteuerung
 landeslisten_seite: 15
+zusaetzliche_quellen:
+- title: Eisenbahner im Betriebsdienst Lokführer und Transport und Eisenbahnerin im
+    Betriebsdienst Lokführer und Transport
+  quelle: kmk
+  lehrplanjahr: 2021
+  sha256: 6ec0680a52834f2b7116f91a47aede29c6aee78d208f4b9ae3534f287641201a
+  kmk_download_id: 48168
+  datum: 17.12.2021
+  landeslisten_bezug: Eisenbahner im Betriebsdienst Lokführer und Transport
+  landeslisten_seite: 15
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Eisenbahner in der Zugverkehrssteuerung und Eisenbahnerin in der Zugverkehrssteuerung

@@ -14,6 +14,26 @@ kontexte:
   fachbereich: null
   fachrichtung: null
   schwerpunkt: null
+- &id001
+  school_type: Berufsschule
+  school_type_id: 17
+  bildungsgang: Berufsschule - Berufsgrundbildungsjahr
+  bereich: Berufsbezogener Bereich
+  fach: Drucktechnik
+  fachbereich: null
+  fachrichtung: null
+  schwerpunkt: null
+zusaetzliche_quellen:
+- title: Drucktechnik
+  quelle: landesschulportal
+  lehrplanjahr: 2012
+  ueberarbeitung: 2020
+  sha256: 9fa2a5ae62aaf74f7efe361ca8257150cc9c9f88d684ff2d890bcca6cb913bf8
+  detail_id: 570
+  kontexte:
+  - *id001
+dedupliziert: true
+quelle_anzahl: 2
 ---
 
 # Medientechnologe Siebdruck
