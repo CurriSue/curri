@@ -236,6 +236,27 @@
 
   /* Fächerliste */
   .subjects { display: flex; flex-direction: column; gap: 10px; }
+  [hidden] { display: none !important; }
+  .subject-search { margin: 0 0 16px; }
+  .subject-search-input {
+    width: 100%; font: inherit; padding: 10px 14px; border-radius: 10px;
+    border: 1px solid var(--border-soft); background: transparent; color: inherit;
+  }
+  .subject-search-input:focus-visible { outline: 2px solid var(--ring, currentColor); outline-offset: 2px; }
+  .subject-search-status { margin: 6px 2px 0; font-size: 0.875rem; color: var(--muted-foreground); min-height: 1.2em; }
+  .subject-columns { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: start; }
+  .subject-column-title { margin: 0 0 10px; font-size: 1rem; }
+  @media (min-width: 760px) { .subject-columns { grid-template-columns: 1fr 1fr; } }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .icon--wrench { color: var(--icon-wrench, currentColor); }
+  .icon--briefcase { color: var(--icon-briefcase, currentColor); }
+  .icon--heart { color: var(--icon-heart, currentColor); }
+  .icon--church { color: var(--icon-church, currentColor); }
+  .icon--art { color: var(--icon-art, currentColor); }
+  .icon--sport { color: var(--icon-sport, currentColor); }
+  .icon--music { color: var(--icon-music, currentColor); }
+  .icon--globe { color: var(--icon-globe, currentColor); }
+  .icon--landmark { color: var(--icon-landmark, currentColor); }
   .subject {
     display: flex;
     align-items: center;
@@ -628,34 +649,26 @@
      --------------------------------------------------------------- */
   var FAECHER = /*__FAECHER__*/[];
   var SCHULARTEN = [
-    { id: "kindergarten", titel: "Kindergarten", ebene: 0 },
     { id: "grundschule", titel: "Grundschule", ebene: 0 },
-    { id: "oberschule", titel: "Oberschule", ebene: 0, register: "Oberschule Sachsen" },
-    { id: "oberschule-hauptschulbildungsgang", titel: "nur Hauptschulbildungsgang", ebene: 1 },
-    { id: "oberschule-realschulbildungsgang", titel: "nur Realschulbildungsgang", ebene: 1 },
+    { id: "oberschule", titel: "Oberschule", ebene: 0 },
     { id: "gymnasium", titel: "Gymnasium", ebene: 0 },
-    { id: "foerder-allgemein", titel: "Förderschule", ebene: 0 },
-    { id: "foerder-lernen", titel: "Föderschule Lernen", ebene: 0 },
-    { id: "foerder-koerper", titel: "Förderschule Körper", ebene: 0 },
-    { id: "foerder-sehen", titel: "Förderschule Sehen", ebene: 0 },
-    { id: "berufliches-gymnasium", titel: "berufliches Gymnasium", ebene: 0 },
-    { id: "berufsschule", titel: "Berufsschule", ebene: 0 },
-    { id: "berufsschule-nach-66", titel: "Berufsschule nach §66", ebene: 1 },
-    { id: "berufsgrundbildung", titel: "Berufsgrundbildung", ebene: 1 },
-    { id: "berufsvorbereitung-ba", titel: "Berufsvorbereitung BA", ebene: 1 },
-    { id: "bvj", titel: "BVJ", ebene: 1 },
-    { id: "duale-berufsausbildung", titel: "duale Berufsausbildung", ebene: 1 },
+    { id: "foerder-lernen", titel: "Förderschule, Schule mit dem Förderschwerpunkt Lernen", ebene: 0 },
+    { id: "foerder-geistig", titel: "Förderschule, Schule mit dem Förderschwerpunkt geistige Entwicklung", ebene: 0 },
+    { id: "foerder-sehen", titel: "Förderschule, Schule mit dem Förderschwerpunkt Sehen", ebene: 0 },
+    { id: "berufsschule-duale-ba", titel: "Berufsschule – duale Berufsausbildung", ebene: 0 },
+    { id: "berufsschule-bgj", titel: "Berufsschule – Berufsgrundbildungsjahr", ebene: 0 },
+    { id: "berufsschule-bvj", titel: "Berufsschule – Berufsvorbereitungsjahr, Vorbereitungsklasse und Berufsvorbereitende Bildungsmaßnahmen der Bundesagentur für Arbeit", ebene: 0 },
+    { id: "berufsschule-66", titel: "Berufsschule – Berufe nach § 66 BBiG und § 42 r HWO", ebene: 0 },
     { id: "berufsfachschule", titel: "Berufsfachschule", ebene: 0 },
-    { id: "berufsschule-duale-ba", titel: "Berufsschule duale BA", ebene: 0 },
     { id: "fachoberschule", titel: "Fachoberschule", ebene: 0 },
+    { id: "berufliches-gymnasium", titel: "Berufliches Gymnasium", ebene: 0 },
     { id: "fachschule", titel: "Fachschule", ebene: 0 },
-    { id: "sonstige", titel: "Sonstige", ebene: 0 }
+    { id: "dubas", titel: "Duale Berufsausbildung mit Abitur in Sachsen (DUBAS)", ebene: 0 }
   ];
   var START_STUFEN = [
-    { titel: "Elementarstufe", trennzeichen: ", ", schulen: ["kindergarten"] },
-    { titel: "Primarstufe", trennzeichen: " | ", schulen: ["grundschule", "foerder-allgemein"] },
-    { titel: "Sekundarstufe 1", trennzeichen: ", ", schulen: ["oberschule", "gymnasium", "foerder-allgemein"] },
-    { titel: "Sekundarstufe 2", trennzeichen: ", ", schulen: ["gymnasium", "berufliches-gymnasium", "berufsschule", "berufsfachschule", "berufsschule-duale-ba", "fachoberschule", "fachschule"] }
+    { titel: "Primarstufe", trennzeichen: " | ", schulen: ["grundschule", "foerder-lernen", "foerder-geistig", "foerder-sehen"] },
+    { titel: "Sekundarstufe 1", trennzeichen: ", ", schulen: ["oberschule", "gymnasium", "foerder-lernen", "foerder-geistig", "foerder-sehen"] },
+    { titel: "Sekundarstufe 2", trennzeichen: ", ", schulen: ["gymnasium", "berufliches-gymnasium", "berufsschule-duale-ba", "berufsschule-bgj", "berufsschule-bvj", "berufsschule-66", "berufsfachschule", "fachoberschule", "fachschule", "dubas"] }
   ];
   var STANDARD_SCHULART = "oberschule";
   var ALLE_SCHULARTEN = "alle-schularten";
@@ -1215,6 +1228,16 @@
      Symbole
      --------------------------------------------------------------- */
   var ICONS = {
+    globe: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 0 20 15.3 15.3 0 0 1 0-20z"/>',
+    landmark: '<path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 3 2 9h20z"/>',
+    music: '<path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>',
+    art: '<path d="M12 2a10 10 0 0 0 0 20c1.1 0 1.7-.8 1.7-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H17a5 5 0 0 0 5-5c0-4.6-4.5-9.2-10-9.2z"/><circle cx="7.5" cy="10.5" r="1.2"/><circle cx="12" cy="7" r="1.2"/><circle cx="16.5" cy="10.5" r="1.2"/>',
+    sport: '<circle cx="12" cy="12" r="10"/><path d="m12 7 4 3-1.5 5h-5L8 10z"/>',
+    church: '<path d="M12 2v6"/><path d="M9 5h6"/><path d="M7 22v-8l5-4 5 4v8"/><path d="M4 22h16"/>',
+    heart: '<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/>',
+    briefcase: '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+    wrench: '<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/>',
+
     dot: '<circle cx="12" cy="12" r="7"/>',
     arrow: '<path d="M19 12H5"/><path d="m12 19-7-7 7-7"/>',
     "arrow-right": '<path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>',
@@ -1378,15 +1401,14 @@
   }
 
   function faecherFuerSchulart(schulart) {
-    var registerName = schulart.register || schulart.titel;
     return FAECHER.filter(function (fach) {
-      return fach.schulart === registerName;
+      return fach.schulart === schulart.titel;
     });
   }
 
   function schulartFuerFach(fach) {
     return SCHULARTEN.filter(function (schulart) {
-      return schulart.register === fach.schulart || schulart.titel === fach.schulart;
+      return schulart.titel === fach.schulart;
     })[0] || findSchulart(STANDARD_SCHULART);
   }
 
@@ -1446,18 +1468,18 @@
 
   function viewSubjects(schulartId) {
     var schulart = findSchulart(schulartId) || findSchulart(STANDARD_SCHULART);
-    var rows = faecherFuerSchulart(schulart).map(function (fach) {
-      var iconTile =
-        '<span class="icon-tile icon--' + fach.icon + '">' + icon(fach.icon, 22) + "</span>";
+    var faecher = faecherFuerSchulart(schulart);
+
+    function zeile(fach) {
+      var iconTile = '<span class="icon-tile icon--' + fach.icon + '">' + icon(fach.icon, 22) + "</span>";
       var actions = curriculumActions(fach, { type: "fach" }, !fach.verfuegbar);
+      var suchtext = esc((fach.titel + " " + (fach.kontext || "")).toLowerCase());
 
       if (!fach.verfuegbar) {
         return (
-          '<li class="subject-row"><div class="subject subject--soon">' + iconTile +
-          '<span class="subject-text">' +
-          '<span class="subject-name">' + esc(fach.titel) + "</span>" +
-          '<span class="subject-meta">' + esc(fach.schulart) + "</span>" +
-          "</span>" +
+          '<li class="subject-row" data-subject-item data-suche="' + suchtext + '">' +
+          '<div class="subject subject--soon">' + iconTile +
+          '<span class="subject-text"><span class="subject-name">' + esc(fach.titel) + "</span></span>" +
           '<span class="badge badge--solid">folgt</span>' +
           "</div>" + actions + "</li>"
         );
@@ -1468,32 +1490,46 @@
         ? [spanne, "Inhalte folgen"].filter(Boolean).join(" · ")
         : [spanne, bereicheLabelZaehler(fach.pflicht, fach.wahl), fach.ziele ? goalLabel(fach.ziele) : "Lernziele folgen"].filter(Boolean).join(" · ");
       return (
-        '<li class="subject-row"><a class="subject" href="#/fach/' + encodeURIComponent(fach.id) + '">' +
-        iconTile +
-        '<span class="subject-text">' +
-        '<span class="subject-name">' + esc(fach.titel) + "</span>" +
-        '<span class="subject-meta">' + esc(fach.schulart) + " · " + esc(meta) + "</span>" +
-        "</span>" +
-        icon("chevron", 20, "chev") +
-        "</a>" + actions + "</li>"
+        '<li class="subject-row" data-subject-item data-suche="' + suchtext + '">' +
+        '<a class="subject" href="#/fach/' + encodeURIComponent(fach.id) + '">' + iconTile +
+        '<span class="subject-text"><span class="subject-name">' + esc(fach.titel) + "</span>" +
+        '<span class="subject-meta">' + esc(meta) + "</span></span>" +
+        icon("chevron", 20, "chev") + "</a>" + actions + "</li>"
       );
-    }).join("");
+    }
 
-    var inhalt = rows
-      ? '<ul class="subjects">' + rows + "</ul>" +
-        '<p class="hint">Weitere Fächer folgen</p>'
-      : '<div class="dashed">' +
-        '<p class="dashed-title">Noch keine Fachlehrpläne</p>' +
-        '<p class="meta">Für diese Schulart folgen die Fächer.</p>' +
-        "</div>";
+    var zweispaltig = faecher.some(function (fach) { return fach.bereich; });
+    var inhalt;
+
+    if (!faecher.length) {
+      inhalt = '<div class="dashed"><p class="dashed-title">Noch keine Fachlehrpläne</p>' +
+        '<p class="meta">Für diese Schulart folgen die Fächer.</p></div>';
+    } else {
+      var suche = '<div class="subject-search">' +
+        '<label class="visually-hidden" for="subject-search-input">Lehrpläne durchsuchen</label>' +
+        '<input id="subject-search-input" class="subject-search-input" type="search" data-subject-search ' +
+        'placeholder="Lehrplan suchen …" autocomplete="off">' +
+        '<p class="subject-search-status" data-subject-status aria-live="polite"></p></div>';
+      var leer = '<p class="meta subject-empty" data-subject-empty hidden>Keine Lehrpläne gefunden.</p>';
+
+      if (zweispaltig) {
+        var spalte = function (titel, liste) {
+          return '<section class="subject-column"><h2 class="subject-column-title">' + titel + "</h2>" +
+            '<ul class="subjects">' + liste.map(zeile).join("") + "</ul></section>";
+        };
+        var uebergreifend = faecher.filter(function (f) { return f.bereich === "berufsuebergreifend"; });
+        var bezogen = faecher.filter(function (f) { return f.bereich === "berufsbezogen"; });
+        inhalt = suche + '<div class="subject-columns">' +
+          spalte("Berufsübergreifend", uebergreifend) + spalte("Berufsbezogen", bezogen) + "</div>" + leer;
+      } else {
+        inhalt = suche + '<ul class="subjects">' + faecher.map(zeile).join("") + "</ul>" + leer;
+      }
+    }
 
     return {
       title: "Fächer · " + schulart.titel,
-      html:
-        topbar({ title: "Fächer", width: "medium", schulart: schulart }) +
-        '<main class="main medium">' +
-        inhalt +
-        "</main>"
+      html: topbar({ title: "Fächer", width: "medium", schulart: schulart }) +
+        '<main class="main ' + (zweispaltig ? "wide" : "medium") + '">' + inhalt + "</main>"
     };
   }
 
@@ -2461,6 +2497,21 @@
     if (action === "print") window.location.hash = curriculumHash(fachId, scope);
   }
 
+  function handleSubjectSearch(event) {
+    if (!event.target.matches || !event.target.matches("[data-subject-search]")) return;
+    var suchtext = event.target.value.trim().toLowerCase();
+    var treffer = 0;
+    document.querySelectorAll("[data-subject-item]").forEach(function (item) {
+      var passt = !suchtext || item.getAttribute("data-suche").indexOf(suchtext) !== -1;
+      item.hidden = !passt;
+      if (passt) treffer += 1;
+    });
+    var status = document.querySelector("[data-subject-status]");
+    if (status) status.textContent = suchtext ? (treffer === 1 ? "1 Treffer" : treffer + " Treffer") : "";
+    var leer = document.querySelector("[data-subject-empty]");
+    if (leer) leer.hidden = treffer !== 0;
+  }
+
   function handleSchoolChange(event) {
     if (!event.target.matches || !event.target.matches("[data-school-select]")) return;
     window.location.hash = event.target.value === ALLE_SCHULARTEN
@@ -2473,6 +2524,7 @@
   document.getElementById("material-form").addEventListener("submit", handleMaterialSubmit);
   document.addEventListener("change", handleMaterialChange);
   document.addEventListener("change", handleSchoolChange);
+  document.addEventListener("input", handleSubjectSearch);
   window.addEventListener("hashchange", render);
   if (!window.location.hash) window.location.replace("#/start");
   render();
