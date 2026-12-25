@@ -5,7 +5,7 @@
 Aufruf:  python3 build.py
 
 Quellen:
-  faecher.json          Reihenfolge, Titel, Icon, Status der Fächer
+  faecher.json          Reihenfolge, Titel, Schulart, Bereich, Icon der Fächer
   data/<fach-id>.json   klassen, kompetenzen, lernbereiche eines Faches
   template/shell.html   HTML + CSS + JS, enthält den Marker /*__FAECHER__*/
 
@@ -22,6 +22,7 @@ kein unvollständiger Datensatz in die Auslieferung gerät.
 import io
 import json
 import os
+import re
 import sys
 import zipfile
 
@@ -178,14 +179,33 @@ def js_array(faecher):
     return "\n".join("  " + zeile for zeile in text.split("\n"))
 
 
+BEREICHE = (None, "berufsuebergreifend", "berufsbezogen")
+
+
+def schularten_aus_vorlage(pfad):
+    """Titel aller Schularten aus dem SCHULARTEN-Block der Vorlage.
+
+    Die Schularten leben im Template; so bleiben Register und Frontend
+    zwangsläufig gleich benannt.
+    """
+    with io.open(pfad, encoding="utf-8") as datei:
+        text = datei.read()
+    block = re.search(r"var SCHULARTEN = \[(.*?)\n  \];", text, re.S)
+    if not block:
+        sys.exit("SCHULARTEN fehlt in der Vorlage.")
+    return re.findall(r'titel: "([^"]+)"', block.group(1))
+
+
 def fach_basis(eintrag):
     fach = {
         "id": eintrag["id"],
         "titel": eintrag["titel"],
-        "schulart": eintrag.get("schulart", "Oberschule Sachsen"),
+        "schulart": eintrag["schulart"],
         "icon": eintrag["icon"],
         "verfuegbar": False,
     }
+    if eintrag.get("bereich") is not None:
+        fach["bereich"] = eintrag["bereich"]
     for feld in ("quelle", "lehrplanjahr", "kontext"):
         if eintrag.get(feld) is not None:
             fach[feld] = eintrag[feld]
@@ -279,11 +299,17 @@ def main():
 
     fehler, warnungen, ids = [], [], {}
     faecher, fachdateien, index, bericht = [], {}, {}, []
+    schularten = schularten_aus_vorlage(VORLAGE)
 
     for eintrag in register:
-        for feld in ("id", "titel", "icon"):
+        for feld in ("id", "titel", "icon", "schulart"):
             if not eintrag.get(feld):
                 fehler.append("Register-Eintrag ohne '%s': %r" % (feld, eintrag))
+        if eintrag.get("schulart") not in schularten:
+            fehler.append("Schulart %r (%s) ist in SCHULARTEN der Vorlage nicht vorhanden" % (
+                eintrag.get("schulart"), eintrag.get("id")))
+        if eintrag.get("bereich") not in BEREICHE:
+            fehler.append("Bereich %r (%s) ist ungültig" % (eintrag.get("bereich"), eintrag.get("id")))
         if eintrag["id"] in [f["id"] for f in faecher]:
             fehler.append("Fach doppelt im Register: %s" % eintrag["id"])
             continue
