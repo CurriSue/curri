@@ -1,0 +1,40 @@
+name: Build Lernpfad dist
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "pipeline/build.py"
+      - "pipeline/faecher.json"
+      - "pipeline/data/**"
+      - "pipeline/template/**"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: pipeline/dist neu bauen
+        run: python3 pipeline/build.py
+
+      - name: Geänderte dist-Dateien committen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pipeline/dist
+          if git diff --cached --quiet; then
+            echo "Keine Änderungen an pipeline/dist"
+            exit 0
+          fi
+          git commit -m "Build: pipeline/dist aktualisiert [skip ci]"
+          git push
